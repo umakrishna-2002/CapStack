@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #F8F7F4;
+    color: #141413;
+  }
+
+  html.dark {
+    background-color: #0E0E0D;
+    color: #F4F3EF;
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom subtle range slider for the Year Horizon control */
+input[type="range"].atlas-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].atlas-slider::-webkit-slider-runnable-track {
+  height: 2px;
+  background: #D6D3CB;
+}
+
+html.dark input[type="range"].atlas-slider::-webkit-slider-runnable-track {
+  background: #363532;
+}
+
+input[type="range"].atlas-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #141413;
+  border: 2px solid #F8F7F4;
+  box-shadow: 0 0 0 1px #141413;
+  margin-top: -6px;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html.dark input[type="range"].atlas-slider::-webkit-slider-thumb {
+  background: #F4F3EF;
+  border: 2px solid #161614;
+  box-shadow: 0 0 0 1px #F4F3EF;
+}
+
+input[type="range"].atlas-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type="range"].atlas-slider::-moz-range-track {
+  height: 2px;
+  background: #D6D3CB;
+}
+
+html.dark input[type="range"].atlas-slider::-moz-range-track {
+  background: #363532;
+}
+
+input[type="range"].atlas-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #141413;
+  border: 2px solid #F8F7F4;
+  box-shadow: 0 0 0 1px #141413;
+}
+
+html.dark input[type="range"].atlas-slider::-moz-range-thumb {
+  background: #F4F3EF;
+  border: 2px solid #161614;
+  box-shadow: 0 0 0 1px #F4F3EF;
+}

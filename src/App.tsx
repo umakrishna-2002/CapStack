@@ -1,0 +1,310 @@
+import { useCallback, useEffect, useState } from 'react';
+import {
+  HorizonYear,
+  INITIAL_ENTITIES,
+  LayerId,
+} from './data/aiEconomyData';
+import {
+  CapStackArticle,
+  CapStackSourceStatus,
+  CapStackTab,
+  normalizeCapStackFeed,
+} from './lib/capstack';
+import { ActiveSection, TopBar } from './components/TopBar';
+import { HeroMetricsStrip } from './components/HeroMetricsStrip';
+import { InspectorTarget, StackExplorer } from './components/StackExplorer';
+import { LiveWireHub } from './components/LiveWireHub';
+import { CapitalLandscape } from './components/CapitalLandscape';
+import { DailyOperationsAtlas } from './components/DailyOperationsAtlas';
+import { DispatchDrawer } from './components/DispatchDrawer';
+import { EditorialFooter } from './components/EditorialFooter';
+import {
+  SignalsAndProjects,
+  XbrlCapexPayload,
+} from './components/SignalsAndProjects';
+
+const STORAGE_SAVED_KEY = 'ai_wire_saved_v1';
+const STORAGE_THEME_KEY = 'ai_wire_theme_v1';
+
+export default function App() {
+  const [activeSection, setActiveSection] = useState<ActiveSection>('stack');
+  const [year, setYear] = useState<HorizonYear>('2026E');
+  const [theme, setTheme] = useState<'light' | 'dark'>(() => {
+    try {
+      const saved = window.localStorage.getItem(STORAGE_THEME_KEY);
+      if (saved === 'dark' || saved === 'light') return saved;
+    } catch {
+      // Fallback to light
+    }
+    return 'light';
+  });
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', theme === 'dark');
+    try {
+      window.localStorage.setItem(STORAGE_THEME_KEY, theme);
+    } catch {
+      // Ignore storage errors
+    }
+  }, [theme]);
+
+  // Read-only CapStack feed & SEC EDGAR XBRL CapEx state
+  const [articles, setArticles] = useState<CapStackArticle[]>([]);
+  const [sources, setSources] = useState<CapStackSourceStatus[]>([]);
+  const [capexData, setCapexData] = useState<XbrlCapexPayload | null>(null);
+  const [feedGeneratedAt, setFeedGeneratedAt] = useState<string | null>(null);
+  const [feedLoading, setFeedLoading] = useState<boolean>(true);
+  const [feedError, setFeedError] = useState<string | null>(null);
+  const [wireInitialTab, setWireInitialTab] = useState<CapStackTab>('home');
+  const [activeArticle, setActiveArticle] = useState<CapStackArticle | null>(
+    null
+  );
+
+  // Client-only reading bookmarks (matching CapStack's static reader UX)
+  const [savedIds, setSavedIds] = useState<Set<string>>(() => {
+    try {
+      const raw = window.localStorage.getItem(STORAGE_SAVED_KEY);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return new Set(Array.isArray(parsed) ? parsed : []);
+    } catch {
+      return new Set();
+    }
+  });
+
+  const [inspector, setInspector] = useState<InspectorTarget>({
+    kind: 'layer',
+    id: 'infrastructure',
+  });
+  const [capitalLayerFilter, setCapitalLayerFilter] = useState<LayerId | 'all'>(
+    'all'
+  );
+
+  const loadUnifiedFeed = useCallback(async (silent = false) => {
+    if (!silent) {
+      setFeedLoading(true);
+      setFeedError(null);
+    }
+    try {
+      const [feedRes, capexRes] = await Promise.all([
+        fetch('/api/capstack/feed', { cache: 'no-store' }),
+        fetch('/api/capstack/capex', { cache: 'no-store' }).catch(() => null),
+      ]);
+      if (!feedRes.ok) {
+        throw new Error(`HTTP ${feedRes.status}`);
+      }
+      const raw = await feedRes.json();
+      const normalized = normalizeCapStackFeed(raw);
+      setArticles(normalized.items);
+      setSources(normalized.sources);
+      setFeedGeneratedAt(normalized.generatedAt);
+
+      if (capexRes && capexRes.ok) {
+        const capexJson = (await capexRes.json()) as XbrlCapexPayload;
+        setCapexData(capexJson);
+      }
+
+      return Boolean(raw.refreshingInBackground);
+    } catch (err) {
+      if (!silent) {
+        setFeedError(
+          err instanceof Error
+            ? err.message
+            : 'Unable to load unified CapStack feed'
+        );
+      }
+      return false;
+    } finally {
+      if (!silent) {
+        setFeedLoading(false);
+      }
+    }
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    let timerId: number | null = null;
+    let attempts = 0;
+
+    const hydrate = async (silent: boolean) => {
+      const refreshing = await loadUnifiedFeed(silent);
+      if (!cancelled && refreshing && attempts < 5) {
+        attempts += 1;
+        timerId = window.setTimeout(() => {
+          void hydrate(true);
+        }, 15_000);
+      }
+    };
+
+    void hydrate(false);
+
+    return () => {
+      cancelled = true;
+      if (timerId !== null) window.clearTimeout(timerId);
+    };
+  }, [loadUnifiedFeed]);
+
+  const handleToggleSave = (articleId: string) => {
+    setSavedIds((prev) => {
+      const next = new Set(prev);
+      if (next.has(articleId)) next.delete(articleId);
+      else next.add(articleId);
+      try {
+        window.localStorage.setItem(
+          STORAGE_SAVED_KEY,
+          JSON.stringify([...next])
+        );
+      } catch {
+        // Ignore storage errors
+      }
+      return next;
+    });
+  };
+
+  const handleJumpToCapital = (layerId?: LayerId) => {
+    setCapitalLayerFilter(layerId ?? 'all');
+    setActiveSection('capital');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleJumpToWire = (tab: CapStackTab) => {
+    setWireInitialTab(tab);
+    setActiveSection('wire');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleInspectInvestorInStack = (investorId: string) => {
+    setInspector({ kind: 'investor', id: investorId });
+    setActiveSection('stack');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleInspectEntityInStack = (entityId: string) => {
+    setInspector({ kind: 'entity', id: entityId });
+    setActiveSection('stack');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleInspectLayerInStack = (layerId: LayerId) => {
+    setInspector({ kind: 'layer', id: layerId });
+    setActiveSection('stack');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  return (
+    <div className="min-h-screen flex flex-col bg-[#F8F7F4] dark:bg-[#0E0E0D] text-[#141413] dark:text-[#F4F3EF]">
+      <TopBar
+        activeSection={activeSection}
+        onSelectSection={(sec) => {
+          setActiveSection(sec);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+        theme={theme}
+        onToggleTheme={() =>
+          setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))
+        }
+      />
+
+      <main className="flex-1 pt-16">
+        <HeroMetricsStrip
+          year={year}
+          onYearChange={setYear}
+          entities={INITIAL_ENTITIES}
+          liveDispatchCount={articles.length}
+          activeLayerId={inspector.kind === 'layer' ? inspector.id : null}
+          onSelectLayer={(lid) => {
+            setInspector({ kind: 'layer', id: lid });
+            if (activeSection !== 'stack') {
+              setActiveSection('stack');
+            }
+          }}
+        />
+
+        {activeSection === 'stack' && (
+          <StackExplorer
+            year={year}
+            entities={INITIAL_ENTITIES}
+            articles={articles}
+            inspector={inspector}
+            theme={theme}
+            onSelectInspector={setInspector}
+            onJumpToCapital={handleJumpToCapital}
+            onJumpToWire={handleJumpToWire}
+            onOpenArticle={setActiveArticle}
+          />
+        )}
+
+        {activeSection === 'wire' && (
+          <LiveWireHub
+            key={wireInitialTab}
+            articles={articles}
+            sources={sources}
+            generatedAt={feedGeneratedAt}
+            loading={feedLoading}
+            error={feedError}
+            initialTab={wireInitialTab}
+            savedIds={savedIds}
+            onToggleSave={handleToggleSave}
+            onReloadFeed={() => void loadUnifiedFeed(false)}
+            onOpenArticle={setActiveArticle}
+            onTraceEntityInStack={handleInspectEntityInStack}
+            onTraceInvestorInStack={handleInspectInvestorInStack}
+            onTraceLayerInStack={handleInspectLayerInStack}
+          />
+        )}
+
+        {activeSection === 'signals' && (
+          <SignalsAndProjects
+            year={year}
+            articles={articles}
+            capexData={capexData}
+            onOpenArticle={setActiveArticle}
+            onInspectEntityInStack={handleInspectEntityInStack}
+            onInspectInvestorInStack={handleInspectInvestorInStack}
+            onInspectLayerInStack={handleInspectLayerInStack}
+            onJumpToWire={handleJumpToWire}
+          />
+        )}
+
+        {activeSection === 'capital' && (
+          <CapitalLandscape
+            key={capitalLayerFilter}
+            year={year}
+            initialLayerFilter={capitalLayerFilter}
+            entities={INITIAL_ENTITIES}
+            articles={articles}
+            theme={theme}
+            onInspectInvestorInStack={handleInspectInvestorInStack}
+            onInspectEntityInStack={handleInspectEntityInStack}
+            onOpenArticle={setActiveArticle}
+          />
+        )}
+
+        {activeSection === 'operations' && (
+          <DailyOperationsAtlas
+            onInspectLayerInStack={handleInspectLayerInStack}
+          />
+        )}
+      </main>
+
+      <EditorialFooter
+        year={year}
+        articles={articles}
+        sourceCount={sources.length}
+        generatedAt={feedGeneratedAt}
+        onSelectLayer={handleInspectLayerInStack}
+        onSelectSection={setActiveSection}
+        onJumpToWire={handleJumpToWire}
+      />
+
+      <DispatchDrawer
+        article={activeArticle}
+        isSaved={activeArticle ? savedIds.has(activeArticle.id) : false}
+        onClose={() => setActiveArticle(null)}
+        onToggleSave={handleToggleSave}
+        onTraceEntityInStack={handleInspectEntityInStack}
+        onTraceInvestorInStack={handleInspectInvestorInStack}
+        onTraceLayerInStack={handleInspectLayerInStack}
+      />
+    </div>
+  );
+}

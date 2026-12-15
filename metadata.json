@@ -1,0 +1,6 @@
+{
+  "name": "AI Economy Atlas",
+  "description": "Interactive exploration of the 4-layer AI economy from chips and datacenters to software and applications, including capital backers, estimated spend, and day-to-day enterprise AI workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

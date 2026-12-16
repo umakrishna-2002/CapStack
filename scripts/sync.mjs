@@ -1636,7 +1636,12 @@ async function summarizeWithGemini(item, fullText, apiKey, model) {
 
     if (!res.ok) {
       const errBody = await res.text().catch(() => "");
-      const safeBody = errBody.split(apiKey).join("[redacted]").slice(0, 160);
+      const safeBody = errBody
+        .split(apiKey)
+        .join("[redacted]")
+        .replace(/\s+/g, " ")
+        .trim()
+        .slice(0, 160);
       throw new Error(`Gemini HTTP ${res.status}: ${safeBody}`);
     }
 
@@ -1789,7 +1794,7 @@ async function syncSource(source, rssParser, summaryCache) {
       filteredOut: 0,
       error: message,
     });
-    console.warn(`  [ERROR] ${source.firm} — ${source.series}: ${message}`);
+    console.log(`  [SKIP] ${source.firm} — ${source.series}: ${message}`);
     return { statusEntry, items: [] };
   }
 }
@@ -1845,20 +1850,22 @@ async function summarizeSingleItem(item, fullTextById, summaryCache, apiKey, mod
     await new Promise((r) => setTimeout(r, 350));
     return takeaway ? "summarized" : "skipped";
   } catch (err) {
-    console.warn(
-      `  [GEMINI WARN] Skipping "${item.title.slice(0, 50)}": ${formatErrorMessage(err)}`
+    console.log(
+      `  [GEMINI SKIP] "${item.title.slice(0, 50)}": ${formatErrorMessage(err)}`
     );
-    // Stop early on quota/auth errors to avoid spamming failed requests
-    return /401|403|429/.test(String(err)) ? "abort" : "skipped";
+    // Stop early on auth/model/quota errors to avoid spamming failed requests
+    return /400|401|403|404|429/.test(String(err)) ? "abort" : "skipped";
   }
 }
 
+const MAX_SUMMARIZE_PER_RUN = 25;
+
 async function runGeminiSummarization(allItems, fullTextById, summaryCache) {
   const apiKey = process.env.GEMINI_API_KEY;
-  const model = process.env.GEMINI_MODEL || "gemini-4-hydrogen";
+  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
 
   if (!apiKey) {
-    console.warn(
+    console.log(
       "\n[--summarize] GEMINI_API_KEY not found in .env or environment. Skipping Gemini summarization and keeping extracted summaries."
     );
     return;
@@ -1869,6 +1876,7 @@ async function runGeminiSummarization(allItems, fullTextById, summaryCache) {
   let geminiCacheHits = 0;
 
   for (const item of allItems) {
+    if (geminiSummarizedNow >= MAX_SUMMARIZE_PER_RUN) break;
     const outcome = await summarizeSingleItem(
       item,
       fullTextById,

@@ -141,7 +141,7 @@ function runCapStackSync(options?: {
 
     await execFileAsync(process.execPath, args, {
       cwd: __dirname,
-      timeout: 120_000,
+      timeout: 180_000,
       maxBuffer: 8 * 1024 * 1024,
       env: process.env,
     });
@@ -172,12 +172,14 @@ function maybeTriggerBackgroundStaleRefresh(
   console.log(
     '[CapStack SWR] Cache is stale (>11h); serving cached data immediately and refreshing in background...'
   );
-  void runCapStackSync({ summarize: Boolean(process.env.GEMINI_API_KEY) })
+  // Keep in-server SWR refresh fast & zero-cost (no --summarize loop on web server)
+  void runCapStackSync({ summarize: false })
     .then(() => {
       console.log('[CapStack SWR] Background refresh completed.');
     })
     .catch((err) => {
-      console.error('[CapStack SWR] Background refresh failed:', err);
+      const msg = err instanceof Error ? err.message.split('\n')[0] : String(err);
+      console.warn(`[CapStack SWR] Background refresh skipped: ${msg}`);
     });
   return true;
 }

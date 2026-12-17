@@ -78,6 +78,37 @@ export default function App() {
   const [capitalLayerFilter, setCapitalLayerFilter] = useState<LayerId | 'all'>(
     'all'
   );
+  const [pendingScroll, setPendingScroll] = useState<{
+    selector: string;
+    fallbackSelector?: string;
+    block?: ScrollLogicalPosition;
+    nonce: number;
+  } | null>(null);
+
+  useEffect(() => {
+    if (!pendingScroll) return;
+    let raf2 = 0;
+    const raf1 = window.requestAnimationFrame(() => {
+      raf2 = window.requestAnimationFrame(() => {
+        const target =
+          document.querySelector(pendingScroll.selector) ??
+          (pendingScroll.fallbackSelector
+            ? document.querySelector(pendingScroll.fallbackSelector)
+            : null);
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: pendingScroll.block ?? 'start',
+          });
+        }
+        setPendingScroll(null);
+      });
+    });
+    return () => {
+      window.cancelAnimationFrame(raf1);
+      if (raf2) window.cancelAnimationFrame(raf2);
+    };
+  }, [pendingScroll, activeSection]);
 
   const loadUnifiedFeed = useCallback(async (silent = false) => {
     if (!silent) {
@@ -160,6 +191,19 @@ export default function App() {
     });
   };
 
+  const requestScrollTo = (
+    selector: string,
+    block: ScrollLogicalPosition = 'start',
+    fallbackSelector?: string
+  ) => {
+    setPendingScroll({
+      selector,
+      fallbackSelector,
+      block,
+      nonce: Date.now() + Math.random(),
+    });
+  };
+
   const handleJumpToCapital = (layerId?: LayerId) => {
     setCapitalLayerFilter(layerId ?? 'all');
     setActiveSection('capital');
@@ -175,19 +219,23 @@ export default function App() {
   const handleInspectInvestorInStack = (investorId: string) => {
     setInspector({ kind: 'investor', id: investorId });
     setActiveSection('stack');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    requestScrollTo('#stack-workspace', 'start');
   };
 
   const handleInspectEntityInStack = (entityId: string) => {
     setInspector({ kind: 'entity', id: entityId });
     setActiveSection('stack');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    requestScrollTo(
+      `[data-entity-id="${CSS.escape(entityId)}"]`,
+      'center',
+      '#stack-workspace'
+    );
   };
 
   const handleInspectLayerInStack = (layerId: LayerId) => {
     setInspector({ kind: 'layer', id: layerId });
     setActiveSection('stack');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    requestScrollTo(`#stack-layer-${layerId}`, 'start', '#stack-workspace');
   };
 
   return (
@@ -205,19 +253,16 @@ export default function App() {
       />
 
       <main className="flex-1 pt-16">
-        <HeroMetricsStrip
-          year={year}
-          onYearChange={setYear}
-          entities={INITIAL_ENTITIES}
-          liveDispatchCount={articles.length}
-          activeLayerId={inspector.kind === 'layer' ? inspector.id : null}
-          onSelectLayer={(lid) => {
-            setInspector({ kind: 'layer', id: lid });
-            if (activeSection !== 'stack') {
-              setActiveSection('stack');
-            }
-          }}
-        />
+        {activeSection === 'stack' && (
+          <HeroMetricsStrip
+            year={year}
+            onYearChange={setYear}
+            entities={INITIAL_ENTITIES}
+            liveDispatchCount={articles.length}
+            activeLayerId={inspector.kind === 'layer' ? inspector.id : null}
+            onSelectLayer={handleInspectLayerInStack}
+          />
+        )}
 
         {activeSection === 'stack' && (
           <StackExplorer

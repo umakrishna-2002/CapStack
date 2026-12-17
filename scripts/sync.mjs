@@ -216,6 +216,163 @@ const SOURCES = [
     url: "https://www.blackstone.com/news/press/",
     parser: parseBlackstonePress,
   },
+  // --- Expanded Institutional Capital & Venture Research Feeds ---
+  {
+    id: "blackrock-the-bid-rss",
+    firm: "BlackRock",
+    firmType: "Asset Manager",
+    series: "The Bid (Podcast)",
+    contentType: "podcast",
+    type: "rss",
+    maxItems: 12,
+    url: "https://rss.art19.com/the-bid",
+    officialPageUrl: "https://www.blackrock.com/corporate/insights/the-bid",
+  },
+  {
+    id: "blackrock-sec-edgar",
+    firm: "BlackRock",
+    firmType: "Asset Manager",
+    series: "SEC Filings (BLK 8-K)",
+    companyName: "BlackRock, Inc.",
+    ticker: "BLK",
+    contentType: "filing",
+    type: "sec_json",
+    maxItems: 10,
+    url: "https://data.sec.gov/submissions/CIK0002012383.json",
+    officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0002012383",
+  },
+  {
+    id: "goldman-exchanges-rss",
+    firm: "Goldman Sachs",
+    firmType: "Investment Bank",
+    series: "Exchanges at Goldman Sachs",
+    contentType: "podcast",
+    type: "rss",
+    maxItems: 15,
+    url: "https://feeds.megaphone.fm/GLD9218176758",
+    officialPageUrl: "https://www.goldmansachs.com/insights/goldman-sachs-exchanges",
+  },
+  {
+    id: "goldman-sec-edgar",
+    firm: "Goldman Sachs",
+    firmType: "Investment Bank",
+    series: "SEC Filings (GS 8-K)",
+    companyName: "The Goldman Sachs Group, Inc.",
+    ticker: "GS",
+    contentType: "filing",
+    type: "sec_json",
+    maxItems: 10,
+    url: "https://data.sec.gov/submissions/CIK0000886982.json",
+    officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0000886982",
+  },
+  {
+    id: "apollo-daily-spark-html",
+    firm: "Apollo Global",
+    firmType: "Private Equity",
+    series: "The Daily Spark",
+    contentType: "briefing",
+    type: "html",
+    maxItems: 15,
+    url: "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+    officialPageUrl: "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+    parser: parseApolloDailySpark,
+  },
+  {
+    id: "apollo-sec-edgar",
+    firm: "Apollo Global",
+    firmType: "Private Equity",
+    series: "SEC Filings (APO 8-K)",
+    companyName: "Apollo Global Management, Inc.",
+    ticker: "APO",
+    contentType: "filing",
+    type: "sec_json",
+    maxItems: 10,
+    url: "https://data.sec.gov/submissions/CIK0001858681.json",
+    officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001858681",
+  },
+  {
+    id: "kkr-sec-edgar",
+    firm: "KKR",
+    firmType: "Private Equity",
+    series: "SEC Filings (KKR 8-K)",
+    companyName: "KKR & Co. Inc.",
+    ticker: "KKR",
+    contentType: "filing",
+    type: "sec_json",
+    maxItems: 10,
+    url: "https://data.sec.gov/submissions/CIK0001404912.json",
+    officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001404912",
+  },
+  {
+    id: "blue-owl-sec-edgar",
+    firm: "Blue Owl Capital",
+    firmType: "Private Equity",
+    series: "SEC Filings (OWL 8-K)",
+    companyName: "Blue Owl Capital Inc.",
+    ticker: "OWL",
+    contentType: "filing",
+    type: "sec_json",
+    maxItems: 10,
+    url: "https://data.sec.gov/submissions/CIK0001823945.json",
+    officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001823945",
+  },
+  {
+    id: "brookfield-sec-edgar",
+    firm: "Brookfield",
+    firmType: "Asset Manager",
+    series: "SEC Filings (BAM 8-K)",
+    companyName: "Brookfield Asset Management Ltd.",
+    ticker: "BAM",
+    contentType: "filing",
+    type: "sec_json",
+    maxItems: 10,
+    url: "https://data.sec.gov/submissions/CIK0001937926.json",
+    officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001937926",
+  },
+  {
+    id: "oaktree-marks-rss",
+    firm: "Oaktree Capital",
+    firmType: "Asset Manager",
+    series: "The Memo by Howard Marks",
+    contentType: "article",
+    type: "rss",
+    maxItems: 10,
+    url: "https://rss.art19.com/the-memo-by-howard-marks",
+    officialPageUrl: "https://www.oaktreecapital.com/insights/memos",
+  },
+  {
+    id: "sequoia-training-data-rss",
+    firm: "Sequoia Capital",
+    firmType: "Venture Capital",
+    series: "Training Data",
+    contentType: "podcast",
+    type: "rss",
+    maxItems: 12,
+    url: "https://feeds.megaphone.fm/trainingdata",
+    officialPageUrl: "https://www.sequoiacap.com/podcast/",
+  },
+  {
+    id: "sequoia-stories-rss",
+    firm: "Sequoia Capital",
+    firmType: "Venture Capital",
+    series: "Sequoia Stories & Research",
+    contentType: "article",
+    type: "rss",
+    maxItems: 15,
+    url: "https://www.sequoiacap.com/feed/",
+    officialPageUrl: "https://www.sequoiacap.com/stories/",
+  },
+  {
+    id: "a16z-show-rss",
+    firm: "Andreessen Horowitz",
+    firmType: "Venture Capital",
+    series: "The a16z Show",
+    contentType: "podcast",
+    type: "rss",
+    maxItems: 15,
+    url: "https://feeds.simplecast.com/JGE3yC0V",
+    officialPageUrl: "https://a16z.com/podcasts/",
+  },
   // --- Official Chip & Infra Builders (Chip Development Layer) ---
   {
     id: "nvidia-blog-rss",
@@ -1240,6 +1397,47 @@ function parseBlackstoneInsights(html, source) {
   return items;
 }
 
+function parseApolloDailySpark(html, source) {
+  const $ = cheerio.load(html);
+  const items = [];
+
+  $(".blog-detail").each((_, el) => {
+    const title = cleanText($(el).find("h2, h3").first().text(), 220);
+    const href =
+      $(el).find("a[href*='/daily-spark/']").first().attr("href") ||
+      $(el).find("h2 a, h3 a").first().attr("href");
+    const url = resolveUrl(href, source.url);
+    if (!title || !url || url === source.url) return;
+
+    const dateMatch = $(el)
+      .text()
+      .match(
+        /(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},?\s+202\d/i
+      );
+    const dateText =
+      $(el).find("time").first().attr("datetime") ||
+      $(el).find("[class*='date']").first().text() ||
+      (dateMatch ? dateMatch[0] : "");
+
+    const desc =
+      $(el)
+        .find("p")
+        .map((__, p) => cleanText($(p).text(), 360))
+        .get()
+        .find((t) => t.length >= 35 && t !== title) || "";
+
+    items.push({
+      title,
+      url,
+      publishedAt: toIsoDate(dateText),
+      summary: desc,
+      fullText: `${title} ${desc}`,
+    });
+  });
+
+  return items;
+}
+
 function parseBlackstonePress(html, source) {
   const $ = cheerio.load(html);
   const items = [...extractJsonLdItems($, source.url)];
@@ -1675,6 +1873,7 @@ const CATEGORY_BY_FIRM_TYPE = {
   "Asset Manager": "financial",
   "Investment Bank": "financial",
   "Private Equity": "financial",
+  "Venture Capital": "financial",
   "Chip & Infra Builders": "chip_builders",
   "Cloud & AI Labs": "cloud_labs",
   "Infrastructure & Datacenters": "infrastructure",

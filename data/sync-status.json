@@ -1,31 +1,37 @@
 {
-  "generatedAt": "2026-12-16T22:04:56.471Z",
+  "generatedAt": "2026-12-17T13:48:45.703Z",
   "summary": {
-    "totalItems": 673,
-    "aiRelatedCount": 570,
+    "totalItems": 793,
+    "aiRelatedCount": 642,
     "byFirm": {
+      "Data Center Dynamics": 54,
+      "Goldman Sachs": 18,
+      "Meta": 50,
+      "Apollo Global": 19,
+      "OpenAI": 41,
+      "Databricks": 43,
       "Morgan Stanley": 35,
       "AWS": 58,
       "Google DeepMind": 21,
       "Google Cloud": 67,
       "Utility Dive": 16,
-      "Data Center Dynamics": 40,
       "GitHub": 18,
       "NVIDIA": 44,
       "Micron Technology": 8,
       "Salesforce": 25,
       "Broadcom": 11,
-      "Databricks": 42,
-      "Meta": 49,
       "Equinix": 15,
       "Hugging Face": 35,
+      "Andreessen Horowitz": 15,
+      "Sequoia Capital": 21,
       "AMD": 36,
-      "OpenAI": 40,
+      "Brookfield": 9,
       "Oracle": 17,
       "Microsoft": 12,
       "Microsoft Azure": 13,
       "J.P. Morgan": 9,
-      "BlackRock": 1,
+      "BlackRock": 12,
+      "KKR": 5,
       "Digital Realty": 8,
       "Constellation Energy": 3,
       "Marvell Technology": 6,
@@ -33,15 +39,17 @@
       "Palantir": 4,
       "Vertiv": 6,
       "Intel": 2,
+      "Oaktree Capital": 2,
       "Blackstone": 11,
+      "Blue Owl Capital": 3,
       "Google": 17,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 193,
-      "Chip Development": 161,
-      "Compute": 251,
-      "Power": 86
+      "Datacenters": 219,
+      "Chip Development": 171,
+      "Compute": 267,
+      "Power": 105
     }
   },
   "sourceStatus": [
@@ -212,6 +220,175 @@
       "itemCount": 0,
       "filteredOut": 0,
       "error": "HTTP 403 Forbidden",
+      "retainedCount": 0
+    },
+    {
+      "id": "blackrock-the-bid-rss",
+      "firm": "BlackRock",
+      "series": "The Bid (Podcast)",
+      "type": "rss",
+      "url": "https://rss.art19.com/the-bid",
+      "officialPageUrl": "https://www.blackrock.com/corporate/insights/the-bid",
+      "status": "ok",
+      "itemCount": 12,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "blackrock-sec-edgar",
+      "firm": "BlackRock",
+      "series": "SEC Filings (BLK 8-K)",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0002012383",
+      "status": "ok",
+      "itemCount": 10,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "goldman-exchanges-rss",
+      "firm": "Goldman Sachs",
+      "series": "Exchanges at Goldman Sachs",
+      "type": "rss",
+      "url": "https://feeds.megaphone.fm/GLD9218176758",
+      "officialPageUrl": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges",
+      "status": "ok",
+      "itemCount": 15,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "goldman-sec-edgar",
+      "firm": "Goldman Sachs",
+      "series": "SEC Filings (GS 8-K)",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0000886982.json",
+      "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0000886982",
+      "status": "ok",
+      "itemCount": 10,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "apollo-daily-spark-html",
+      "firm": "Apollo Global",
+      "series": "The Daily Spark",
+      "type": "html",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+      "officialPageUrl": "https://www.apollo.com/wealth/insights-news/insights/daily-spark",
+      "status": "ok",
+      "itemCount": 10,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "apollo-sec-edgar",
+      "firm": "Apollo Global",
+      "series": "SEC Filings (APO 8-K)",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0001858681.json",
+      "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001858681",
+      "status": "ok",
+      "itemCount": 10,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "kkr-sec-edgar",
+      "firm": "KKR",
+      "series": "SEC Filings (KKR 8-K)",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0001404912.json",
+      "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001404912",
+      "status": "ok",
+      "itemCount": 10,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "blue-owl-sec-edgar",
+      "firm": "Blue Owl Capital",
+      "series": "SEC Filings (OWL 8-K)",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0001823945.json",
+      "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001823945",
+      "status": "ok",
+      "itemCount": 10,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "brookfield-sec-edgar",
+      "firm": "Brookfield",
+      "series": "SEC Filings (BAM 8-K)",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0001937926.json",
+      "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001937926",
+      "status": "ok",
+      "itemCount": 10,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "oaktree-marks-rss",
+      "firm": "Oaktree Capital",
+      "series": "The Memo by Howard Marks",
+      "type": "rss",
+      "url": "https://rss.art19.com/the-memo-by-howard-marks",
+      "officialPageUrl": "https://www.oaktreecapital.com/insights/memos",
+      "status": "ok",
+      "itemCount": 10,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "sequoia-training-data-rss",
+      "firm": "Sequoia Capital",
+      "series": "Training Data",
+      "type": "rss",
+      "url": "https://feeds.megaphone.fm/trainingdata",
+      "officialPageUrl": "https://www.sequoiacap.com/podcast/",
+      "status": "ok",
+      "itemCount": 12,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "sequoia-stories-rss",
+      "firm": "Sequoia Capital",
+      "series": "Sequoia Stories & Research",
+      "type": "rss",
+      "url": "https://www.sequoiacap.com/feed/",
+      "officialPageUrl": "https://www.sequoiacap.com/stories/",
+      "status": "ok",
+      "itemCount": 15,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "a16z-show-rss",
+      "firm": "Andreessen Horowitz",
+      "series": "The a16z Show",
+      "type": "rss",
+      "url": "https://feeds.simplecast.com/JGE3yC0V",
+      "officialPageUrl": "https://a16z.com/podcasts/",
+      "status": "ok",
+      "itemCount": 15,
+      "filteredOut": 0,
+      "error": null,
       "retainedCount": 0
     },
     {
@@ -420,7 +597,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "meta-newsroom-rss",
@@ -576,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 20
+      "retainedCount": 34
     },
     {
       "id": "utility-dive-rss",
@@ -602,7 +779,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 28
+      "retainedCount": 29
     },
     {
       "id": "deepmind-blog-rss",
@@ -641,7 +818,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 32
+      "retainedCount": 33
     },
     {
       "id": "github-blog-rss",

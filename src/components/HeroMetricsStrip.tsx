@@ -136,7 +136,7 @@ export function HeroMetricsStrip({
 
           <div>
             <p className="text-xs text-[#66645E] dark:text-[#9E9B93]">
-              Multi-Layer Entities
+              Multi-Layer Companies
             </p>
             <p className="mt-1 font-mono text-2xl sm:text-3xl font-semibold text-[#141413] dark:text-[#F4F3EF] tabular-nums">
               {multiLayerCount}
@@ -145,7 +145,7 @@ export function HeroMetricsStrip({
               </span>
             </p>
             <p className="mt-1 text-xs text-[#787670] dark:text-[#8F8C84]">
-              Companies &amp; leaders spanning 2–4 layers
+              Companies spanning 2–4 layers
             </p>
           </div>
 

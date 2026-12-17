@@ -7,10 +7,10 @@ import {
 } from 'react';
 import {
   ArrowDownUp,
+  ArrowLeft,
   Building2,
   Layers,
   Search,
-  User,
   X,
 } from 'lucide-react';
 import {
@@ -51,7 +51,7 @@ interface StackExplorerProps {
   onOpenArticle: (article: CapStackArticle) => void;
 }
 
-type EntityFilter = 'all' | 'multi' | 'fullstack' | 'company' | 'person';
+type EntityFilter = 'all' | 'multi' | 'fullstack';
 type StackOrder = 'app-top' | 'chip-first';
 
 interface ConnectorPath {
@@ -77,6 +77,32 @@ export function StackExplorer({
   const [entityFilter, setEntityFilter] = useState<EntityFilter>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [hoveredEntityId, setHoveredEntityId] = useState<string | null>(null);
+  const [inspectorHistory, setInspectorHistory] = useState<InspectorTarget[]>(
+    []
+  );
+
+  const selectWithHistory = (next: InspectorTarget) => {
+    if (next.kind === inspector.kind && next.id === inspector.id) return;
+    setInspectorHistory((prev) => [...prev.slice(-9), inspector]);
+    onSelectInspector(next);
+  };
+
+  const handleGoBack = () => {
+    setInspectorHistory((prev) => {
+      if (prev.length === 0) return prev;
+      const last = prev[prev.length - 1];
+      onSelectInspector(last);
+      return prev.slice(0, -1);
+    });
+  };
+
+  const getInspectorLabel = (target: InspectorTarget): string => {
+    if (target.kind === 'layer') return LAYER_MAP[target.id].shortName;
+    if (target.kind === 'entity') {
+      return entities.find((e) => e.id === target.id)?.name ?? 'Company';
+    }
+    return INVESTORS.find((inv) => inv.id === target.id)?.name ?? 'Investor';
+  };
 
   const stackContainerRef = useRef<HTMLDivElement | null>(null);
   const nodeRefs = useRef<Record<string, HTMLButtonElement | null>>({});
@@ -95,8 +121,6 @@ export function StackExplorer({
     return entities.filter((e) => {
       if (entityFilter === 'multi' && e.layers.length < 2) return false;
       if (entityFilter === 'fullstack' && e.layers.length < 3) return false;
-      if (entityFilter === 'company' && e.type !== 'company') return false;
-      if (entityFilter === 'person' && e.type !== 'person') return false;
       if (q) {
         const hay = `${e.name} ${e.category} ${e.flagshipProducts.join(' ')} ${Object.values(
           e.layerRoles
@@ -179,18 +203,19 @@ export function StackExplorer({
   }, [tracedEntityId, stackOrder, entityFilter, searchQuery]);
 
   const filterButtons: { id: EntityFilter; label: string }[] = [
-    { id: 'all', label: 'All Entities' },
+    { id: 'all', label: 'All Companies' },
     { id: 'multi', label: 'Multi-Layer (2+)' },
     { id: 'fullstack', label: 'Full-Stack (3–4)' },
-    { id: 'company', label: 'Companies' },
-    { id: 'person', label: 'Key Leaders' },
   ];
 
   const railStroke = theme === 'dark' ? '#F4F3EF' : '#141413';
   const railHalo = theme === 'dark' ? '#0E0E0D' : '#FFFFFF';
 
   return (
-    <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <section
+      id="stack-workspace"
+      className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-8 scroll-mt-20"
+    >
       {/* Toolbar: Filters, Search & Stack Orientation */}
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-[#E4E2DC] dark:border-[#262522]">
         <div className="flex flex-wrap items-center gap-3">
@@ -248,7 +273,7 @@ export function StackExplorer({
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Search company, person, chip..."
+            placeholder="Search company, chip, cloud..."
             className="w-full pl-9 pr-8 py-2 text-sm bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2E2D29] rounded-lg text-[#141413] dark:text-[#F4F3EF] placeholder:text-[#8F8C84] focus:outline-none focus:border-[#141413] dark:focus:border-[#F4F3EF]"
           />
           {searchQuery && (
@@ -283,6 +308,20 @@ export function StackExplorer({
                 .map((lid) => `L${LAYER_MAP[lid].order} ${LAYER_MAP[lid].shortName}`)
                 .join(' / ')}
             </span>
+            {inspector.kind === 'entity' && hoveredEntityId === null && (
+              <button
+                type="button"
+                onClick={() =>
+                  selectWithHistory({
+                    kind: 'layer',
+                    id: tracedEntity.layers[0] ?? 'infrastructure',
+                  })
+                }
+                className="ml-1 text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
+              >
+                Clear
+              </button>
+            )}
           </div>
         ) : inspectedInvestor ? (
           <div className="flex flex-wrap items-center gap-2">
@@ -293,15 +332,31 @@ export function StackExplorer({
             <span>
               {inspectedInvestor.investorClass} · {inspectedInvestor.estimatedAiCapital}
             </span>
+            <button
+              type="button"
+              onClick={() => {
+                if (inspectorHistory.length > 0) {
+                  handleGoBack();
+                } else {
+                  onSelectInspector({
+                    kind: 'layer',
+                    id: inspectedInvestor.layers[0] ?? 'infrastructure',
+                  });
+                }
+              }}
+              className="ml-1 text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
+            >
+              Clear highlight
+            </button>
           </div>
         ) : (
           <span>
-            Hover or click any company or person to trace their presence across all 4
+            Hover or click any company to trace its presence across all 4
             layers. Click a layer header to view spend, backers &amp; live CapStack wire.
           </span>
         )}
         <span className="font-mono text-[#787670] dark:text-[#9E9B93] tabular-nums">
-          Showing {filteredEntities.length} entities · {year} estimates
+          Showing {filteredEntities.length} companies · {year} estimates
         </span>
       </div>
 
@@ -369,7 +424,8 @@ export function StackExplorer({
             return (
               <article
                 key={layer.id}
-                className={`relative bg-[#FFFFFF] dark:bg-[#171715] rounded-xl border transition-colors ${
+                id={`stack-layer-${layer.id}`}
+                className={`relative scroll-mt-24 bg-[#FFFFFF] dark:bg-[#171715] rounded-xl border transition-colors ${
                   isLayerSelected
                     ? 'border-[#141413] dark:border-[#F4F3EF] ring-1 ring-[#141413]/10 dark:ring-[#F4F3EF]/10'
                     : isLayerPartOfTrace || isLayerPartOfInvestor
@@ -389,7 +445,7 @@ export function StackExplorer({
                     <button
                       type="button"
                       onClick={() =>
-                        onSelectInspector({ kind: 'layer', id: layer.id })
+                        selectWithHistory({ kind: 'layer', id: layer.id })
                       }
                       className="text-left group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] rounded-sm"
                     >
@@ -487,7 +543,8 @@ export function StackExplorer({
                           const isTraced = tracedEntityId === entity.id;
                           const isPortfolioHit =
                             inspectedInvestor !== null &&
-                            inspectedInvestor.portfolioIds.includes(entity.id);
+                            (inspectedInvestor.portfolioIds.includes(entity.id) ||
+                              entity.backers.includes(inspectedInvestor.id));
 
                           const isDimmed =
                             (tracedEntityId !== null && !isTraced) ||
@@ -498,6 +555,7 @@ export function StackExplorer({
                           return (
                             <button
                               key={`${layer.id}-${entity.id}`}
+                              data-entity-id={entity.id}
                               ref={(el) => {
                                 nodeRefs.current[`${layer.id}::${entity.id}`] =
                                   el;
@@ -506,38 +564,27 @@ export function StackExplorer({
                               onMouseEnter={() => setHoveredEntityId(entity.id)}
                               onMouseLeave={() => setHoveredEntityId(null)}
                               onClick={() =>
-                                onSelectInspector({
+                                selectWithHistory({
                                   kind: 'entity',
                                   id: entity.id,
                                 })
                               }
-                              className={`relative z-10 inline-flex items-center gap-2 px-3 py-2 rounded-lg border text-left transition-all duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] ${
+                              className={`relative z-10 scroll-mt-28 inline-flex items-center gap-2 px-3 py-2 rounded-lg border text-left transition-all duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] ${
                                 isSelected || isTraced
                                   ? 'bg-[#141413] dark:bg-[#F4F3EF] text-[#F8F7F4] dark:text-[#141413] border-[#141413] dark:border-[#F4F3EF] z-30'
                                   : isPortfolioHit
                                   ? 'bg-[#EFF6FF] dark:bg-[#172554]/50 text-[#141413] dark:text-[#F4F3EF] border-[#1D4ED8] dark:border-[#60A5FA]'
                                   : 'bg-[#F8F7F4] dark:bg-[#1E1D1B] text-[#141413] dark:text-[#F4F3EF] border-[#E4E2DC] dark:border-[#2E2D29] hover:border-[#8F8C84] dark:hover:border-[#66645E] hover:bg-[#FFFFFF] dark:hover:bg-[#252421]'
-                              } ${isDimmed ? 'opacity-35' : 'opacity-100'}`}
+                              } ${isDimmed ? 'opacity-70' : 'opacity-100'}`}
                             >
-                              {entity.type === 'person' ? (
-                                <User
-                                  className={`w-3.5 h-3.5 shrink-0 ${
-                                    isSelected || isTraced
-                                      ? 'text-[#D6D3CB] dark:text-[#52524E]'
-                                      : 'text-[#66645E] dark:text-[#9E9B93]'
-                                  }`}
-                                  aria-hidden="true"
-                                />
-                              ) : (
-                                <Building2
-                                  className={`w-3.5 h-3.5 shrink-0 ${
-                                    isSelected || isTraced
-                                      ? 'text-[#D6D3CB] dark:text-[#52524E]'
-                                      : 'text-[#66645E] dark:text-[#9E9B93]'
-                                  }`}
-                                  aria-hidden="true"
-                                />
-                              )}
+                              <Building2
+                                className={`w-3.5 h-3.5 shrink-0 ${
+                                  isSelected || isTraced
+                                    ? 'text-[#D6D3CB] dark:text-[#52524E]'
+                                    : 'text-[#66645E] dark:text-[#9E9B93]'
+                                }`}
+                                aria-hidden="true"
+                              />
 
                               <span className="text-xs sm:text-[13px] font-medium whitespace-nowrap">
                                 {entity.name}
@@ -576,7 +623,7 @@ export function StackExplorer({
                               <button
                                 type="button"
                                 onClick={() =>
-                                  onSelectInspector({
+                                  selectWithHistory({
                                     kind: 'investor',
                                     id: inv.id,
                                   })
@@ -601,7 +648,7 @@ export function StackExplorer({
                               <button
                                 type="button"
                                 onClick={() =>
-                                  onSelectInspector({
+                                  selectWithHistory({
                                     kind: 'investor',
                                     id: inv.id,
                                   })
@@ -626,7 +673,7 @@ export function StackExplorer({
                               <button
                                 type="button"
                                 onClick={() =>
-                                  onSelectInspector({
+                                  selectWithHistory({
                                     kind: 'investor',
                                     id: inv.id,
                                   })
@@ -670,6 +717,24 @@ export function StackExplorer({
 
         {/* RIGHT COLUMN: Sticky Contextual Dossier Inspector */}
         <aside className="xl:col-span-4 xl:sticky xl:top-20 bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2A2925] rounded-xl p-6">
+          {inspectorHistory.length > 0 && (
+            <div className="mb-4 pb-3 border-b border-[#ECEAE4] dark:border-[#262522]">
+              <button
+                type="button"
+                onClick={handleGoBack}
+                className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
+              >
+                <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>
+                  Back to{' '}
+                  {getInspectorLabel(
+                    inspectorHistory[inspectorHistory.length - 1]
+                  )}
+                </span>
+              </button>
+            </div>
+          )}
+
           {inspector.kind === 'layer' && (
             <LayerDossier
               layerId={inspector.id}
@@ -677,9 +742,14 @@ export function StackExplorer({
               entities={entities}
               articles={articles}
               theme={theme}
-              onSelectEntity={(id) => onSelectInspector({ kind: 'entity', id })}
+              onSelectEntity={(id) => {
+                selectWithHistory({ kind: 'entity', id });
+                document
+                  .querySelector(`[data-entity-id="${CSS.escape(id)}"]`)
+                  ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              }}
               onSelectInvestor={(id) =>
-                onSelectInspector({ kind: 'investor', id })
+                selectWithHistory({ kind: 'investor', id })
               }
               onOpenArticle={onOpenArticle}
               onJumpToWire={onJumpToWire}
@@ -690,9 +760,14 @@ export function StackExplorer({
             <EntityDossier
               entity={entities.find((e) => e.id === inspector.id)}
               articles={articles}
-              onSelectLayer={(id) => onSelectInspector({ kind: 'layer', id })}
+              onSelectLayer={(id) => {
+                selectWithHistory({ kind: 'layer', id });
+                document
+                  .getElementById(`stack-layer-${id}`)
+                  ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }}
               onSelectInvestor={(id) =>
-                onSelectInspector({ kind: 'investor', id })
+                selectWithHistory({ kind: 'investor', id })
               }
               onOpenArticle={onOpenArticle}
             />
@@ -703,8 +778,18 @@ export function StackExplorer({
               investor={INVESTORS.find((inv) => inv.id === inspector.id)}
               entities={entities}
               articles={articles}
-              onSelectLayer={(id) => onSelectInspector({ kind: 'layer', id })}
-              onSelectEntity={(id) => onSelectInspector({ kind: 'entity', id })}
+              onSelectLayer={(id) => {
+                selectWithHistory({ kind: 'layer', id });
+                document
+                  .getElementById(`stack-layer-${id}`)
+                  ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }}
+              onSelectEntity={(id) => {
+                selectWithHistory({ kind: 'entity', id });
+                document
+                  .querySelector(`[data-entity-id="${CSS.escape(id)}"]`)
+                  ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              }}
               onOpenArticle={onOpenArticle}
             />
           )}
@@ -946,7 +1031,7 @@ function LayerDossier({
       {multiLayerInThis.length > 0 && (
         <div className="mt-5 border-t border-[#ECEAE4] dark:border-[#262522] pt-4">
           <p className="text-xs font-medium text-[#141413] dark:text-[#F4F3EF] mb-2">
-            Cross-Layer Leaders Here
+            Cross-Layer Companies Here
           </p>
           <div className="flex flex-wrap gap-x-3 gap-y-1.5 text-xs">
             {multiLayerInThis.slice(0, 8).map((e) => (
@@ -988,7 +1073,7 @@ function EntityDossier({
   if (!entity) {
     return (
       <div className="py-12 text-center text-sm text-[#787670] dark:text-[#9E9B93]">
-        Select a company, leader, or layer to inspect details.
+        Select a company or layer to inspect details.
       </div>
     );
   }
@@ -1007,9 +1092,7 @@ function EntityDossier({
   return (
     <div>
       <div className="flex items-center justify-between gap-2 text-xs text-[#66645E] dark:text-[#9E9B93]">
-        <span>
-          {entity.type === 'person' ? 'Key Leader' : 'Company'} · {entity.category}
-        </span>
+        <span>Company · {entity.category}</span>
         <span className="font-mono font-medium text-[#141413] dark:text-[#F4F3EF]">
           {entity.layers.length} {entity.layers.length === 1 ? 'Layer' : 'Layers'}
         </span>

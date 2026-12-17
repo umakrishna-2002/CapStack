@@ -173,10 +173,7 @@ export function EditorialFooter({
               <li key={layer.id}>
                 <button
                   type="button"
-                  onClick={() => {
-                    onSelectLayer(layer.id);
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                  }}
+                  onClick={() => onSelectLayer(layer.id)}
                   className="text-left text-[#52524E] dark:text-[#B5B2A8] hover:text-[#141413] dark:hover:text-[#F4F3EF] hover:underline cursor-pointer inline-flex items-baseline gap-1.5"
                 >
                   <span

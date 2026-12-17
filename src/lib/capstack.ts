@@ -105,7 +105,12 @@ export const ATLAS_LAYER_TO_CAPSTACK: Record<LayerId, CapStackLayerTag> = {
   application: 'apps',
 };
 
-const CAPITAL_TYPES = new Set(['Asset Manager', 'Investment Bank', 'Private Equity']);
+const CAPITAL_TYPES = new Set([
+  'Asset Manager',
+  'Investment Bank',
+  'Private Equity',
+  'Venture Capital',
+]);
 
 const AI_LAYER_TO_TAG: Record<string, CapStackLayerTag> = {
   'Chip Development': 'chips',
@@ -232,16 +237,6 @@ const ENTITY_ID_TO_CAPSTACK_FIRMS: Record<string, string[]> = {
   huggingface: ['Hugging Face'],
   palantir: ['Palantir'],
   salesforce: ['Salesforce'],
-  'jensen-huang': ['NVIDIA'],
-  'satya-nadella': ['Microsoft', 'Microsoft Azure', 'GitHub'],
-  'demis-hassabis': ['Google DeepMind', 'Google'],
-  'sam-altman': ['OpenAI'],
-  'lisa-su': ['AMD'],
-  'sundar-pichai': ['Google', 'Google Cloud', 'Google DeepMind'],
-  'mark-zuckerberg': ['Meta'],
-  'andy-jassy': ['AWS'],
-  'larry-ellison': ['Oracle'],
-  'masayoshi-son': ['Arm'],
 };
 
 // Explicit mapping from Atlas investor IDs -> CapStack firm names
@@ -251,6 +246,13 @@ const INVESTOR_ID_TO_CAPSTACK_FIRMS: Record<string, string[]> = {
   'blackrock-gip': ['BlackRock'],
   blackstone: ['Blackstone'],
   fidelity: ['Fidelity'],
+  goldman: ['Goldman Sachs'],
+  apollo: ['Apollo Global'],
+  kkr: ['KKR'],
+  'blue-owl': ['Blue Owl Capital'],
+  brookfield: ['Brookfield'],
+  sequoia: ['Sequoia Capital'],
+  a16z: ['Andreessen Horowitz'],
 };
 
 // Reverse lookup from CapStack firm name -> Atlas target (entity or investor)

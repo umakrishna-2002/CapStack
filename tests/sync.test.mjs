@@ -296,8 +296,31 @@ describe("Category grouping", () => {
     assert.equal(cat("GitHub"), "applications");
     assert.equal(cat("Palantir"), "applications");
     assert.equal(cat("Blackstone"), "financial");
+    assert.equal(cat("Sequoia Capital"), "financial");
+    assert.equal(cat("Goldman Sachs"), "financial");
+    assert.equal(cat("Apollo Global"), "financial");
     assert.equal(cat("NVIDIA"), "chip_builders");
     assert.equal(getCategoryForFirmType("Unknown"), "other");
+  });
+
+  it("registers expanded institutional capital RSS, HTML, and SEC 8-K feeds", () => {
+    for (const id of [
+      "blackrock-the-bid-rss",
+      "goldman-exchanges-rss",
+      "apollo-daily-spark-html",
+      "oaktree-marks-rss",
+      "sequoia-training-data-rss",
+      "sequoia-stories-rss",
+      "a16z-show-rss",
+      "blackrock-sec-edgar",
+      "goldman-sec-edgar",
+      "apollo-sec-edgar",
+      "kkr-sec-edgar",
+      "blue-owl-sec-edgar",
+      "brookfield-sec-edgar",
+    ]) {
+      assert.ok(SOURCES.find((s) => s.id === id), `Missing source: ${id}`);
+    }
   });
 });
 

@@ -77,15 +77,32 @@ export function StackExplorer({
   const [entityFilter, setEntityFilter] = useState<EntityFilter>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [hoveredEntityId, setHoveredEntityId] = useState<string | null>(null);
+  const [mobileSheetOpen, setMobileSheetOpen] = useState(false);
   const [inspectorHistory, setInspectorHistory] = useState<InspectorTarget[]>(
     []
   );
 
-  const selectWithHistory = (next: InspectorTarget) => {
+  const openMobileSheetIfSmall = () => {
+    if (typeof window !== 'undefined' && window.innerWidth < 1280) {
+      setMobileSheetOpen(true);
+    }
+  };
+
+  const selectWithHistory = (next: InspectorTarget, openSheet = true) => {
+    if (openSheet) openMobileSheetIfSmall();
     if (next.kind === inspector.kind && next.id === inspector.id) return;
     setInspectorHistory((prev) => [...prev.slice(-9), inspector]);
     onSelectInspector(next);
   };
+
+  useEffect(() => {
+    if (!mobileSheetOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMobileSheetOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [mobileSheetOpen]);
 
   const handleGoBack = () => {
     setInspectorHistory((prev) => {
@@ -214,7 +231,7 @@ export function StackExplorer({
   return (
     <section
       id="stack-workspace"
-      className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-8 scroll-mt-20"
+      className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 scroll-mt-28 md:scroll-mt-20"
     >
       {/* Toolbar: Filters, Search & Stack Orientation */}
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-[#E4E2DC] dark:border-[#262522]">
@@ -360,6 +377,25 @@ export function StackExplorer({
         </span>
       </div>
 
+      {/* Mobile/Tablet Quick Dossier Bar (< xl) */}
+      <div className="mt-3 xl:hidden flex items-center justify-between gap-3 px-4 py-3 bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2A2925] rounded-lg">
+        <div className="min-w-0">
+          <span className="block text-[10px] font-medium uppercase tracking-wider text-[#787670] dark:text-[#9E9B93]">
+            Selected Dossier
+          </span>
+          <span className="block text-sm font-medium text-[#141413] dark:text-[#F4F3EF] truncate">
+            {getInspectorLabel(inspector)}
+          </span>
+        </div>
+        <button
+          type="button"
+          onClick={() => setMobileSheetOpen(true)}
+          className="px-3 py-1.5 text-xs font-medium text-[#F8F7F4] dark:text-[#141413] bg-[#141413] dark:bg-[#F4F3EF] rounded-md whitespace-nowrap shrink-0 cursor-pointer"
+        >
+          Open Dossier →
+        </button>
+      </div>
+
       {/* Main 2-Column Workspace */}
       <div className="mt-4 grid grid-cols-1 xl:grid-cols-12 gap-8 items-start">
         <div ref={stackContainerRef} className="xl:col-span-8 relative space-y-5">
@@ -425,7 +461,7 @@ export function StackExplorer({
               <article
                 key={layer.id}
                 id={`stack-layer-${layer.id}`}
-                className={`relative scroll-mt-24 bg-[#FFFFFF] dark:bg-[#171715] rounded-xl border transition-colors ${
+                className={`relative scroll-mt-32 md:scroll-mt-24 bg-[#FFFFFF] dark:bg-[#171715] rounded-xl border transition-colors ${
                   isLayerSelected
                     ? 'border-[#141413] dark:border-[#F4F3EF] ring-1 ring-[#141413]/10 dark:ring-[#F4F3EF]/10'
                     : isLayerPartOfTrace || isLayerPartOfInvestor
@@ -569,7 +605,7 @@ export function StackExplorer({
                                   id: entity.id,
                                 })
                               }
-                              className={`relative z-10 scroll-mt-28 inline-flex items-center gap-2 px-3 py-2 rounded-lg border text-left transition-all duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] ${
+                              className={`relative z-10 scroll-mt-36 md:scroll-mt-28 inline-flex items-center gap-2 px-3 py-2 rounded-lg border text-left transition-all duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] ${
                                 isSelected || isTraced
                                   ? 'bg-[#141413] dark:bg-[#F4F3EF] text-[#F8F7F4] dark:text-[#141413] border-[#141413] dark:border-[#F4F3EF] z-30'
                                   : isPortfolioHit
@@ -715,8 +751,8 @@ export function StackExplorer({
           })}
         </div>
 
-        {/* RIGHT COLUMN: Sticky Contextual Dossier Inspector */}
-        <aside className="xl:col-span-4 xl:sticky xl:top-20 bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2A2925] rounded-xl p-6">
+        {/* RIGHT COLUMN (Desktop xl+): Sticky Contextual Dossier Inspector */}
+        <aside className="hidden xl:block xl:col-span-4 xl:sticky xl:top-20 bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2A2925] rounded-xl p-6">
           {inspectorHistory.length > 0 && (
             <div className="mb-4 pb-3 border-b border-[#ECEAE4] dark:border-[#262522]">
               <button
@@ -743,13 +779,13 @@ export function StackExplorer({
               articles={articles}
               theme={theme}
               onSelectEntity={(id) => {
-                selectWithHistory({ kind: 'entity', id });
+                selectWithHistory({ kind: 'entity', id }, false);
                 document
                   .querySelector(`[data-entity-id="${CSS.escape(id)}"]`)
                   ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
               }}
               onSelectInvestor={(id) =>
-                selectWithHistory({ kind: 'investor', id })
+                selectWithHistory({ kind: 'investor', id }, false)
               }
               onOpenArticle={onOpenArticle}
               onJumpToWire={onJumpToWire}
@@ -761,13 +797,13 @@ export function StackExplorer({
               entity={entities.find((e) => e.id === inspector.id)}
               articles={articles}
               onSelectLayer={(id) => {
-                selectWithHistory({ kind: 'layer', id });
+                selectWithHistory({ kind: 'layer', id }, false);
                 document
                   .getElementById(`stack-layer-${id}`)
                   ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
               }}
               onSelectInvestor={(id) =>
-                selectWithHistory({ kind: 'investor', id })
+                selectWithHistory({ kind: 'investor', id }, false)
               }
               onOpenArticle={onOpenArticle}
             />
@@ -779,13 +815,13 @@ export function StackExplorer({
               entities={entities}
               articles={articles}
               onSelectLayer={(id) => {
-                selectWithHistory({ kind: 'layer', id });
+                selectWithHistory({ kind: 'layer', id }, false);
                 document
                   .getElementById(`stack-layer-${id}`)
                   ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
               }}
               onSelectEntity={(id) => {
-                selectWithHistory({ kind: 'entity', id });
+                selectWithHistory({ kind: 'entity', id }, false);
                 document
                   .querySelector(`[data-entity-id="${CSS.escape(id)}"]`)
                   ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -795,6 +831,114 @@ export function StackExplorer({
           )}
         </aside>
       </div>
+
+      {/* MOBILE / TABLET SLIDE-OVER DOSSIER DRAWER (< xl) */}
+      {mobileSheetOpen && (
+        <div
+          className="fixed inset-0 z-50 xl:hidden flex justify-end bg-[#141413]/55 backdrop-blur-[2px]"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setMobileSheetOpen(false);
+          }}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Stack dossier details"
+        >
+          <div className="w-full max-w-md bg-[#FFFFFF] dark:bg-[#171715] h-full border-l border-[#E4E2DC] dark:border-[#2A2925] flex flex-col">
+            <div className="px-5 py-3.5 border-b border-[#E4E2DC] dark:border-[#262522] flex items-center justify-between gap-3">
+              {inspectorHistory.length > 0 ? (
+                <button
+                  type="button"
+                  onClick={handleGoBack}
+                  className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer truncate"
+                >
+                  <ArrowLeft className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span className="truncate">
+                    Back to{' '}
+                    {getInspectorLabel(
+                      inspectorHistory[inspectorHistory.length - 1]
+                    )}
+                  </span>
+                </button>
+              ) : (
+                <span className="text-xs font-medium text-[#66645E] dark:text-[#9E9B93]">
+                  Stack Dossier
+                </span>
+              )}
+
+              <button
+                type="button"
+                onClick={() => setMobileSheetOpen(false)}
+                aria-label="Close dossier"
+                className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium text-[#52524E] dark:text-[#B5B2A8] hover:text-[#141413] dark:hover:text-[#F4F3EF] border border-[#E4E2DC] dark:border-[#2E2D29] rounded-md cursor-pointer shrink-0"
+              >
+                <span>Close</span>
+                <X className="w-3.5 h-3.5" aria-hidden="true" />
+              </button>
+            </div>
+
+            <div className="flex-1 overflow-y-auto px-5 py-5">
+              {inspector.kind === 'layer' && (
+                <LayerDossier
+                  layerId={inspector.id}
+                  year={year}
+                  entities={entities}
+                  articles={articles}
+                  theme={theme}
+                  onSelectEntity={(id) =>
+                    selectWithHistory({ kind: 'entity', id }, true)
+                  }
+                  onSelectInvestor={(id) =>
+                    selectWithHistory({ kind: 'investor', id }, true)
+                  }
+                  onOpenArticle={(a) => {
+                    setMobileSheetOpen(false);
+                    onOpenArticle(a);
+                  }}
+                  onJumpToWire={(tab) => {
+                    setMobileSheetOpen(false);
+                    onJumpToWire(tab);
+                  }}
+                />
+              )}
+
+              {inspector.kind === 'entity' && (
+                <EntityDossier
+                  entity={entities.find((e) => e.id === inspector.id)}
+                  articles={articles}
+                  onSelectLayer={(id) =>
+                    selectWithHistory({ kind: 'layer', id }, true)
+                  }
+                  onSelectInvestor={(id) =>
+                    selectWithHistory({ kind: 'investor', id }, true)
+                  }
+                  onOpenArticle={(a) => {
+                    setMobileSheetOpen(false);
+                    onOpenArticle(a);
+                  }}
+                />
+              )}
+
+              {inspector.kind === 'investor' && (
+                <InvestorDossier
+                  investor={INVESTORS.find((inv) => inv.id === inspector.id)}
+                  entities={entities}
+                  articles={articles}
+                  onSelectLayer={(id) =>
+                    selectWithHistory({ kind: 'layer', id }, true)
+                  }
+                  onSelectEntity={(id) =>
+                    selectWithHistory({ kind: 'entity', id }, true)
+                  }
+                  onOpenArticle={(a) => {
+                    setMobileSheetOpen(false);
+                    onOpenArticle(a);
+                  }}
+                />
+              )}
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 }

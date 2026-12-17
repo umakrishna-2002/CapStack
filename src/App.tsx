@@ -252,7 +252,7 @@ export default function App() {
         }
       />
 
-      <main className="flex-1 pt-16">
+      <main className="flex-1 pt-[100px] md:pt-16">
         {activeSection === 'stack' && (
           <HeroMetricsStrip
             year={year}

@@ -28,9 +28,37 @@ export function TopBar({
     { id: 'operations', label: 'Day-to-Day AI' },
   ];
 
+  const renderNavLinks = (mobile = false) =>
+    navItems.map((item) => {
+      const isActive = activeSection === item.id;
+      return (
+        <button
+          key={item.id}
+          type="button"
+          onClick={() => onSelectSection(item.id)}
+          className={`relative h-full inline-flex items-center font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] rounded-sm ${
+            mobile ? 'text-xs px-0.5' : 'text-xs sm:text-sm'
+          } ${
+            isActive
+              ? 'text-[#141413] dark:text-[#F4F3EF]'
+              : 'text-[#66645E] dark:text-[#9E9B93] hover:text-[#141413] dark:hover:text-[#F4F3EF]'
+          }`}
+        >
+          {item.label}
+          {isActive && (
+            <span
+              aria-hidden="true"
+              className="absolute inset-x-0 bottom-0 h-[2px] bg-[#141413] dark:bg-[#F4F3EF]"
+            />
+          )}
+        </button>
+      );
+    });
+
   return (
-    <header className="fixed top-0 inset-x-0 z-40 h-16 bg-[#F8F7F4]/95 dark:bg-[#0E0E0D]/95 backdrop-blur-md border-b border-[#E4E2DC] dark:border-[#262522]">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-between gap-4 sm:gap-8">
+    <header className="fixed top-0 inset-x-0 z-40 bg-[#F8F7F4]/95 dark:bg-[#0E0E0D]/95 backdrop-blur-md border-b border-[#E4E2DC] dark:border-[#262522]">
+      {/* Row 1: Wordmark + Desktop Nav (md+) + Theme Toggle */}
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 h-14 md:h-16 flex items-center justify-between gap-4 sm:gap-8">
         {/* Zone 1: Single-element wordmark */}
         <button
           type="button"
@@ -40,34 +68,12 @@ export function TopBar({
           CapStack Atlas
         </button>
 
-        {/* Zone 2: Clean single-line text navigation */}
+        {/* Zone 2 (Desktop md+): Clean single-line text navigation */}
         <nav
           aria-label="Primary navigation"
-          className="h-full flex items-center gap-5 sm:gap-7 lg:gap-8 overflow-x-auto no-scrollbar"
+          className="hidden md:flex h-full items-center gap-6 lg:gap-8 overflow-x-auto no-scrollbar"
         >
-          {navItems.map((item) => {
-            const isActive = activeSection === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => onSelectSection(item.id)}
-                className={`relative h-full inline-flex items-center text-xs sm:text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] rounded-sm ${
-                  isActive
-                    ? 'text-[#141413] dark:text-[#F4F3EF]'
-                    : 'text-[#66645E] dark:text-[#9E9B93] hover:text-[#141413] dark:hover:text-[#F4F3EF]'
-                }`}
-              >
-                {item.label}
-                {isActive && (
-                  <span
-                    aria-hidden="true"
-                    className="absolute inset-x-0 bottom-0 h-[2px] bg-[#141413] dark:bg-[#F4F3EF]"
-                  />
-                )}
-              </button>
-            );
-          })}
+          {renderNavLinks(false)}
         </nav>
 
         {/* Zone 3: Single display utility action (Read-only interface) */}
@@ -94,6 +100,14 @@ export function TopBar({
           </button>
         </div>
       </div>
+
+      {/* Row 2 (Mobile < md only): Full-width swipeable navigation bar */}
+      <nav
+        aria-label="Mobile primary navigation"
+        className="md:hidden h-11 px-4 border-t border-[#ECEAE4] dark:border-[#22211E] flex items-center gap-5 overflow-x-auto no-scrollbar"
+      >
+        {renderNavLinks(true)}
+      </nav>
     </header>
   );
 }

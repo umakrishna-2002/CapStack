@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { ArrowUpRight, Search, X } from 'lucide-react';
 import {
   EconomyEntity,
@@ -112,6 +112,16 @@ export function CapitalLandscape({
   const [selectedInvestorId, setSelectedInvestorId] = useState<string>(
     INVESTORS[0].id
   );
+  const [mobileDetailOpen, setMobileDetailOpen] = useState(false);
+
+  useEffect(() => {
+    if (!mobileDetailOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMobileDetailOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [mobileDetailOpen]);
 
   const isDark = theme === 'dark';
 
@@ -570,7 +580,15 @@ export function CapitalLandscape({
                     return (
                       <tr
                         key={inv.id}
-                        onClick={() => setSelectedInvestorId(inv.id)}
+                        onClick={() => {
+                          setSelectedInvestorId(inv.id);
+                          if (
+                            typeof window !== 'undefined' &&
+                            window.innerWidth < 1280
+                          ) {
+                            setMobileDetailOpen(true);
+                          }
+                        }}
                         className={`cursor-pointer transition-colors ${
                           isSelected
                             ? 'bg-[#F1EFEA] dark:bg-[#242320]'
@@ -619,125 +637,17 @@ export function CapitalLandscape({
           </div>
         </div>
 
-        {/* Selected Investor Deep Dive Card */}
-        <aside className="xl:col-span-4 xl:sticky xl:top-20 bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2A2925] rounded-xl p-6">
+        {/* Selected Investor Deep Dive Card (Desktop xl+) */}
+        <aside className="hidden xl:block xl:col-span-4 xl:sticky xl:top-20 bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2A2925] rounded-xl p-6">
           {selectedInvestor ? (
-            <div>
-              <div className="flex items-center justify-between text-xs text-[#66645E] dark:text-[#9E9B93]">
-                <span>{selectedInvestor.subType}</span>
-                <span>{selectedInvestor.hq}</span>
-              </div>
-
-              <h3 className="mt-2 font-serif text-2xl font-medium text-[#141413] dark:text-[#F4F3EF]">
-                {selectedInvestor.name}
-              </h3>
-
-              <div className="mt-4 py-3.5 border-y border-[#ECEAE4] dark:border-[#262522]">
-                <p className="text-[11px] text-[#787670] dark:text-[#9E9B93]">
-                  Estimated AI Capital Scope
-                </p>
-                <p className="mt-0.5 font-mono text-sm font-semibold text-[#141413] dark:text-[#F4F3EF]">
-                  {selectedInvestor.estimatedAiCapital}
-                </p>
-                <p className="mt-2 text-[11px] text-[#787670] dark:text-[#9E9B93]">
-                  Financing Instrument
-                </p>
-                <p className="mt-0.5 text-xs text-[#52524E] dark:text-[#B5B2A8]">
-                  {selectedInvestor.instrument}
-                </p>
-              </div>
-
-              <p className="mt-4 text-sm text-[#52524E] dark:text-[#B5B2A8] leading-relaxed">
-                {selectedInvestor.thesis}
-              </p>
-
-              <div className="mt-4 pt-4 border-t border-[#ECEAE4] dark:border-[#262522]">
-                <p className="text-xs font-medium text-[#141413] dark:text-[#F4F3EF] mb-2">
-                  Signature Deals &amp; Commitments
-                </p>
-                <ul className="space-y-1.5 text-xs text-[#52524E] dark:text-[#B5B2A8]">
-                  {selectedInvestor.headlineDeals.map((d, i) => (
-                    <li key={i} className="flex gap-2">
-                      <span className="font-mono text-[#787670] dark:text-[#9E9B93]">
-                        0{i + 1}.
-                      </span>
-                      <span>{d}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div className="mt-4 pt-4 border-t border-[#ECEAE4] dark:border-[#262522]">
-                <p className="text-xs font-medium text-[#141413] dark:text-[#F4F3EF] mb-2">
-                  Mapped Portfolio Entities
-                </p>
-                <div className="flex flex-wrap gap-x-3 gap-y-1.5 text-xs">
-                  {entities
-                    .filter(
-                      (e) =>
-                        selectedInvestor.portfolioIds.includes(e.id) ||
-                        e.backers.includes(selectedInvestor.id)
-                    )
-                    .map((ent) => (
-                      <button
-                        key={ent.id}
-                        type="button"
-                        onClick={() => onInspectEntityInStack(ent.id)}
-                        className="text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
-                      >
-                        {ent.name}
-                      </button>
-                    ))}
-                </div>
-              </div>
-
-              {(() => {
-                const liveResearch = getArticlesForInvestor(
-                  articles,
-                  selectedInvestor.id,
-                  selectedInvestor.name
-                ).slice(0, 3);
-                if (liveResearch.length === 0) return null;
-                return (
-                  <div className="mt-4 pt-4 border-t border-[#ECEAE4] dark:border-[#262522]">
-                    <p className="text-xs font-medium text-[#141413] dark:text-[#F4F3EF] mb-2.5">
-                      Live CapStack Research ({liveResearch.length})
-                    </p>
-                    <div className="space-y-2">
-                      {liveResearch.map((a) => (
-                        <button
-                          key={a.id}
-                          type="button"
-                          onClick={() => onOpenArticle(a)}
-                          className="w-full text-left group pb-2 border-b border-[#F4F2ED] dark:border-[#22211E] last:border-b-0 cursor-pointer"
-                        >
-                          <div className="flex items-baseline justify-between gap-2 text-[11px] text-[#787670] dark:text-[#9E9B93]">
-                            <span className="truncate">
-                              {FORMAT_LABELS[a.contentType] || a.contentType}
-                            </span>
-                            <span className="font-mono tabular-nums shrink-0">
-                              {formatDispatchDate(a.publishedAt)}
-                            </span>
-                          </div>
-                          <p className="mt-0.5 text-xs font-medium text-[#141413] dark:text-[#F4F3EF] group-hover:text-[#1D4ED8] dark:group-hover:text-[#60A5FA] line-clamp-2">
-                            {a.title}
-                          </p>
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                );
-              })()}
-
-              <button
-                type="button"
-                onClick={() => onInspectInvestorInStack(selectedInvestor.id)}
-                className="mt-6 w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-xs font-medium text-[#F8F7F4] dark:text-[#141413] bg-[#141413] dark:bg-[#F4F3EF] hover:bg-[#2B2A28] dark:hover:bg-[#E4E2DC] rounded-md transition-colors cursor-pointer"
-              >
-                <span>Highlight Portfolio in 4-Layer Stack</span>
-                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
-              </button>
-            </div>
+            <InvestorDetailContent
+              selectedInvestor={selectedInvestor}
+              entities={entities}
+              articles={articles}
+              onInspectEntityInStack={onInspectEntityInStack}
+              onInspectInvestorInStack={onInspectInvestorInStack}
+              onOpenArticle={onOpenArticle}
+            />
           ) : (
             <div className="py-10 text-center text-xs text-[#787670] dark:text-[#9E9B93]">
               Select an institution from the table to inspect its AI thesis and deals.
@@ -745,6 +655,188 @@ export function CapitalLandscape({
           )}
         </aside>
       </div>
+
+      {/* Mobile / Tablet Slide-Over Investor Detail Drawer (< xl) */}
+      {mobileDetailOpen && selectedInvestor && (
+        <div
+          className="fixed inset-0 z-50 xl:hidden flex justify-end bg-[#141413]/55 backdrop-blur-[2px]"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setMobileDetailOpen(false);
+          }}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Institution details"
+        >
+          <div className="w-full max-w-md bg-[#FFFFFF] dark:bg-[#171715] h-full border-l border-[#E4E2DC] dark:border-[#2A2925] flex flex-col">
+            <div className="px-5 py-3.5 border-b border-[#E4E2DC] dark:border-[#262522] flex items-center justify-between gap-3">
+              <span className="text-xs font-medium text-[#66645E] dark:text-[#9E9B93] truncate">
+                {selectedInvestor.name}
+              </span>
+              <button
+                type="button"
+                onClick={() => setMobileDetailOpen(false)}
+                aria-label="Close institution details"
+                className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium text-[#52524E] dark:text-[#B5B2A8] hover:text-[#141413] dark:hover:text-[#F4F3EF] border border-[#E4E2DC] dark:border-[#2E2D29] rounded-md cursor-pointer shrink-0"
+              >
+                <span>Close</span>
+                <X className="w-3.5 h-3.5" aria-hidden="true" />
+              </button>
+            </div>
+            <div className="flex-1 overflow-y-auto px-5 py-5">
+              <InvestorDetailContent
+                selectedInvestor={selectedInvestor}
+                entities={entities}
+                articles={articles}
+                onInspectEntityInStack={(id) => {
+                  setMobileDetailOpen(false);
+                  onInspectEntityInStack(id);
+                }}
+                onInspectInvestorInStack={(id) => {
+                  setMobileDetailOpen(false);
+                  onInspectInvestorInStack(id);
+                }}
+                onOpenArticle={(a) => {
+                  setMobileDetailOpen(false);
+                  onOpenArticle(a);
+                }}
+              />
+            </div>
+          </div>
+        </div>
+      )}
     </section>
+  );
+}
+
+function InvestorDetailContent({
+  selectedInvestor,
+  entities,
+  articles,
+  onInspectEntityInStack,
+  onInspectInvestorInStack,
+  onOpenArticle,
+}: {
+  selectedInvestor: Investor;
+  entities: EconomyEntity[];
+  articles: CapStackArticle[];
+  onInspectEntityInStack: (entityId: string) => void;
+  onInspectInvestorInStack: (investorId: string) => void;
+  onOpenArticle: (article: CapStackArticle) => void;
+}) {
+  const liveResearch = getArticlesForInvestor(
+    articles,
+    selectedInvestor.id,
+    selectedInvestor.name
+  ).slice(0, 3);
+
+  return (
+    <div>
+      <div className="flex items-center justify-between text-xs text-[#66645E] dark:text-[#9E9B93]">
+        <span>{selectedInvestor.subType}</span>
+        <span>{selectedInvestor.hq}</span>
+      </div>
+
+      <h3 className="mt-2 font-serif text-2xl font-medium text-[#141413] dark:text-[#F4F3EF]">
+        {selectedInvestor.name}
+      </h3>
+
+      <div className="mt-4 py-3.5 border-y border-[#ECEAE4] dark:border-[#262522]">
+        <p className="text-[11px] text-[#787670] dark:text-[#9E9B93]">
+          Estimated AI Capital Scope
+        </p>
+        <p className="mt-0.5 font-mono text-sm font-semibold text-[#141413] dark:text-[#F4F3EF]">
+          {selectedInvestor.estimatedAiCapital}
+        </p>
+        <p className="mt-2 text-[11px] text-[#787670] dark:text-[#9E9B93]">
+          Financing Instrument
+        </p>
+        <p className="mt-0.5 text-xs text-[#52524E] dark:text-[#B5B2A8]">
+          {selectedInvestor.instrument}
+        </p>
+      </div>
+
+      <p className="mt-4 text-sm text-[#52524E] dark:text-[#B5B2A8] leading-relaxed">
+        {selectedInvestor.thesis}
+      </p>
+
+      <div className="mt-4 pt-4 border-t border-[#ECEAE4] dark:border-[#262522]">
+        <p className="text-xs font-medium text-[#141413] dark:text-[#F4F3EF] mb-2">
+          Signature Deals &amp; Commitments
+        </p>
+        <ul className="space-y-1.5 text-xs text-[#52524E] dark:text-[#B5B2A8]">
+          {selectedInvestor.headlineDeals.map((d, i) => (
+            <li key={i} className="flex gap-2">
+              <span className="font-mono text-[#787670] dark:text-[#9E9B93]">
+                0{i + 1}.
+              </span>
+              <span>{d}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="mt-4 pt-4 border-t border-[#ECEAE4] dark:border-[#262522]">
+        <p className="text-xs font-medium text-[#141413] dark:text-[#F4F3EF] mb-2">
+          Mapped Portfolio Entities
+        </p>
+        <div className="flex flex-wrap gap-x-3 gap-y-1.5 text-xs">
+          {entities
+            .filter(
+              (e) =>
+                selectedInvestor.portfolioIds.includes(e.id) ||
+                e.backers.includes(selectedInvestor.id)
+            )
+            .map((ent) => (
+              <button
+                key={ent.id}
+                type="button"
+                onClick={() => onInspectEntityInStack(ent.id)}
+                className="text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
+              >
+                {ent.name}
+              </button>
+            ))}
+        </div>
+      </div>
+
+      {liveResearch.length > 0 && (
+        <div className="mt-4 pt-4 border-t border-[#ECEAE4] dark:border-[#262522]">
+          <p className="text-xs font-medium text-[#141413] dark:text-[#F4F3EF] mb-2.5">
+            Live CapStack Research ({liveResearch.length})
+          </p>
+          <div className="space-y-2">
+            {liveResearch.map((a) => (
+              <button
+                key={a.id}
+                type="button"
+                onClick={() => onOpenArticle(a)}
+                className="w-full text-left group pb-2 border-b border-[#F4F2ED] dark:border-[#22211E] last:border-b-0 cursor-pointer"
+              >
+                <div className="flex items-baseline justify-between gap-2 text-[11px] text-[#787670] dark:text-[#9E9B93]">
+                  <span className="truncate">
+                    {FORMAT_LABELS[a.contentType] || a.contentType}
+                  </span>
+                  <span className="font-mono tabular-nums shrink-0">
+                    {formatDispatchDate(a.publishedAt)}
+                  </span>
+                </div>
+                <p className="mt-0.5 text-xs font-medium text-[#141413] dark:text-[#F4F3EF] group-hover:text-[#1D4ED8] dark:group-hover:text-[#60A5FA] line-clamp-2">
+                  {a.title}
+                </p>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <button
+        type="button"
+        onClick={() => onInspectInvestorInStack(selectedInvestor.id)}
+        className="mt-6 w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-xs font-medium text-[#F8F7F4] dark:text-[#141413] bg-[#141413] dark:bg-[#F4F3EF] hover:bg-[#2B2A28] dark:hover:bg-[#E4E2DC] rounded-md transition-colors cursor-pointer"
+      >
+        <span>Highlight Portfolio in 4-Layer Stack</span>
+        <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+      </button>
+    </div>
   );
 }

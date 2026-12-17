@@ -1,25 +1,26 @@
 {
-  "generatedAt": "2026-12-17T16:56:05.494Z",
+  "generatedAt": "2026-12-17T22:11:39.554Z",
   "summary": {
-    "totalItems": 820,
-    "aiRelatedCount": 669,
+    "totalItems": 845,
+    "aiRelatedCount": 692,
     "byFirm": {
-      "Google Cloud": 69,
+      "Google Cloud": 73,
+      "AWS": 64,
+      "Micron Technology": 10,
+      "Databricks": 49,
+      "Hugging Face": 39,
+      "NVIDIA": 49,
+      "Utility Dive": 18,
+      "Data Center Dynamics": 68,
+      "Microsoft Azure": 15,
+      "OpenAI": 42,
       "Andreessen Horowitz": 16,
-      "Data Center Dynamics": 65,
-      "AWS": 61,
-      "NVIDIA": 46,
       "Arm": 3,
-      "Utility Dive": 17,
       "Salesforce": 26,
-      "Micron Technology": 9,
-      "Databricks": 44,
       "Goldman Sachs": 18,
       "Meta": 50,
       "Apollo Global": 19,
       "AMD": 37,
-      "OpenAI": 41,
-      "Hugging Face": 37,
       "Morgan Stanley": 35,
       "Google DeepMind": 21,
       "GitHub": 18,
@@ -29,7 +30,6 @@
       "Brookfield": 9,
       "Oracle": 17,
       "Microsoft": 12,
-      "Microsoft Azure": 13,
       "J.P. Morgan": 9,
       "BlackRock": 12,
       "KKR": 5,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 233,
-      "Chip Development": 179,
-      "Compute": 274,
-      "Power": 117
+      "Datacenters": 242,
+      "Chip Development": 188,
+      "Compute": 289,
+      "Power": 121
     }
   },
   "sourceStatus": [
@@ -415,7 +415,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 19
+      "retainedCount": 22
     },
     {
       "id": "amd-ir-rss",
@@ -490,8 +490,8 @@
       "url": "https://micron.gcs-web.com/rss/news-releases.xml",
       "officialPageUrl": "https://in.micron.com/about/blog",
       "status": "ok",
-      "itemCount": 8,
-      "filteredOut": 2,
+      "itemCount": 9,
+      "filteredOut": 1,
       "error": null,
       "retainedCount": 1
     },
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 46
+      "retainedCount": 49
     },
     {
       "id": "meta-engineering-rss",
@@ -649,7 +649,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 5
     },
     {
       "id": "google-cloud-rss",
@@ -662,7 +662,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 57
+      "retainedCount": 61
     },
     {
       "id": "oracle-oci-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 45
+      "retainedCount": 48
     },
     {
       "id": "utility-dive-rss",
@@ -766,7 +766,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "openai-news-rss",
@@ -779,7 +779,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 29
+      "retainedCount": 30
     },
     {
       "id": "deepmind-blog-rss",
@@ -805,7 +805,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 25
+      "retainedCount": 27
     },
     {
       "id": "databricks-blog-rss",
@@ -818,7 +818,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 34
+      "retainedCount": 39
     },
     {
       "id": "github-blog-rss",
@@ -890,6 +890,534 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T16:56:05.471Z"
+    },
+    {
+      "id": "aws-c2df68ac6b23",
+      "contentHash": "788621fa281977b814a121f3f1ce8434851b0921af9a421e9732e7857ce93718",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "publishedAt": "2026-12-17T21:02:54.000Z",
+      "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "micron-technology-aa444a447888",
+      "contentHash": "b21693b9224d16f346f34133923828505291ebeb94cb4567a095eb1e3a6db91d",
+      "firm": "Micron Technology",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Micron News & Memory Releases",
+      "sourceId": "micron-ir-rss",
+      "contentType": "press",
+      "title": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027",
+      "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-inc-reports-record-results-first-quarter",
+      "publishedAt": "2026-12-17T21:01:29.000Z",
+      "summary": "Micron delivers record results and outlook on AI-driven demand and strong execution BOISE, Idaho, Dec. 17, 2026 (GLOBE NEWSWIRE) -- Micron Technology, Inc. (Nasdaq: MU) today announced results for its first quarter of fiscal 2027, which ended December 3, 2026.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "databricks-c34a07d9ab11",
+      "contentHash": "5808874b9d035610258aeabefd8aaa3b3957f5a825fcf0e268be0a675225e049",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
+      "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+      "publishedAt": "2026-12-17T20:00:00.000Z",
+      "summary": "Much of an enterprise’s knowledge lives in unstructured documents, from financial...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "hugging-face-587a748775de",
+      "contentHash": "785285101e2f205ee4b64840997cdb710dac2fe019fcbf14328abee69cde07ad",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "databricks-ef88d7522ef4",
+      "contentHash": "d05d8288775f6f9a07756e5ce4a53f9716378b482e17613b025b9710a9dc594b",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Context is an enterprise-wide project, not a departmental one",
+      "url": "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
+      "publishedAt": "2026-12-17T19:00:00.000Z",
+      "summary": "At Data and AI Live, Databricks introduced the next generation of Genie, an always-on...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "aws-e98cb5cd6072",
+      "contentHash": "d147078792a3d82f7a3494bf7811252d5278166a08ba2453b0f7c8f1aba96db9",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "publishedAt": "2026-12-17T18:31:34.000Z",
+      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "databricks-0dcb6e124486",
+      "contentHash": "4166e878797312a6b47725dd5f9879420986de3c18e622f6876c5c7e8497a337",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
+      "url": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+      "publishedAt": "2026-12-17T18:30:00.000Z",
+      "summary": "Databricks operates thousands of database instances supporting business-critical OLTP services across 70+ regions on AWS...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "aws-c76d3bd492ae",
+      "contentHash": "1c8e19afdc44797178ecfcef09ac0bf9b755d7a920d6aa4d5612b8853825fe59",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+      "publishedAt": "2026-12-17T18:12:48.000Z",
+      "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "databricks-67121f98c6fd",
+      "contentHash": "52abbbd53e813ee2b15de9061d1622f29a51ddb7742606247b70efa9b97ad2a4",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "AI for investment research, built on your own data",
+      "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
+      "publishedAt": "2026-12-17T18:10:00.000Z",
+      "summary": "Earnings just printed. The head of research wants to know which holdings moved furthest...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "nvidia-771b488a3957",
+      "contentHash": "54180d903f6d6b193ae868e68b8110fe1132cb0d9c016085f294195039336fc4",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "summary": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a... Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a guidance revision, or a cybersecurity incident…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "utility-dive-eaca0aa39c83",
+      "contentHash": "5c9155b1719f813e0b082e65302442047cd16f7d9cc45746b1e7a5972f48dc37",
+      "firm": "Utility Dive",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Utility Dive Grid & Power",
+      "sourceId": "utility-dive-rss",
+      "contentType": "article",
+      "title": "States file FERC complaint over PJM governance, citing permitting reform law",
+      "url": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "summary": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "databricks-c3b836141ddd",
+      "contentHash": "f596ecf4e7d1ffcdcb3301ff46792d3d34f38d9e058dc5e817f27483e39de92f",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "The Most Underestimated Dataset In Your Data Estate",
+      "url": "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
+      "publishedAt": "2026-12-17T18:00:00.000Z",
+      "summary": "A support agent that handles a million conversations a month leaves behind about 1 TB of trace data, roughly 1...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "hugging-face-de041f624cb7",
+      "contentHash": "f7438718f0bbe7675e1e424f0c4923c2cd8ff4c24fc1bae96eaf4e3366962c4d",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "data-center-dynamics-19aa9271f661",
+      "contentHash": "52246a234f8766db10b93c4db90e8a39325125e4851178dc68d896a1d11c1599",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "US Pentagon seeks $50bn additional budget for compute - report",
+      "url": "https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report/",
+      "publishedAt": "2026-12-17T17:40:30.000Z",
+      "summary": "Will go towards deploying and utilizing AI",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "nvidia-c392af897fa5",
+      "contentHash": "3eaa616f603c90ea668a7c598d8fd16a1ff9ba367c72213e87bd74e24ea50da3",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Flexible Floating Point Precision and Analysis in CCCL",
+      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+      "publishedAt": "2026-12-17T17:39:15.000Z",
+      "summary": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits... Choosing floating-point precision means balancing numerical accuracy and performance. But what if isn’t precise enough, native limits performance, or your calculation needs more precision than either provides?…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "data-center-dynamics-f2a72ab18dfd",
+      "contentHash": "9c2bbb3b8a6031e1285a0f33d6db6867ce1de1f48df008312f75eb1770f2e39d",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Mistral AI secures €229m in state-backed debt funding",
+      "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+      "publishedAt": "2026-12-17T17:20:39.000Z",
+      "summary": "Will be used to expand AI compute capacity",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "data-center-dynamics-ecb16915b992",
+      "contentHash": "75be1a64dac896c1d557812ece39b909ec398397ed1b8af45349458c7ad8234b",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
+      "url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
+      "publishedAt": "2026-12-17T17:00:38.000Z",
+      "summary": "The CEO said the report was “not true”",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "nvidia-a1fbea5ca5e7",
+      "contentHash": "c0e1cd89750e4827c236da9dfa0281af59363a425aca38a0f93a820457cf94d2",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "publishedAt": "2026-12-17T17:00:35.000Z",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs.…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-10T23:09:03.588Z"
+    },
+    {
+      "id": "nvidia-589cc09870fc",
+      "contentHash": "bb9721e7b6d865732c2256381a6b2cc6fd81f0f553c3dde8ba0ad8b4e811eda8",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the... An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the same definitions your teams use to measure…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "microsoft-azure-316c53a6b12e",
+      "contentHash": "a70fdfafa475dcfcb49579c5fb9f274ef9767910b3b7aab99840ce4d3a0ea7b5",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "google-cloud-353d683a64e5",
+      "contentHash": "4724d8606f584049a4d48615996c86fd9e850d3f9cdc183e30cc6be1409e80a7",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "You can eliminate knowledge latency during critical incident response by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing, and the Agent Development Kit (ADK) for Python. Try out the step-by-step guide and explore the GitHub sample. During major service disruptions or critical product launches, information velocity is everythi…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "google-cloud-04eb12ba43dd",
+      "contentHash": "65491029c81301731e7037f943ef426e47c87159900f5911519218be7826f55d",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
+      "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post, we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running your first live-fire drill, whether simul…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "google-cloud-712d9ba6651b",
+      "contentHash": "a9f6f37d3621b5984415869e87befe6b8862c1a47634d07a3913d4fbcef92c3f",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new in PostgreSQL 19, now available in Cloud SQL",
+      "url": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "Following the open-source community's general availability release of PostgreSQL 19, we are excited to announce the preview of PostgreSQL 19 in Cloud SQL. This preview allows you to immediately test and explore the latest features across five key areas: Performance Observability Developer experience Tooling Security In this blog post, we explore these areas…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "google-cloud-96d615fe5d90",
+      "contentHash": "0322375465100f9258e16cc793e3fa9a56aa877775fdf26fee7dc9d9d179b3d8",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "In agentic reinforcement learning (RL), a model doesn’t just predict the next token, it learns by doing. At every training step, the model runs thousands of parallel trial-and-error attempts (rollouts), and each rollout needs its own isolated sandbox to write code, call tools, and run unit tests that produce the pass/fail reward signal. In synchronous RL po…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "openai-440619d60f8c",
+      "contentHash": "d9d9a4a265a16d0fd30391689df8188959c84af57e6648abde38d1563ba25b91",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
+      "id": "databricks-9fed31f257b6",
+      "contentHash": "0b5466d288d9e603635a48f986386f92c693354893b17ec04b639f49f81b6dad",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How Databricks runs 700+ software factories on Omnigent",
+      "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "A prompt gets a task done once. An automation gets that task done every time an event...",
+      "summarySource": "rss",
+      "aiLayers": [
         "Compute"
       ],
       "isAiRelated": true,
@@ -1576,6 +2104,29 @@
       "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
+      "id": "google-cloud-cc381632977b",
+      "contentHash": "7e9dccbc2be241278ca8fb2df018d1e92a0d8b1997eed9e718935ef4f419bd70",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new with Google Data Cloud",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "summary": "December 14 - December 18 Unified Pipelines & Connections in BigQuery Studio is now GA: The BigQuery pipelines & connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and external connections into a single BigQuery-native hu…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
       "id": "data-center-dynamics-9e0035184de9",
       "contentHash": "a91746f2ba1f8828d108073c2ed935be024a8294b0653eb27b4fc7c85ea93b77",
       "firm": "Data Center Dynamics",
@@ -1633,26 +2184,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T16:56:05.471Z"
-    },
-    {
-      "id": "databricks-9fed31f257b6",
-      "contentHash": "0b5466d288d9e603635a48f986386f92c693354893b17ec04b639f49f81b6dad",
-      "firm": "Databricks",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Databricks Blog",
-      "sourceId": "databricks-blog-rss",
-      "contentType": "article",
-      "title": "How Databricks runs 700+ software factories on Omnigent",
-      "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
-      "publishedAt": "2026-12-17T06:25:14.000Z",
-      "summary": "A prompt gets a task done once. An automation gets that task done every time an event...",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T16:56:05.471Z"
@@ -1832,6 +2363,27 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-16T22:04:56.447Z"
+    },
+    {
+      "id": "microsoft-azure-2d61104754a1",
+      "contentHash": "8d78acecfa6f1e2f073f627575e54745043aee67d4e2b7f8b8f950c6950d4d1a",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud. The post Sovereignty you can verify: How Microsoft and Intel® build trust into every layer appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
     },
     {
       "id": "aws-bddb1ae49503",
@@ -2054,27 +2606,6 @@
       "firstSeenAt": "2026-12-16T22:04:56.447Z"
     },
     {
-      "id": "google-cloud-27e386324c6e",
-      "contentHash": "ca12ef60642ca6916f4234db566d3d51e6a9d6ba6744c475a4e2e4801fb5b5da",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "summary": "Most AI demos assume your data sits neatly in one modern database behind one modern API. Anyone running production systems knows better. Enterprise records often span Oracle Autonomous AI Database, Exadata, Exascale, and Base Database Service on Oracle AI Database@Google Cloud. Many teams also run self-managed Oracle Database 19c on Compute Engine virtual m…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T22:04:56.447Z"
-    },
-    {
       "id": "google-cloud-849717d3a415",
       "contentHash": "50b047b1f8a858a29ff54c1a05ddfbbdc1d93139b6c75a1909b3a38dda8d8835",
       "firm": "Google Cloud",
@@ -2097,7 +2628,7 @@
     },
     {
       "id": "google-cloud-5e94292a13f2",
-      "contentHash": "067a92b52d9cd75f121dcbb0636a0ee2b7c6627d4d0b61b96219a5a8afead5c6",
+      "contentHash": "18114ff7a6795be11f1d4dab487f9a4dd1b54f2979d2893c8077629dc3a58125",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2112,26 +2643,6 @@
       "aiLayers": [
         "Datacenters",
         "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T22:04:56.447Z"
-    },
-    {
-      "id": "google-cloud-12ad1c6b0566",
-      "contentHash": "eb1ab24c353b1623089901b049abf21e122be86d54ecd520a4f794d25960bdf3",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "summary": "When you catch wind of a new multi-agentic workflow to try, or a new frontier model like Gemini 4 Neon launches, there’s real pressure (and excitement) to test it on your own work. These models and workflows might light up new avenues for your work, but applying those avenues to your enterprise work is another challenge entirely. How, and where, can you run…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-16T22:04:56.447Z"
@@ -2173,6 +2684,47 @@
       "aiLayers": [
         "Datacenters",
         "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T22:04:56.447Z"
+    },
+    {
+      "id": "google-cloud-27e386324c6e",
+      "contentHash": "ca12ef60642ca6916f4234db566d3d51e6a9d6ba6744c475a4e2e4801fb5b5da",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "summary": "Most AI demos assume your data sits neatly in one modern database behind one modern API. Anyone running production systems knows better. Enterprise records often span Oracle Autonomous AI Database, Exadata, Exascale, and Base Database Service on Oracle AI Database@Google Cloud. Many teams also run self-managed Oracle Database 19c on Compute Engine virtual m…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T22:04:56.447Z"
+    },
+    {
+      "id": "google-cloud-12ad1c6b0566",
+      "contentHash": "eb1ab24c353b1623089901b049abf21e122be86d54ecd520a4f794d25960bdf3",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "summary": "When you catch wind of a new multi-agentic workflow to try, or a new frontier model like Gemini 4 Neon launches, there’s real pressure (and excitement) to test it on your own work. These models and workflows might light up new avenues for your work, but applying those avenues to your enterprise work is another challenge entirely. How, and where, can you run…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-16T22:04:56.447Z"
@@ -4764,6 +5316,26 @@
       "firstSeenAt": "2026-12-15T02:12:26.877Z"
     },
     {
+      "id": "microsoft-azure-1c260435ff61",
+      "contentHash": "4f1a57fa9030a638a52ae43dae108e1461bf0ab0ab0fac9872a95cfd83a98256",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
       "id": "nvidia-f43e1f0a52db",
       "contentHash": "9551ee1c7359496e8ce7344eb4dafcbfde0f29258b0dc4057705320c6324ffaa",
       "firm": "NVIDIA",
@@ -4799,26 +5371,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-15T02:12:26.877Z"
-    },
-    {
-      "id": "microsoft-azure-1c260435ff61",
-      "contentHash": "4f1a57fa9030a638a52ae43dae108e1461bf0ab0ab0fac9872a95cfd83a98256",
-      "firm": "Microsoft Azure",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Microsoft Azure Blog",
-      "sourceId": "azure-blog-rss",
-      "contentType": "article",
-      "title": "The path from AI spend to AI value runs through your infrastructure",
-      "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-15T02:12:26.877Z"
@@ -6117,26 +6669,6 @@
       "firstSeenAt": "2026-12-10T23:09:03.588Z"
     },
     {
-      "id": "nvidia-a1fbea5ca5e7",
-      "contentHash": "c0e1cd89750e4827c236da9dfa0281af59363a425aca38a0f93a820457cf94d2",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "publishedAt": "2026-12-10T17:00:35.000Z",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs.…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-10T23:09:03.588Z"
-    },
-    {
       "id": "nvidia-8594ed7aad41",
       "contentHash": "3c4f29e58a637f76134f15f0ecd1895d8d38b322bc44c39e8e7500c54b03b4ad",
       "firm": "NVIDIA",
@@ -6278,29 +6810,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-10T23:09:03.588Z"
-    },
-    {
-      "id": "google-cloud-cc381632977b",
-      "contentHash": "7899c623438560666b4fe568da704f57eab6aff6c147be7bb16c6fa16b255081",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "What’s new with Google Data Cloud",
-      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "summary": "December 7 - December 11 Automating CI/CD and AgentOps for BigQuery data agents: A new AgentOps blueprint shows how to bring DevOps rigor to no-code BigQuery data agents built with Conversational Analytics (GA). Teams can export published agent configurations via the Conversational Analytics API, version them in Git, automate environment promotion with Clou…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute",
-        "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
       "id": "google-cloud-721c1eb8e81e",

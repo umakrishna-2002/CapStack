@@ -1,30 +1,31 @@
 {
-  "generatedAt": "2026-12-17T13:48:45.703Z",
+  "generatedAt": "2026-12-17T16:56:05.494Z",
   "summary": {
-    "totalItems": 793,
-    "aiRelatedCount": 642,
+    "totalItems": 820,
+    "aiRelatedCount": 669,
     "byFirm": {
-      "Data Center Dynamics": 54,
+      "Google Cloud": 69,
+      "Andreessen Horowitz": 16,
+      "Data Center Dynamics": 65,
+      "AWS": 61,
+      "NVIDIA": 46,
+      "Arm": 3,
+      "Utility Dive": 17,
+      "Salesforce": 26,
+      "Micron Technology": 9,
+      "Databricks": 44,
       "Goldman Sachs": 18,
       "Meta": 50,
       "Apollo Global": 19,
+      "AMD": 37,
       "OpenAI": 41,
-      "Databricks": 43,
+      "Hugging Face": 37,
       "Morgan Stanley": 35,
-      "AWS": 58,
       "Google DeepMind": 21,
-      "Google Cloud": 67,
-      "Utility Dive": 16,
       "GitHub": 18,
-      "NVIDIA": 44,
-      "Micron Technology": 8,
-      "Salesforce": 25,
       "Broadcom": 11,
       "Equinix": 15,
-      "Hugging Face": 35,
-      "Andreessen Horowitz": 15,
       "Sequoia Capital": 21,
-      "AMD": 36,
       "Brookfield": 9,
       "Oracle": 17,
       "Microsoft": 12,
@@ -35,7 +36,6 @@
       "Digital Realty": 8,
       "Constellation Energy": 3,
       "Marvell Technology": 6,
-      "Arm": 2,
       "Palantir": 4,
       "Vertiv": 6,
       "Intel": 2,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 219,
-      "Chip Development": 171,
-      "Compute": 267,
-      "Power": 105
+      "Datacenters": 233,
+      "Chip Development": 179,
+      "Compute": 274,
+      "Power": 117
     }
   },
   "sourceStatus": [
@@ -138,10 +138,10 @@
       "type": "html",
       "url": "https://www.fidelity.com/learning-center/trading-investing/2027-economic-market-outlook",
       "officialPageUrl": "https://www.fidelity.com/learning-center/trading-investing/2027-economic-market-outlook",
-      "status": "error",
+      "status": "empty",
       "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
+      "filteredOut": 1,
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
       "retainedCount": 0
     },
     {
@@ -151,11 +151,11 @@
       "type": "html",
       "url": "https://www.fidelity.com/learning-center/trading-investing/is-the-ai-stock-boom-over",
       "officialPageUrl": "https://www.fidelity.com/learning-center/trading-investing/is-the-ai-stock-boom-over",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 1,
       "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 1
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "fidelity-insights-hub-html",
@@ -164,10 +164,10 @@
       "type": "html",
       "url": "https://www.fidelity.com/learning-center/trading-investing/markets-sectors/overview",
       "officialPageUrl": "https://www.fidelity.com/learning-center/trading-investing/markets-sectors/overview",
-      "status": "error",
+      "status": "empty",
       "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
+      "filteredOut": 25,
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
       "retainedCount": 1
     },
     {
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "nvidia-blog-rss",
@@ -415,7 +415,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 19
     },
     {
       "id": "amd-ir-rss",
@@ -454,7 +454,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 16
+      "retainedCount": 17
     },
     {
       "id": "broadcom-ir-rss",
@@ -493,7 +493,7 @@
       "itemCount": 8,
       "filteredOut": 2,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "micron-blog-html",
@@ -516,8 +516,8 @@
       "url": "https://newsroom.arm.com/feed",
       "officialPageUrl": "https://newsroom.arm.com/",
       "status": "ok",
-      "itemCount": 1,
-      "filteredOut": 5,
+      "itemCount": 2,
+      "filteredOut": 4,
       "error": null,
       "retainedCount": 1
     },
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 43
+      "retainedCount": 46
     },
     {
       "id": "meta-engineering-rss",
@@ -662,7 +662,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 55
+      "retainedCount": 57
     },
     {
       "id": "oracle-oci-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 34
+      "retainedCount": 45
     },
     {
       "id": "utility-dive-rss",
@@ -766,7 +766,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "openai-news-rss",
@@ -805,7 +805,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 23
+      "retainedCount": 25
     },
     {
       "id": "databricks-blog-rss",
@@ -818,7 +818,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 33
+      "retainedCount": 34
     },
     {
       "id": "github-blog-rss",
@@ -844,7 +844,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 15
+      "retainedCount": 16
     },
     {
       "id": "palantir-blog-rss",

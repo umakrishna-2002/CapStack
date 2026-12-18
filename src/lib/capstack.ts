@@ -151,12 +151,53 @@ export function classifyCapStackLayers(item: RawCapStackArticle): CapStackLayerT
   return layers.length > 0 ? layers : ['capital'];
 }
 
+export interface RawSyncSourceStatus {
+  id: string;
+  firm: string;
+  series: string;
+  type: 'rss' | 'html' | 'sec_json' | string;
+  url?: string;
+  officialPageUrl?: string;
+  status: 'ok' | 'error' | 'pending' | string;
+  itemCount?: number;
+  retainedCount?: number;
+  error?: string | null;
+}
+
+export function normalizeRawSyncSources(
+  rawSources: RawSyncSourceStatus[] | undefined,
+  generatedAt: string | null
+): CapStackSourceStatus[] {
+  if (!Array.isArray(rawSources)) return [];
+  return rawSources.map((src) => ({
+    sourceId: src.id,
+    firm: src.firm,
+    series: src.series,
+    kind:
+      src.type === 'sec_json' || src.type === 'sec_edgar'
+        ? 'sec_edgar'
+        : src.type === 'html'
+          ? 'html'
+          : 'rss',
+    category: src.type,
+    status:
+      src.status === 'ok' || src.status === 'error' ? src.status : 'pending',
+    itemCount: typeof src.itemCount === 'number' ? src.itemCount : 0,
+    retainedCount: typeof src.retainedCount === 'number' ? src.retainedCount : 0,
+    officialPageUrl: src.officialPageUrl || src.url,
+    lastFetchedAt: generatedAt,
+    ...(src.error ? { error: String(src.error) } : {}),
+  }));
+}
+
 export function normalizeCapStackFeed(raw: {
-  generatedAt?: string;
+  generatedAt?: string | null;
   engineMode?: 'capstack-local-engine' | 'self-hosted-live' | 'hybrid-live';
   items?: RawCapStackArticle[];
   sources?: CapStackSourceStatus[];
+  sourceStatus?: RawSyncSourceStatus[];
 }): CapStackFeedResponse {
+  const generatedAt = raw.generatedAt ?? null;
   const items: CapStackArticle[] = (raw.items || []).map((item) => {
     const layers = classifyCapStackLayers(item);
     return {
@@ -167,11 +208,16 @@ export function normalizeCapStackFeed(raw: {
   });
 
   items.sort((a, b) => sortByPublishedDesc(a, b));
+  const sources =
+    Array.isArray(raw.sources) && raw.sources.length > 0
+      ? raw.sources
+      : normalizeRawSyncSources(raw.sourceStatus, generatedAt);
+
   return {
-    generatedAt: raw.generatedAt ?? null,
+    generatedAt,
     engineMode: raw.engineMode ?? 'capstack-local-engine',
     items,
-    sources: Array.isArray(raw.sources) ? raw.sources : [],
+    sources,
   };
 }
 

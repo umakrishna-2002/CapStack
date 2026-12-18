@@ -26,6 +26,17 @@ import {
 const STORAGE_SAVED_KEY = 'ai_wire_saved_v1';
 const STORAGE_THEME_KEY = 'ai_wire_theme_v1';
 
+function isJsonResponse(res: Response | null): boolean {
+  if (!res || !res.ok) return false;
+  const contentType = (res.headers.get('content-type') || '').toLowerCase();
+  return contentType.includes('json');
+}
+
+function staticDataUrl(fileName: string): string {
+  const base = import.meta.env.BASE_URL || '/';
+  return `${base.endsWith('/') ? base : `${base}/`}data/${fileName}`;
+}
+
 export default function App() {
   const [activeSection, setActiveSection] = useState<ActiveSection>('stack');
   const [year, setYear] = useState<HorizonYear>('2026E');
@@ -110,68 +121,57 @@ export default function App() {
     };
   }, [pendingScroll, activeSection]);
 
-  const loadUnifiedFeed = useCallback(async (silent = false) => {
-    if (!silent) {
-      setFeedLoading(true);
-      setFeedError(null);
-    }
+  const loadUnifiedFeed = useCallback(async () => {
+    setFeedLoading(true);
+    setFeedError(null);
     try {
-      const [feedRes, capexRes] = await Promise.all([
-        fetch('/api/capstack/feed', { cache: 'no-store' }),
-        fetch('/api/capstack/capex', { cache: 'no-store' }).catch(() => null),
+      const [articlesRes, statusRes, capexRes] = await Promise.all([
+        fetch(staticDataUrl('articles.json'), { cache: 'no-store' }),
+        fetch(staticDataUrl('sync-status.json'), { cache: 'no-store' }).catch(
+          () => null
+        ),
+        fetch(staticDataUrl('capex-metrics.json'), { cache: 'no-store' }).catch(
+          () => null
+        ),
       ]);
-      if (!feedRes.ok) {
-        throw new Error(`HTTP ${feedRes.status}`);
+
+      if (!isJsonResponse(articlesRes)) {
+        throw new Error(`HTTP ${articlesRes.status}`);
       }
-      const raw = await feedRes.json();
-      const normalized = normalizeCapStackFeed(raw);
+
+      const articlesJson = await articlesRes.json();
+      const statusJson =
+        statusRes && isJsonResponse(statusRes) ? await statusRes.json() : null;
+
+      const normalized = normalizeCapStackFeed({
+        generatedAt:
+          articlesJson.generatedAt ?? statusJson?.generatedAt ?? null,
+        engineMode: 'capstack-local-engine',
+        items: articlesJson.items,
+        sourceStatus: statusJson?.sourceStatus ?? articlesJson.sourceStatus,
+      });
+
       setArticles(normalized.items);
       setSources(normalized.sources);
       setFeedGeneratedAt(normalized.generatedAt);
 
-      if (capexRes && capexRes.ok) {
+      if (capexRes && isJsonResponse(capexRes)) {
         const capexJson = (await capexRes.json()) as XbrlCapexPayload;
         setCapexData(capexJson);
       }
-
-      return Boolean(raw.refreshingInBackground);
     } catch (err) {
-      if (!silent) {
-        setFeedError(
-          err instanceof Error
-            ? err.message
-            : 'Unable to load unified CapStack feed'
-        );
-      }
-      return false;
+      setFeedError(
+        err instanceof Error
+          ? err.message
+          : 'Unable to load CapStack data snapshots'
+      );
     } finally {
-      if (!silent) {
-        setFeedLoading(false);
-      }
+      setFeedLoading(false);
     }
   }, []);
 
   useEffect(() => {
-    let cancelled = false;
-    let timerId: number | null = null;
-    let attempts = 0;
-
-    const hydrate = async (silent: boolean) => {
-      const refreshing = await loadUnifiedFeed(silent);
-      if (!cancelled && refreshing && attempts < 5) {
-        attempts += 1;
-        timerId = window.setTimeout(() => {
-          void hydrate(true);
-        }, 15_000);
-      }
-    };
-
-    void hydrate(false);
-
-    return () => {
-      cancelled = true;
-      if (timerId !== null) window.clearTimeout(timerId);
-    };
+    void loadUnifiedFeed();
   }, [loadUnifiedFeed]);
 
   const handleToggleSave = (articleId: string) => {
@@ -289,7 +289,7 @@ export default function App() {
             initialTab={wireInitialTab}
             savedIds={savedIds}
             onToggleSave={handleToggleSave}
-            onReloadFeed={() => void loadUnifiedFeed(false)}
+            onReloadFeed={() => void loadUnifiedFeed()}
             onOpenArticle={setActiveArticle}
             onTraceEntityInStack={handleInspectEntityInStack}
             onTraceInvestorInStack={handleInspectInvestorInStack}

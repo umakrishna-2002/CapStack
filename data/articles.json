@@ -1,19 +1,22 @@
 {
-  "generatedAt": "2026-12-17T22:11:39.554Z",
+  "generatedAt": "2026-12-18T10:22:48.072Z",
   "summary": {
-    "totalItems": 845,
-    "aiRelatedCount": 692,
+    "totalItems": 852,
+    "aiRelatedCount": 699,
     "byFirm": {
+      "Data Center Dynamics": 69,
+      "Databricks": 51,
+      "Hugging Face": 40,
+      "BlackRock": 13,
       "Google Cloud": 73,
+      "GitHub": 19,
+      "Morgan Stanley": 36,
       "AWS": 64,
       "Micron Technology": 10,
-      "Databricks": 49,
-      "Hugging Face": 39,
       "NVIDIA": 49,
       "Utility Dive": 18,
-      "Data Center Dynamics": 68,
-      "Microsoft Azure": 15,
       "OpenAI": 42,
+      "Microsoft Azure": 15,
       "Andreessen Horowitz": 16,
       "Arm": 3,
       "Salesforce": 26,
@@ -21,9 +24,7 @@
       "Meta": 50,
       "Apollo Global": 19,
       "AMD": 37,
-      "Morgan Stanley": 35,
       "Google DeepMind": 21,
-      "GitHub": 18,
       "Broadcom": 11,
       "Equinix": 15,
       "Sequoia Capital": 21,
@@ -31,7 +32,6 @@
       "Oracle": 17,
       "Microsoft": 12,
       "J.P. Morgan": 9,
-      "BlackRock": 12,
       "KKR": 5,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 242,
-      "Chip Development": 188,
-      "Compute": 289,
-      "Power": 121
+      "Datacenters": 244,
+      "Chip Development": 189,
+      "Compute": 294,
+      "Power": 122
     }
   },
   "sourceStatus": [
@@ -90,7 +90,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "ms-ideas-html",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 48
+      "retainedCount": 49
     },
     {
       "id": "utility-dive-rss",
@@ -805,7 +805,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 27
+      "retainedCount": 28
     },
     {
       "id": "databricks-blog-rss",
@@ -818,7 +818,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 39
+      "retainedCount": 41
     },
     {
       "id": "github-blog-rss",
@@ -831,7 +831,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "salesforce-news-rss",
@@ -875,6 +875,87 @@
   ],
   "items": [
     {
+      "id": "data-center-dynamics-1004c9187b68",
+      "contentHash": "a541b9dc2a3cabe4e51a0f41bc6afd91b814068d6c41fafd610a21d1350187d2",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Sponsored: The new economics of AI infrastructure",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/the-new-economics-of-ai-infrastructure/",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "Rethinking how AI infrastructure delivers value at scale",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T10:22:48.053Z"
+    },
+    {
+      "id": "databricks-ae747bd6f7dc",
+      "contentHash": "c1ac97fbf7477ca4936e36456360663742f750de2afe5bba8582c10b31fe42fb",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+      "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+      "publishedAt": "2026-12-18T05:30:30.000Z",
+      "summary": "We're excited to announce the general availability of Search Optimization. It speeds...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T10:22:48.053Z"
+    },
+    {
+      "id": "hugging-face-b2136eeebd38",
+      "contentHash": "2bfc72bcaf8fdae30c20eb8e9a1ab47d9d2f19e17b0e43089dcf4c80183c9dd3",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T10:22:48.053Z"
+    },
+    {
+      "id": "blackrock-f178236553a5",
+      "contentHash": "14b19cfeeed82464d4051faf1b44bbcc0f91e88f411c96cb007d0f1c6efc6ec0",
+      "firm": "BlackRock",
+      "firmType": "Asset Manager",
+      "category": "financial",
+      "series": "The Bid (Podcast)",
+      "sourceId": "blackrock-the-bid-rss",
+      "contentType": "podcast",
+      "title": "281: The Biggest Investment Themes of 2026: AI, Geopolitics and What Comes Next in 2027",
+      "url": "https://rss.art19.com/episodes/be56488c-3973-41e6-999c-fa2d4e4c9a2a.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "summary": "AI investing dominated the conversation in 2026, but the biggest investment themes of the year extended far beyond technology. From rising infrastructure spending and geopolitical fragmentation to changing capital markets and the future of retirement, the forces reshaping the global economy became increasingly interconnected. As investors look toward 2027,…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T10:22:48.053Z"
+    },
+    {
       "id": "google-cloud-d081614c579d",
       "contentHash": "a67d543b7343400dabbf36f38b3ea4d9ed801e40ebb9740b128a3678b5e921fe",
       "firm": "Google Cloud",
@@ -894,6 +975,65 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T16:56:05.471Z"
+    },
+    {
+      "id": "github-fa2ff6a68094",
+      "contentHash": "164d33714fc1c36ed408fe0d486db1d98bfc8643f871f6c4957b62b9d104733b",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T10:22:48.053Z"
+    },
+    {
+      "id": "morgan-stanley-621bbcc5428e",
+      "contentHash": "a7670d723a5f64859fdcd4b27325daafb541e1b277fc0024ac731349f0cf0fb1",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "The CEO Agenda for 2027",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/578536f5-db41-4e43-a39a-533e5b12c563.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-17T23:30:00.000Z",
+      "summary": "Description: Morgan Stanley's Co-Heads of Investment Banking, Mo Assomull and Eli Gross, sit down with Global Head of Fixed Income Research Andrew Sheets to discuss what is top of mind for CEOs and boards, including AI strategy, the cost of capital and the risks of standing still.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T10:22:48.053Z"
+    },
+    {
+      "id": "databricks-f45f60da6a96",
+      "contentHash": "e2a5d85bb17e27d384a733555cf46e1ef51b2a57917ad94f1ad8118bbdf0564b",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
+      "url": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+      "publishedAt": "2026-12-17T22:04:44.000Z",
+      "summary": "In Lakebase Postgres, high availability starts in storage. Every commit is written...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T10:22:48.053Z"
     },
     {
       "id": "aws-c2df68ac6b23",
@@ -1278,28 +1418,6 @@
       "firstSeenAt": "2026-12-17T22:11:39.543Z"
     },
     {
-      "id": "microsoft-azure-316c53a6b12e",
-      "contentHash": "a70fdfafa475dcfcb49579c5fb9f274ef9767910b3b7aab99840ce4d3a0ea7b5",
-      "firm": "Microsoft Azure",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Microsoft Azure Blog",
-      "sourceId": "azure-blog-rss",
-      "contentType": "article",
-      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T22:11:39.543Z"
-    },
-    {
       "id": "google-cloud-353d683a64e5",
       "contentHash": "4724d8606f584049a4d48615996c86fd9e850d3f9cdc183e30cc6be1409e80a7",
       "firm": "Google Cloud",
@@ -1322,7 +1440,7 @@
     },
     {
       "id": "google-cloud-04eb12ba43dd",
-      "contentHash": "65491029c81301731e7037f943ef426e47c87159900f5911519218be7826f55d",
+      "contentHash": "da0cd2c0c04e3d881dccf9575039f47727125304b2ddb63c0a581382de93b635",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1343,7 +1461,7 @@
     },
     {
       "id": "google-cloud-712d9ba6651b",
-      "contentHash": "a9f6f37d3621b5984415869e87befe6b8862c1a47634d07a3913d4fbcef92c3f",
+      "contentHash": "35c7ac1d20712f34c17054746ef059f8d195fba2f9cb72fd33ae378d85df6e64",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1422,6 +1540,28 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T16:56:05.471Z"
+    },
+    {
+      "id": "microsoft-azure-316c53a6b12e",
+      "contentHash": "a70fdfafa475dcfcb49579c5fb9f274ef9767910b3b7aab99840ce4d3a0ea7b5",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
     },
     {
       "id": "andreessen-horowitz-53a1d73382f0",
@@ -2628,7 +2768,7 @@
     },
     {
       "id": "google-cloud-5e94292a13f2",
-      "contentHash": "18114ff7a6795be11f1d4dab487f9a4dd1b54f2979d2893c8077629dc3a58125",
+      "contentHash": "8aa95381277d399450c078695125c77958a1282d4a609ea53e7d433b810c0f87",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -17105,24 +17245,6 @@
       "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
-      "id": "google-b91b78a49dc4",
-      "contentHash": "75c758e5a1e8e1b98c9720bfa5fd40ad21ed4a39f157d8e1148351bbcec30f04",
-      "firm": "Google",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Google Research Blog",
-      "sourceId": "google-research-html",
-      "contentType": "article",
-      "title": "Building planetary resilience against disease outbreaks",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-      "publishedAt": null,
-      "summary": "December 16, 2026",
-      "summarySource": "html",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-16T22:04:56.447Z"
-    },
-    {
       "id": "google-f675ab9ed9c9",
       "contentHash": "6692a995aa8dc381db54bd72a736bfa118313137eda31e51524189e617dc60df",
       "firm": "Google",
@@ -17135,6 +17257,24 @@
       "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
       "publishedAt": null,
       "summary": "December 15, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-16T22:04:56.447Z"
+    },
+    {
+      "id": "google-b91b78a49dc4",
+      "contentHash": "75c758e5a1e8e1b98c9720bfa5fd40ad21ed4a39f157d8e1148351bbcec30f04",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "publishedAt": null,
+      "summary": "December 16, 2026",
       "summarySource": "html",
       "aiLayers": [],
       "isAiRelated": false,

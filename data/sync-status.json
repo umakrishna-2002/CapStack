@@ -1,19 +1,22 @@
 {
-  "generatedAt": "2026-12-17T22:11:39.554Z",
+  "generatedAt": "2026-12-18T10:22:48.072Z",
   "summary": {
-    "totalItems": 845,
-    "aiRelatedCount": 692,
+    "totalItems": 852,
+    "aiRelatedCount": 699,
     "byFirm": {
+      "Data Center Dynamics": 69,
+      "Databricks": 51,
+      "Hugging Face": 40,
+      "BlackRock": 13,
       "Google Cloud": 73,
+      "GitHub": 19,
+      "Morgan Stanley": 36,
       "AWS": 64,
       "Micron Technology": 10,
-      "Databricks": 49,
-      "Hugging Face": 39,
       "NVIDIA": 49,
       "Utility Dive": 18,
-      "Data Center Dynamics": 68,
-      "Microsoft Azure": 15,
       "OpenAI": 42,
+      "Microsoft Azure": 15,
       "Andreessen Horowitz": 16,
       "Arm": 3,
       "Salesforce": 26,
@@ -21,9 +24,7 @@
       "Meta": 50,
       "Apollo Global": 19,
       "AMD": 37,
-      "Morgan Stanley": 35,
       "Google DeepMind": 21,
-      "GitHub": 18,
       "Broadcom": 11,
       "Equinix": 15,
       "Sequoia Capital": 21,
@@ -31,7 +32,6 @@
       "Oracle": 17,
       "Microsoft": 12,
       "J.P. Morgan": 9,
-      "BlackRock": 12,
       "KKR": 5,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 242,
-      "Chip Development": 188,
-      "Compute": 289,
-      "Power": 121
+      "Datacenters": 244,
+      "Chip Development": 189,
+      "Compute": 294,
+      "Power": 122
     }
   },
   "sourceStatus": [
@@ -90,7 +90,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "ms-ideas-html",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 48
+      "retainedCount": 49
     },
     {
       "id": "utility-dive-rss",
@@ -805,7 +805,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 27
+      "retainedCount": 28
     },
     {
       "id": "databricks-blog-rss",
@@ -818,7 +818,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 39
+      "retainedCount": 41
     },
     {
       "id": "github-blog-rss",
@@ -831,7 +831,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "salesforce-news-rss",

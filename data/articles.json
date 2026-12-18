@@ -1,14 +1,17 @@
 {
-  "generatedAt": "2026-12-18T10:22:48.072Z",
+  "generatedAt": "2026-12-18T13:06:36.373Z",
   "summary": {
-    "totalItems": 852,
-    "aiRelatedCount": 699,
+    "totalItems": 866,
+    "aiRelatedCount": 712,
     "byFirm": {
-      "Data Center Dynamics": 69,
+      "Data Center Dynamics": 81,
+      "Andreessen Horowitz": 17,
+      "Arm": 3,
       "Databricks": 51,
       "Hugging Face": 40,
       "BlackRock": 13,
       "Google Cloud": 73,
+      "Apollo Global": 20,
       "GitHub": 19,
       "Morgan Stanley": 36,
       "AWS": 64,
@@ -17,12 +20,9 @@
       "Utility Dive": 18,
       "OpenAI": 42,
       "Microsoft Azure": 15,
-      "Andreessen Horowitz": 16,
-      "Arm": 3,
       "Salesforce": 26,
       "Goldman Sachs": 18,
       "Meta": 50,
-      "Apollo Global": 19,
       "AMD": 37,
       "Google DeepMind": 21,
       "Broadcom": 11,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 244,
-      "Chip Development": 189,
+      "Datacenters": 257,
+      "Chip Development": 191,
       "Compute": 294,
-      "Power": 122
+      "Power": 134
     }
   },
   "sourceStatus": [
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 2
     },
     {
       "id": "nvidia-blog-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 49
+      "retainedCount": 61
     },
     {
       "id": "utility-dive-rss",
@@ -875,6 +875,300 @@
   ],
   "items": [
     {
+      "id": "data-center-dynamics-1217fdf5caff",
+      "contentHash": "a2f1c8aab4910a465fe2d4f1ce2acd948d4f4f0ee54bd4783f47ffe62703ebb9",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Applied Digital adds 25MW of capacity at North Dakota campuses",
+      "url": "https://www.datacenterdynamics.com/en/news/applied-digital-adds-25mw-of-capacity-at-north-dakota-campuses/",
+      "publishedAt": "2026-12-18T12:58:10.000Z",
+      "summary": "Follows initial commissioning last month",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "data-center-dynamics-ac5f4f6cdb53",
+      "contentHash": "45887f55636b26eb2b14b7fb7732405e9ccd7d6342314dd51db90e40378590a0",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Meta denies reports it is behind data center target, claims to have achieved annual 2026 goal",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-denies-reports-it-is-behind-data-center-target-claims-to-have-achieved-annual-2026-goal/",
+      "publishedAt": "2026-12-18T12:55:30.000Z",
+      "summary": "Claims reports were \"intellectual dishonesty\"",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "data-center-dynamics-e0fe661f3021",
+      "contentHash": "921e4c8d686c8f982a2aa64544494d659f6d8a2892e45907073c386dd592bd09",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Amazon to deploy reclaimed wastewater cooling system at up to 1GW Mississippi data center campus",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/",
+      "publishedAt": "2026-12-18T12:47:24.000Z",
+      "summary": "Taps CDM Smith to design and build the wastewater treatment facility",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "data-center-dynamics-59f087bb22a3",
+      "contentHash": "b4cc6c41e750ed7944c87e1d93323e8fd723058bdb835e4ad4f87f6f46d941d3",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Cologix gains approval for data center outside Minneapolis, Minnesota",
+      "url": "https://www.datacenterdynamics.com/en/news/cologix-gains-approval-for-data-center-outside-minneapolis-minnesota/",
+      "publishedAt": "2026-12-18T12:44:15.000Z",
+      "summary": "Company developing in Eagan at former Reuters campus",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "data-center-dynamics-8f8dffff1756",
+      "contentHash": "94399aa49955e1f7b5a121b3f787d1df16c88c52553b6369161fbaf42990a7b8",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Frontier signs $84m carbon removal deal with surficial mineralization firm Arca in Canada",
+      "url": "https://www.datacenterdynamics.com/en/news/frontier-signs-84m-carbon-removal-deal-with-surficial-mineralization-firm-arca-in-canada/",
+      "publishedAt": "2026-12-18T12:37:44.000Z",
+      "summary": "For the removal of 170,771 tons of CO2",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "data-center-dynamics-d3adbd6e3175",
+      "contentHash": "f75d01c7ac4735a1a028ae4a15cd7d1176537b545fb6275324de598ae2c3b633",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Anax Power and GRC partner to deploy modular data centers powered by gas pipeline pressure",
+      "url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/",
+      "publishedAt": "2026-12-18T12:27:27.000Z",
+      "summary": "Will pair GRC's single-phase immersion cooling technology with Anax's turboexpanders",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "data-center-dynamics-44f3dd6e1037",
+      "contentHash": "5445de43b05a61dc18b14733d28cb3c3716d3041737391956c17cf023f4d6f73",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Swedish firm signs deal to build three 300MW data centers in Oman",
+      "url": "https://www.datacenterdynamics.com/en/news/swedish-firm-signs-deal-to-build-three-300mw-data-centers-in-oman/",
+      "publishedAt": "2026-12-18T12:25:43.000Z",
+      "summary": "The announcement didn’t include details about the location and financing",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "data-center-dynamics-622e403f5a35",
+      "contentHash": "363dd9286ac46140365998851565119b00acaa0f4f40b0e7130a01d023efcece",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea",
+      "url": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea/",
+      "publishedAt": "2026-12-18T12:21:48.000Z",
+      "summary": "Part of the Group's broader Saemangeum AI Valley initiative",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "data-center-dynamics-a6625609e0a5",
+      "contentHash": "8a0e2284d742a69baaae01e1739b1b983e975b3789507ee368383ef8a2b28ddb",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Nautilus sells floating barge data center in California",
+      "url": "https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california/",
+      "publishedAt": "2026-12-18T12:18:32.000Z",
+      "summary": "Company sells its proof-of-concept facility for $25 million",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "data-center-dynamics-19e1248d7628",
+      "contentHash": "8239e648d76a3c163a8a68626e5bb6e2ed6e6924fb1c3eae4588c47bda620a8c",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Oregon man arrested after threats to blow up comms tower on Roxy Ann Peak, Oregon",
+      "url": "https://www.datacenterdynamics.com/en/news/oregon-man-arrested-after-threats-to-blow-up-comms-tower-on-roxy-ann-peak-oregon/",
+      "publishedAt": "2026-12-18T11:34:03.000Z",
+      "summary": "The man was caught after police viewed his livestreams",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "andreessen-horowitz-31aadad57ba0",
+      "contentHash": "7fbd577a0779d07cdace970551bfac890511f4284d6d43f79b5cd74d3cd21000",
+      "firm": "Andreessen Horowitz",
+      "firmType": "Venture Capital",
+      "category": "financial",
+      "series": "The a16z Show",
+      "sourceId": "a16z-show-rss",
+      "contentType": "podcast",
+      "title": "The Capital Behind the AI Buildout | Blue Owl’s Marc Lipschultz",
+      "url": "https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "summary": "AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars. a16z’s David Haber sits down with Blue Owl co-CEO Marc Lipschultz to discuss how private markets evolved from a niche corner of finance into a major source of long-duration capital. Marc traces Blue Owl’s growth across private cre…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "data-center-dynamics-3360107dd8f1",
+      "contentHash": "56693d227dda73395842e9f42f4bfba4f8c7f05617046db1bbccaf75c86c6011",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Sangrix enters into $36.3m in securities purchase agreements to fund AI pivot",
+      "url": "https://www.datacenterdynamics.com/en/news/sangrix-enters-into-363m-in-securities-purchase-agreements-to-fund-ai-pivot/",
+      "publishedAt": "2026-12-18T10:33:08.000Z",
+      "summary": "Former cryptominer says proceeds will be used to purchase GPUs",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "data-center-dynamics-9d4083513e12",
+      "contentHash": "48cbc6f799ac4021343f2b99fe26f356872588287e4bbf9ac72206c9be9f9392",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Morgan Stanley to invest up to $600m in AI data center developer Colovore",
+      "url": "https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore/",
+      "publishedAt": "2026-12-18T10:31:09.000Z",
+      "summary": "Preferred equity commitment to be drawn in stages for US expansion",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
+    },
+    {
+      "id": "arm-221129363e36",
+      "contentHash": "38c2d5ea9b2e123f78d00a9bf680bf78f69cadf5907834455abe8e450b6aa67e",
+      "firm": "Arm",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Arm Newsroom",
+      "sourceId": "arm-newsroom-rss",
+      "contentType": "article",
+      "title": "Arm CSS for Mobile 2 delivers advanced AI-powered mobile experiences across the ecosystem",
+      "url": "https://newsroom.arm.com/blog/arm-css-for-mobile-2-smartphones-mobile-gaming",
+      "publishedAt": "2026-12-18T09:30:00.000Z",
+      "summary": "Supported by growing adoption across silicon vendors, device manufacturers, and developers, the CPU and GPU technologies in CSS for Mobile 2 CPU are enabling faster on-device AI and more immersive mobile gaming experiences. The post Arm CSS for Mobile 2 delivers advanced AI-powered mobile experiences across the ecosystem appeared first on Arm Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
       "id": "data-center-dynamics-1004c9187b68",
       "contentHash": "a541b9dc2a3cabe4e51a0f41bc6afd91b814068d6c41fafd610a21d1350187d2",
       "firm": "Data Center Dynamics",
@@ -975,6 +1269,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T16:56:05.471Z"
+    },
+    {
+      "id": "apollo-global-f083fd83dafc",
+      "contentHash": "65c32dbecbec6a4950909c03dd63f37f3c1a829306e2f9a964830011c29d32ba",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "Key Topics for Investors in Europe 2027",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/Key-Topics-for-Investors-in-Europe-2027",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "For most of the past two decades, Europe’s challenge has been too little investment. Now its appetite for investment is growing just as the global competition for capital is intensifying. In our 2027 European Outlook, available here, we look at how the region will finance a more capital-intensive economy and a few key variables that could meaningfully shift…",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-18T13:06:36.354Z"
     },
     {
       "id": "github-fa2ff6a68094",
@@ -1440,7 +1752,7 @@
     },
     {
       "id": "google-cloud-04eb12ba43dd",
-      "contentHash": "da0cd2c0c04e3d881dccf9575039f47727125304b2ddb63c0a581382de93b635",
+      "contentHash": "85e4093416b7d56c820a7ac1b10af2bebc721cbc82b6c382c6fdc5fe6c8c9545",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1461,7 +1773,7 @@
     },
     {
       "id": "google-cloud-712d9ba6651b",
-      "contentHash": "35c7ac1d20712f34c17054746ef059f8d195fba2f9cb72fd33ae378d85df6e64",
+      "contentHash": "b81038e817a4eb4fd37600b7c7900dd2e1ca3420b8ccd6cb52abbfeef7ed78c1",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2768,7 +3080,7 @@
     },
     {
       "id": "google-cloud-5e94292a13f2",
-      "contentHash": "8aa95381277d399450c078695125c77958a1282d4a609ea53e7d433b810c0f87",
+      "contentHash": "b317aaccf1de8e13417832d637dcb575a21122a23f0281eb5da165bf50342fcf",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -9053,24 +9365,6 @@
       "firstSeenAt": "2026-12-08T18:48:17.667Z"
     },
     {
-      "id": "apollo-global-3a56302d5fba",
-      "contentHash": "2bfa66b9363b8a4bc2281992e2f517af45bc6b0c647fc8b2943eb063e4c9381e",
-      "firm": "Apollo Global",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "The Daily Spark",
-      "sourceId": "apollo-daily-spark-html",
-      "contentType": "briefing",
-      "title": "99% of IG Bonds Don't Trade in Size on a Given Day",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/99-percent-of-ig-bonds-do-not-trade-in-size-on-a-given-day",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "Data from Trace shows that 99% of US investment-grade bonds do not trade in blocks of $5 million or more on a given day, see the first chart below. Ninety percent don't in a given week, and 50% don't in a given month. Most of the market is therefore priced off a curve, not a trade.",
-      "summarySource": "html",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
       "id": "meta-109e9d341d0a",
       "contentHash": "2853cd80c8a44b0aa828378f3ff95e300b95aca1679090e7e1fe3398cc176830",
       "firm": "Meta",
@@ -9087,6 +9381,24 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
+      "id": "apollo-global-3a56302d5fba",
+      "contentHash": "2bfa66b9363b8a4bc2281992e2f517af45bc6b0c647fc8b2943eb063e4c9381e",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "99% of IG Bonds Don't Trade in Size on a Given Day",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/99-percent-of-ig-bonds-do-not-trade-in-size-on-a-given-day",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "Data from Trace shows that 99% of US investment-grade bonds do not trade in blocks of $5 million or more on a given day, see the first chart below. Ninety percent don't in a given week, and 50% don't in a given month. Most of the market is therefore priced off a curve, not a trade.",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
       "id": "amd-1cff011188f2",
@@ -12713,26 +13025,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "arm-221129363e36",
-      "contentHash": "38c2d5ea9b2e123f78d00a9bf680bf78f69cadf5907834455abe8e450b6aa67e",
-      "firm": "Arm",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Arm Newsroom",
-      "sourceId": "arm-newsroom-rss",
-      "contentType": "article",
-      "title": "Arm CSS for Mobile 2 delivers advanced AI-powered mobile experiences across the ecosystem",
-      "url": "https://newsroom.arm.com/blog/arm-css-for-mobile-2-smartphones-mobile-gaming",
-      "publishedAt": "2026-11-30T09:30:00.000Z",
-      "summary": "Supported by growing adoption across silicon vendors, device manufacturers, and developers, the CPU and GPU technologies in CSS for Mobile 2 CPU are enabling faster on-device AI and more immersive mobile gaming experiences. The post Arm CSS for Mobile 2 delivers advanced AI-powered mobile experiences across the ecosystem appeared first on Arm Newsroom.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"

@@ -783,6 +783,13 @@ export function DatacenterCapexTracker({
             </tbody>
           </table>
         </div>
+
+        <div className="px-5 py-3 border-t border-[#ECEAE4] dark:border-[#262522] bg-[#FAF9F6] dark:bg-[#141412] text-[11px] text-[#66645E] dark:text-[#9E9B93] leading-relaxed">
+          <span className="font-semibold text-[#141413] dark:text-[#F4F3EF]">
+            Methodology &amp; Scope:{' '}
+          </span>
+          Figures reflect verified <strong className="font-medium text-[#141413] dark:text-[#F4F3EF]">total corporate cash CapEx</strong> (PP&amp;E / productive assets from official SEC 10-K and 10-Q cash flow statements). For diversified conglomerates such as Amazon, totals include logistics/fulfillment alongside AWS datacenters, though AI infrastructure drives the majority of 2024–2026 growth. *{latestYear} reflects latest SEC 10-K or trailing-twelve-month (TTM) 10-Q cash flows.
+        </div>
       </div>
     </div>
   );

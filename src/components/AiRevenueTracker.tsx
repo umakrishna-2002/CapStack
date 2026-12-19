@@ -626,6 +626,13 @@ export function AiRevenueTracker({
             </tbody>
           </table>
         </div>
+
+        <div className="px-5 py-3 border-t border-[#ECEAE4] dark:border-[#262522] bg-[#FAF9F6] dark:bg-[#141412] text-[11px] text-[#66645E] dark:text-[#9E9B93] leading-relaxed">
+          <span className="font-semibold text-[#141413] dark:text-[#F4F3EF]">
+            Methodology &amp; Basis:{' '}
+          </span>
+          Public issuers (NVIDIA, Palantir, CoreWeave) reflect audited SEC GAAP / TTM fiscal revenue. Private and IPO-track AI companies (Anthropic, OpenAI, Databricks, Cursor, Perplexity, xAI, Mistral AI, Scale AI, Harvey, Sierra, Glean) reflect reported <strong className="font-medium text-[#141413] dark:text-[#F4F3EF]">ARR / annualized run-rates</strong> from S-1/prospectus filings, executive disclosures, and private-market trackers (Sacra, Dealroom, Specter), which differ from full-year recognized GAAP revenue.
+        </div>
       </div>
     </div>
   );

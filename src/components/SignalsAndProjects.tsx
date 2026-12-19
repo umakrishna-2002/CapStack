@@ -463,8 +463,8 @@ export function SignalsAndProjects({
                 Verified SEC EDGAR XBRL CapEx Ledger
               </h3>
               <p className="text-xs text-[#66645E] dark:text-[#9E9B93] mt-0.5">
-                Automated pull from official SEC 10-K / 10-Q cash flow XBRL
-                facts (`data.sec.gov`).
+                Automated pull of total corporate cash CapEx and revenue from
+                official SEC 10-K / 10-Q XBRL filings (`data.sec.gov`).
                 {capexData?.generatedAt
                   ? ` Synced ${formatDispatchDate(capexData.generatedAt)}.`
                   : ''}

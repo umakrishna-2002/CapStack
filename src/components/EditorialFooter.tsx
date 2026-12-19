@@ -157,9 +157,10 @@ export function EditorialFooter({
             research and SEC EDGAR Form 8-K tracking.
           </p>
           <p className="text-[11px] text-[#787670] dark:text-[#8F8C84] leading-relaxed">
-            Spend figures reflect triangulated public estimates from hyperscaler CapEx
-            filings, SEMI/Gartner industry forecasts, and PitchBook/Preqin capital
-            reports. Wire dispatches sync automatically twice daily.
+            Four-Layer spend figures reflect directional AI-attributable estimates,
+            while CapEx tables pull verified total corporate cash CapEx directly
+            from SEC EDGAR XBRL filings and private AI company figures reflect
+            reported ARR run-rates. Wire dispatches sync automatically twice daily.
           </p>
         </div>
 

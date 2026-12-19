@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-18T22:06:20.797Z",
+  "generatedAt": "2026-12-19T12:36:37.927Z",
   "summary": {
-    "totalItems": 921,
-    "aiRelatedCount": 764,
+    "totalItems": 929,
+    "aiRelatedCount": 770,
     "byFirm": {
+      "Andreessen Horowitz": 18,
+      "Data Center Dynamics": 102,
+      "Apollo Global": 21,
       "Morgan Stanley": 37,
       "Google Cloud": 83,
       "Meta": 51,
       "AWS": 67,
       "Salesforce": 27,
-      "Data Center Dynamics": 101,
+      "Microsoft Azure": 16,
       "NVIDIA": 50,
       "Utility Dive": 22,
       "GitHub": 20,
       "Databricks": 53,
-      "OpenAI": 46,
-      "Andreessen Horowitz": 17,
+      "OpenAI": 49,
       "Arm": 3,
       "Hugging Face": 41,
       "BlackRock": 13,
-      "Apollo Global": 20,
       "AMD": 40,
       "Micron Technology": 10,
-      "Microsoft Azure": 15,
       "Goldman Sachs": 18,
       "Google DeepMind": 22,
       "Broadcom": 11,
@@ -42,14 +42,14 @@
       "Oaktree Capital": 2,
       "Blackstone": 11,
       "Blue Owl Capital": 3,
-      "Google": 19,
+      "Google": 20,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 288,
-      "Chip Development": 202,
-      "Compute": 312,
-      "Power": 159
+      "Datacenters": 290,
+      "Chip Development": 203,
+      "Compute": 315,
+      "Power": 160
     }
   },
   "sourceStatus": [
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 2
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "nvidia-blog-rss",
@@ -571,7 +571,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "aws-ml-rss",
@@ -649,7 +649,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "google-cloud-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 81
+      "retainedCount": 82
     },
     {
       "id": "utility-dive-rss",
@@ -779,7 +779,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 34
+      "retainedCount": 37
     },
     {
       "id": "deepmind-blog-rss",
@@ -875,6 +875,63 @@
   ],
   "items": [
     {
+      "id": "andreessen-horowitz-43b874f92823",
+      "contentHash": "a7ce6503b7d4c680cbefa1ddb73771a1a9eff04bfc361aede526bdd75fa00415",
+      "firm": "Andreessen Horowitz",
+      "firmType": "Venture Capital",
+      "category": "financial",
+      "series": "The a16z Show",
+      "sourceId": "a16z-show-rss",
+      "contentType": "podcast",
+      "title": "Martin Casado: Go Find the Frontier | Dialectic",
+      "url": "https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "summary": "a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship between capital and innovation, what venture investors actually contribute, and why he thinks we’re still dramatically underestimating how much remains to be built. Martin explains why AI makes it possible to deploy enormous amounts of capital a…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-19T12:36:37.905Z"
+    },
+    {
+      "id": "data-center-dynamics-231b6229cb62",
+      "contentHash": "39fa2ab999e6cfef7578e04f52cfc2c80e1a26dc0ee2b42a67d01f175c76dedc",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Sponsored: Rethinking the inner workings of the data center",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
+      "publishedAt": "2026-12-19T09:00:00.000Z",
+      "summary": "Mission-critical piping systems are necessary for data centers to evolve to support AI, HPC, and liquid cooling demands",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-19T12:36:37.905Z"
+    },
+    {
+      "id": "apollo-global-f45f7d5358b4",
+      "contentHash": "8a1b5aa2f584a8fba55cb67c80b77484b5689318e256efc3b35c5bbd11f11bd7",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "US Retirement Savings Are Not Diversified",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/US-retirement-savings-are-not-diversified",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "summary": "About 60% of the US adult population have a retirement account such as a 401(k) or IRA, and equities account for 75% of 401(k) assets, see chart below. This includes stocks held through equity funds and balanced funds such as target-date funds.",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-19T12:36:37.905Z"
+    },
+    {
       "id": "morgan-stanley-bf44bbbd2c93",
       "contentHash": "5ab8278c5a9319376804bde5fe75c8fcc8362fb831d1a46727ab80b3562ab576",
       "firm": "Morgan Stanley",
@@ -899,7 +956,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "e42e68d7ff3458cce317c98423f479471f317d7e797c0417bdee2a41be64889c",
+      "contentHash": "2a5108a5f6830a19a6f50eac81d429fa584337fb618bffdeaaf70d4e69d3fee3",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1098,6 +1155,26 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
+      "id": "microsoft-azure-351c5754b2c1",
+      "contentHash": "b9755b85b6d6efb6c2f03dff923a639316735988bc2c2f440a45fb36afd975af",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "Strengthening security through modernization",
+      "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "publishedAt": "2026-12-18T17:00:25.000Z",
+      "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all. The post Strengthening security through modernization appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-19T12:36:37.905Z"
+    },
+    {
       "id": "nvidia-d99ddb8cc53a",
       "contentHash": "44031a665954fad62411e60f2aa752d7feb7504b7b1533b4e6656079ee6f17b3",
       "firm": "NVIDIA",
@@ -1112,28 +1189,6 @@
       "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on... An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on how the engine integrates with the sof…",
       "summarySource": "rss",
       "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
-    },
-    {
-      "id": "google-cloud-513eb914b1c5",
-      "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "The year in Google Cloud - 2026",
-      "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by pr…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
         "Chip Development",
         "Compute"
       ],
@@ -1226,8 +1281,30 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
+      "id": "google-cloud-513eb914b1c5",
+      "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "The year in Google Cloud - 2026",
+      "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by pr…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
       "id": "google-cloud-d1736fa87dfd",
-      "contentHash": "2bc02ac8926d64010447e1c3c6a823b7e3355e07b14d12fa51f9bbe1ba7415d6",
+      "contentHash": "01fbe2b32793fe2c20f2dc2e5725bb27c7c04315e43cd589b3e61b57fbae08ad",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1237,7 +1314,7 @@
       "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
       "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
       "publishedAt": "2026-12-18T16:30:00.000Z",
-      "summary": "Google Cloud and the Seattle-based Ai2 (Allen Institute for AI) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Starting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways, long-context and multimodal mid-training, and supervised fine-tuning (SFT) in open-source Max…",
+      "summary": "Google Cloud and the Seattle-based Ai2 (Allen Institute for AI) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Ai2 owned the architecture, Dolma data, training recipe, and evaluations. Google Cloud provided TPU v4 capacity and tuned JAX, MaxText, custom Pallas kernels, Cloud Pathways, and Google Kubernetes Engine. Starting befo…",
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
@@ -2260,6 +2337,46 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
+      "id": "openai-2599a9ab0a9c",
+      "contentHash": "e81c1a9ddb1293082f3768071a7415a66519619186e582cbe2b06f3f303615fb",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-19T12:36:37.905Z"
+    },
+    {
+      "id": "openai-408859b3f040",
+      "contentHash": "e7b02bf361eaee3a07e8c4720fe9df7a938eefec0a0309cf4b3901cf02cbd1e6",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-19T12:36:37.905Z"
+    },
+    {
       "id": "openai-07697016a854",
       "contentHash": "fb708d42979a6c7b9d7c65880479ab40bf2f53111fbd6f5d93e0fbd378068954",
       "firm": "OpenAI",
@@ -2278,6 +2395,27 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
+      "id": "openai-d7fded26de8a",
+      "contentHash": "e36d6a57d2fdfe380bc2d6670d3f04fcc1491f496edce525657b4f735744f8b6",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-19T12:36:37.905Z"
     },
     {
       "id": "hugging-face-b955a27d7764",
@@ -2761,6 +2899,28 @@
       "firstSeenAt": "2026-12-17T22:11:39.543Z"
     },
     {
+      "id": "microsoft-azure-316c53a6b12e",
+      "contentHash": "a70fdfafa475dcfcb49579c5fb9f274ef9767910b3b7aab99840ce4d3a0ea7b5",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:11:39.543Z"
+    },
+    {
       "id": "openai-440619d60f8c",
       "contentHash": "d9d9a4a265a16d0fd30391689df8188959c84af57e6648abde38d1563ba25b91",
       "firm": "OpenAI",
@@ -2875,28 +3035,6 @@
       "url": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/",
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "summary": "In agentic reinforcement learning (RL), a model doesn’t just predict the next token, it learns by doing. At every training step, the model runs thousands of parallel trial-and-error attempts (rollouts), and each rollout needs its own isolated sandbox to write code, call tools, and run unit tests that produce the pass/fail reward signal. In synchronous RL po…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T22:11:39.543Z"
-    },
-    {
-      "id": "microsoft-azure-316c53a6b12e",
-      "contentHash": "a70fdfafa475dcfcb49579c5fb9f274ef9767910b3b7aab99840ce4d3a0ea7b5",
-      "firm": "Microsoft Azure",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Microsoft Azure Blog",
-      "sourceId": "azure-blog-rss",
-      "contentType": "article",
-      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
@@ -9472,26 +9610,6 @@
       "firstSeenAt": "2026-12-08T18:48:17.667Z"
     },
     {
-      "id": "apollo-global-de6e35693002",
-      "contentHash": "eb1d36faf6316c328235a4bc49c96402ca96698f1ecab0985acae9213b00243a",
-      "firm": "Apollo Global",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "The Daily Spark",
-      "sourceId": "apollo-daily-spark-html",
-      "contentType": "briefing",
-      "title": "The Fed Is Fighting the Wrong Battle",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/the-fed-is-fighting-the-wrong-battle",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "Since the Fed began raising interest rates in 2022, office construction has fallen steadily while data center construction has surged, see chart below.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
       "id": "apollo-global-187bf2a48293",
       "contentHash": "bd7082dfb2b692f921ee375cc5582d242aaf1916f8de16d55961879bda77b287",
       "firm": "Apollo Global",
@@ -9604,6 +9722,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
+    },
+    {
+      "id": "apollo-global-de6e35693002",
+      "contentHash": "eb1d36faf6316c328235a4bc49c96402ca96698f1ecab0985acae9213b00243a",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "The Fed Is Fighting the Wrong Battle",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/the-fed-is-fighting-the-wrong-battle",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Since the Fed began raising interest rates in 2022, office construction has fallen steadily while data center construction has surged, see chart below.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
       "id": "amd-8e3958ab2043",
@@ -18583,6 +18721,24 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-17T13:48:45.680Z"
+    },
+    {
+      "id": "google-4b6bbb411fb4",
+      "contentHash": "a1b81649278ac83e1f6b1b293b9d880354d3155ed2520dd35f32711a603c5047",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "publishedAt": null,
+      "summary": "December 18, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-19T12:36:37.905Z"
     },
     {
       "id": "google-ae930cd220ff",

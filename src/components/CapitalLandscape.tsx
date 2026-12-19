@@ -16,6 +16,7 @@ import {
   formatDispatchDate,
   getArticlesForInvestor,
 } from '../lib/capstack';
+import { matchesSearchQuery } from '../lib/search';
 
 interface CapitalLandscapeProps {
   year: HorizonYear;
@@ -130,22 +131,47 @@ export function CapitalLandscape({
     []
   );
 
+  const entityNameById = useMemo(
+    () => new Map(entities.map((e) => [e.id, e.name])),
+    [entities]
+  );
+
   const filteredInvestors = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
+    const hasQuery = searchQuery.trim().length > 0;
     return INVESTORS.filter((inv) => {
       if (classFilter !== 'all' && inv.investorClass !== classFilter)
         return false;
       if (layerFilter !== 'all' && !inv.layers.includes(layerFilter))
         return false;
-      if (q) {
-        const hay = `${inv.name} ${inv.subType} ${inv.instrument} ${inv.headlineDeals.join(
-          ' '
-        )}`.toLowerCase();
-        if (!hay.includes(q)) return false;
+      if (hasQuery) {
+        const classLabel =
+          inv.investorClass === 'PE'
+            ? 'private equity pe'
+            : inv.investorClass === 'VC'
+            ? 'venture capital vc'
+            : 'financial bank sovereign wealth';
+        const portfolioNames = inv.portfolioIds
+          .map((eid) => entityNameById.get(eid) ?? '')
+          .join(' ');
+        const layerNames = inv.layers
+          .map((lid) => LAYER_MAP[lid].shortName)
+          .join(' ');
+        const hay = [
+          inv.name,
+          classLabel,
+          inv.subType,
+          inv.hq,
+          inv.instrument,
+          inv.thesis,
+          inv.headlineDeals.join(' '),
+          portfolioNames,
+          layerNames,
+        ].join(' ');
+        if (!matchesSearchQuery(hay, searchQuery)) return false;
       }
       return true;
     });
-  }, [classFilter, layerFilter, searchQuery]);
+  }, [classFilter, layerFilter, searchQuery, entityNameById]);
 
   const selectedInvestor: Investor | null =
     filteredInvestors.find((i) => i.id === selectedInvestorId) ??
@@ -571,7 +597,18 @@ export function CapitalLandscape({
                       colSpan={4}
                       className="py-10 px-4 text-center text-xs text-[#787670] dark:text-[#9E9B93]"
                     >
-                      No institutions match the selected filters.
+                      <p>No institutions match the selected filters.</p>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setClassFilter('all');
+                          setLayerFilter('all');
+                          setSearchQuery('');
+                        }}
+                        className="mt-2 font-medium text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
+                      >
+                        Reset filters
+                      </button>
                     </td>
                   </tr>
                 ) : (

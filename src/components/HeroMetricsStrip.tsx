@@ -51,16 +51,16 @@ export function HeroMetricsStrip({
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[#ECEAE4] dark:border-[#242320]">
           <div className="max-w-2xl">
             <p className="mb-2 text-xs font-medium tracking-wider text-[#66645E] dark:text-[#9E9B93]">
-              Unified AI Economy Architecture &amp; Live CapStack Wire · 2023–2027P
+              AI Economy Map &amp; Market Tracker · 2023–2027P
             </p>
 
             <h1 className="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-medium tracking-tight text-[#141413] dark:text-[#F4F3EF] leading-[1.12]">
               The Four Layers of the AI Economy
             </h1>
             <p className="mt-3 text-sm sm:text-base text-[#52524E] dark:text-[#B5B2A8] leading-relaxed">
-              Trace capital flows, multi-layer companies, estimated spend, and live
-              institutional dispatches &amp; SEC Form 8-K filings—from silicon
-              foundries and gigawatt datacenters up to enterprise applications.
+              Follow the money, key companies, spending estimates, and latest
+              news &amp; SEC filings—from chipmakers and power-hungry
+              datacenters to AI models and everyday software.
             </p>
           </div>
 
@@ -158,7 +158,7 @@ export function HeroMetricsStrip({
             </p>
             <p className="mt-1 text-xs text-[#787670] dark:text-[#8F8C84]">
               {liveDispatchCount > 0
-                ? `Live RSS & 8-Ks · ${INVESTORS.length} PE/FI/VC mapped`
+                ? `News & SEC filings · ${INVESTORS.length} major backers`
                 : 'PE Funds · Investment Banks · VC'}
             </p>
           </div>

@@ -18,6 +18,26 @@ import {
   safeExternalUrl,
 } from '../lib/capstack';
 import { LayerId } from '../data/aiEconomyData';
+import { matchesSearchQuery } from '../lib/search';
+
+function buildArticleSearchText(item: CapStackArticle): string {
+  const layerMeta = CAPSTACK_LAYER_META[item.primaryLayer];
+  const formatLabel = FORMAT_LABELS[item.contentType] || item.contentType;
+  const filingAliases =
+    item.contentType === 'filing' ? 'sec edgar form 8-k 8k filing' : '';
+  return [
+    item.title,
+    item.firm,
+    item.series || '',
+    item.summary || '',
+    item.contentType,
+    formatLabel,
+    layerMeta?.label || '',
+    layerMeta?.shortLabel || '',
+    item.layers.join(' '),
+    filingAliases,
+  ].join(' ');
+}
 
 interface LiveWireHubProps {
   articles: CapStackArticle[];
@@ -129,18 +149,18 @@ export function LiveWireHub({
     setSearchQuery('');
   };
 
-  // Curated Home Queue (12 newest editorial dispatches, max 2 per firm)
-  const homeQueue = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
-    const editorial = articles.filter((a) => {
-      if (a.contentType === 'filing') return false;
-      if (q) {
-        const hay = `${a.title} ${a.firm} ${a.series || ''} ${a.summary || ''}`.toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
-      return true;
-    });
+  const isHomeSearching = searchQuery.trim().length > 0;
 
+  // Curated Home Queue (12 newest editorial posts, max 2 per firm) when idle;
+  // full multi-word search across all articles & SEC 8-K filings when searching.
+  const homeQueue = useMemo(() => {
+    if (isHomeSearching) {
+      return articles.filter((a) =>
+        matchesSearchQuery(buildArticleSearchText(a), searchQuery)
+      );
+    }
+
+    const editorial = articles.filter((a) => a.contentType !== 'filing');
     const firmCounts = new Map<string, number>();
     const result: CapStackArticle[] = [];
     for (const item of editorial) {
@@ -151,11 +171,11 @@ export function LiveWireHub({
       if (result.length >= HOME_QUEUE_SIZE) break;
     }
     return result;
-  }, [articles, searchQuery]);
+  }, [articles, isHomeSearching, searchQuery]);
 
   // Filtered items for non-home tabs
   const filteredItems = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
+    const hasQuery = searchQuery.trim().length > 0;
     const now = Date.now();
 
     return articles.filter((item) => {
@@ -163,9 +183,18 @@ export function LiveWireHub({
         if (item.contentType !== 'filing') return false;
       } else if (activeTab === 'saved') {
         if (!savedIds.has(item.id)) return false;
+      } else if (activeTab === 'all') {
+        // When browsing All Wire with a search query (and no format filter),
+        // include SEC 8-K filings too so searches like "8-K" or "NVIDIA 8-K" match.
+        if (
+          item.contentType === 'filing' &&
+          (!hasQuery || selectedFormats.size > 0)
+        ) {
+          return false;
+        }
       } else {
         if (item.contentType === 'filing') return false;
-        if (activeTab !== 'all' && !item.layers.includes(activeTab as never)) {
+        if (!item.layers.includes(activeTab as never)) {
           return false;
         }
       }
@@ -188,9 +217,8 @@ export function LiveWireHub({
         if (ageDays > Number(daysRange)) return false;
       }
 
-      if (q) {
-        const hay = `${item.title} ${item.firm} ${item.series || ''} ${item.summary || ''}`.toLowerCase();
-        if (!hay.includes(q)) return false;
+      if (hasQuery && !matchesSearchQuery(buildArticleSearchText(item), searchQuery)) {
+        return false;
       }
 
       return true;
@@ -258,29 +286,28 @@ export function LiveWireHub({
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-6 border-b border-[#E4E2DC] dark:border-[#262522]">
         <div className="max-w-3xl">
           <p className="text-xs font-medium tracking-wider text-[#66645E] dark:text-[#9E9B93]">
-            Unified CapStack Engine · RSS, HTML &amp; SEC EDGAR Form 8-K Ingestion
+            News, Research &amp; SEC Filings
           </p>
           <h2 className="mt-1 font-serif text-3xl font-medium text-[#141413] dark:text-[#F4F3EF]">
-            Live AI Economy Wire &amp; Filings
+            Latest AI News &amp; SEC Filings
           </h2>
           <p className="mt-2 text-sm text-[#52524E] dark:text-[#B5B2A8] leading-relaxed">
-            Powered directly by CapStack&apos;s built-in sync engine across
-            official RSS briefings, institutional HTML research pages, podcasts,
-            press releases, and SEC EDGAR Form 8-K filings with 90-day history
-            retention. Click any dispatch for quick-read mode or trace the firm
-            into the Four-Layer Stack.
+            Recent articles, research notes, podcasts, press releases, and SEC
+            8-K filings from across the AI industry over the last 90 days. Click
+            any post for a quick summary, or jump straight to that company in
+            the stack.
           </p>
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5 shrink-0">
           <span className="font-mono text-xs text-[#66645E] dark:text-[#9E9B93] tabular-nums">
             {articles.length > 0
-              ? `${articles.length} items · ${formatDispatchDate(
+              ? `${articles.length} articles · Updated ${formatDispatchDate(
                   generatedAt ?? undefined
                 )}`
               : loading
               ? 'Loading feed...'
-              : 'No items loaded'}
+              : 'No articles loaded'}
           </span>
         </div>
       </div>
@@ -550,24 +577,65 @@ export function LiveWireHub({
           <div className="flex items-baseline justify-between gap-4">
             <div>
               <h3 className="font-serif text-xl font-medium text-[#141413] dark:text-[#F4F3EF]">
-                Latest Queue · Across Firms
+                {isHomeSearching ? 'Search Results' : 'Latest Highlights'}
               </h3>
               <p className="text-xs text-[#66645E] dark:text-[#9E9B93] mt-0.5">
-                12 newest dispatches · max 2 per firm
+                {isHomeSearching
+                  ? `${homeQueue.length} ${
+                      homeQueue.length === 1 ? 'match' : 'matches'
+                    } across articles & SEC 8-K filings for “${searchQuery.trim()}”`
+                  : 'Recent posts from across different companies'}
               </p>
             </div>
-            <button
-              type="button"
-              onClick={() => setActiveTab('all')}
-              className="text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
-            >
-              Browse All {articles.length - filingCount} Dispatches →
-            </button>
+            {isHomeSearching ? (
+              <button
+                type="button"
+                onClick={() => setSearchQuery('')}
+                className="text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
+              >
+                Clear search
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setActiveTab('all')}
+                className="text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
+              >
+                View all {articles.length - filingCount} articles →
+              </button>
+            )}
           </div>
 
           {homeQueue.length === 0 ? (
-            <div className="bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2A2925] rounded-xl p-10 text-center text-sm text-[#66645E] dark:text-[#9E9B93]">
-              No dispatches match your search query.
+            <div className="bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2A2925] rounded-xl p-10 text-center space-y-2">
+              <p className="text-sm font-medium text-[#141413] dark:text-[#F4F3EF]">
+                No articles or filings match “{searchQuery.trim()}”.
+              </p>
+              <p className="text-xs text-[#66645E] dark:text-[#9E9B93]">
+                Try a company name, topic, or “8-K”.
+              </p>
+              <button
+                type="button"
+                onClick={() => setSearchQuery('')}
+                className="mt-2 inline-flex items-center px-3 py-1.5 text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
+              >
+                Clear search
+              </button>
+            </div>
+          ) : isHomeSearching ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+              {homeQueue.slice(0, 60).map((item) => (
+                <DispatchCard
+                  key={item.id}
+                  article={item}
+                  isSaved={savedIds.has(item.id)}
+                  onOpen={() => onOpenArticle(item)}
+                  onToggleSave={() => onToggleSave(item.id)}
+                  onTraceFirm={() =>
+                    handleTraceFirm(item.firm, item.primaryLayer)
+                  }
+                />
+              ))}
             </div>
           ) : (
             <>
@@ -615,9 +683,9 @@ export function LiveWireHub({
                 SEC Form 8-K Filings
               </h3>
               <p className="text-xs text-[#66645E] dark:text-[#9E9B93] mt-0.5">
-                Official EDGAR material event filings ingested directly from
-                data.sec.gov across AI semiconductor, cloud, power, and enterprise
-                issuers.
+                Recent material event filings pulled directly from the SEC
+                across AI chipmakers, cloud providers, power companies, and
+                software firms.
               </p>
             </div>
             <span className="font-mono text-xs text-[#66645E] dark:text-[#9E9B93] tabular-nums">
@@ -719,14 +787,14 @@ export function LiveWireHub({
           <div className="flex items-baseline justify-between gap-4">
             <h3 className="font-serif text-xl font-medium text-[#141413] dark:text-[#F4F3EF]">
               {activeTab === 'all'
-                ? 'All Wire Dispatches'
+                ? 'All Articles'
                 : activeTab === 'saved'
                 ? 'Saved Bookmarks'
-                : CAPSTACK_LAYER_META[activeTab]?.label ?? 'Dispatches'}
+                : CAPSTACK_LAYER_META[activeTab]?.label ?? 'Articles'}
             </h3>
             <span className="font-mono text-xs text-[#66645E] dark:text-[#9E9B93] tabular-nums">
               {filteredItems.length}{' '}
-              {filteredItems.length === 1 ? 'dispatch' : 'dispatches'}
+              {filteredItems.length === 1 ? 'article' : 'articles'}
             </span>
           </div>
 
@@ -734,12 +802,12 @@ export function LiveWireHub({
             <div className="bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2A2925] rounded-xl p-12 text-center">
               <p className="text-sm font-medium text-[#141413] dark:text-[#F4F3EF]">
                 {activeTab === 'saved'
-                  ? 'No saved dispatches yet'
-                  : 'No dispatches match your filters'}
+                  ? 'No saved articles yet'
+                  : 'No articles match your filters'}
               </p>
               <p className="mt-1 text-xs text-[#66645E] dark:text-[#9E9B93]">
                 {activeTab === 'saved'
-                  ? 'Click Save on any dispatch card or inside the reader drawer to build your reading list.'
+                  ? 'Click Save on any article card or inside the reader drawer to build your reading list.'
                   : 'Try clearing your search query, date window, or company selection.'}
               </p>
             </div>
@@ -839,7 +907,7 @@ function DispatchCard({
             }`}
           >
             {article.summary ||
-              'Click to open the full dispatch summary and primary source.'}
+              'Click to read the summary and open the original source.'}
           </p>
         </div>
       </div>

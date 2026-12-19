@@ -347,9 +347,9 @@ export function SignalsAndProjects({
                 Layer Attention Share ({windowDays}D Wire) vs. Estimated Spend Share ({year})
               </h3>
               <p className="text-xs text-[#66645E] dark:text-[#9E9B93] mt-0.5">
-                Computed live from {attentionVsSpend.windowArticleCount} wire
-                dispatches &amp; 8-Ks in the past {windowDays} days. Positive gap
-                indicates heavier institutional coverage than capital share.
+                Based on {attentionVsSpend.windowArticleCount} articles &amp;
+                SEC filings from the past {windowDays} days. A positive gap
+                means a layer gets more coverage than its share of spending.
               </p>
             </div>
             <div className="flex items-center gap-4 text-xs text-[#52524E] dark:text-[#B5B2A8]">
@@ -624,9 +624,9 @@ export function SignalsAndProjects({
               AI Megaprojects &amp; Power Buildout Tracker
             </h2>
             <p className="mt-2 text-sm text-[#52524E] dark:text-[#B5B2A8] leading-relaxed">
-              Tracks landmark multi-gigawatt clusters, nuclear restarts, and
-              onshore silicon fabs—automatically paired with incoming dispatches
-              from Data Center Dynamics, Utility Dive, and SEC filings.
+              Follows major multi-gigawatt AI campuses, nuclear power restarts,
+              and new chip fabs—paired with recent reporting from Data Center
+              Dynamics, Utility Dive, and SEC filings.
             </p>
           </div>
 

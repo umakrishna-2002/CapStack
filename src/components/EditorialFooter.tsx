@@ -1,14 +1,13 @@
 import { useState } from 'react';
 import { ArrowUp, ChevronLeft, ChevronRight } from 'lucide-react';
 import { HorizonYear, LAYERS, LayerId } from '../data/aiEconomyData';
-import { CapStackArticle, CapStackTab, formatDispatchDate } from '../lib/capstack';
+import { CapStackArticle, CapStackTab } from '../lib/capstack';
 import { ActiveSection } from './TopBar';
 
 interface EditorialFooterProps {
   year: HorizonYear;
   articles: CapStackArticle[];
   sourceCount: number;
-  generatedAt: string | null;
   onSelectLayer: (layerId: LayerId) => void;
   onSelectSection: (section: ActiveSection) => void;
   onJumpToWire: (tab: CapStackTab) => void;
@@ -63,7 +62,6 @@ export function EditorialFooter({
   year,
   articles,
   sourceCount,
-  generatedAt,
   onSelectLayer,
   onSelectSection,
   onJumpToWire,
@@ -132,10 +130,10 @@ export function EditorialFooter({
 
           <div>
             <p className="text-[11px] font-medium text-[#787670] dark:text-[#9E9B93]">
-              Automated Wire Archive
+              Tracked Reading &amp; Filings
             </p>
             <p className="mt-1 font-mono text-lg sm:text-xl font-semibold text-[#141413] dark:text-[#F4F3EF] tabular-nums">
-              {articles.length || 539} items · {sourceCount || 48} feeds
+              {articles.length || 539} posts · {sourceCount || 48} sources
             </p>
             <p className="mt-0.5 text-xs text-[#66645E] dark:text-[#9E9B93]">
               Includes {filingCount} official SEC Form 8-K filings
@@ -152,15 +150,15 @@ export function EditorialFooter({
             CapStack Atlas
           </p>
           <p className="text-xs sm:text-sm text-[#52524E] dark:text-[#B5B2A8] leading-relaxed">
-            An independent, read-only field guide to the four-layer AI Economy—pairing
-            directional spend and capital-flow mapping with automated institutional
-            research and SEC EDGAR Form 8-K tracking.
+            A clear, open guide to how the AI economy fits together—from chips
+            and power-hungry datacenters to models, software, and the investors
+            funding them.
           </p>
           <p className="text-[11px] text-[#787670] dark:text-[#8F8C84] leading-relaxed">
-            Four-Layer spend figures reflect directional AI-attributable estimates,
-            while CapEx tables pull verified total corporate cash CapEx directly
-            from SEC EDGAR XBRL filings and private AI company figures reflect
-            reported ARR run-rates. Wire dispatches sync automatically twice daily.
+            Layer spending numbers are directional estimates of AI-specific
+            spend, while the CapEx tables come straight from public SEC filings
+            and private company figures reflect publicly reported annual revenue.
+            News and filings update twice a day.
           </p>
         </div>
 
@@ -202,7 +200,7 @@ export function EditorialFooter({
                 onClick={() => onJumpToWire('home')}
                 className="hover:text-[#141413] dark:hover:text-[#F4F3EF] hover:underline cursor-pointer"
               >
-                Live Wire Top Queue
+                Latest News &amp; Research
               </button>
             </li>
             <li>
@@ -293,14 +291,10 @@ export function EditorialFooter({
         </div>
       </div>
 
-      {/* Band 3: Bottom Colophon & Back-to-Top */}
+      {/* Band 3: Bottom Bar & Back-to-Top */}
       <div className="border-t border-[#ECEAE4] dark:border-[#22211E]">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[#787670] dark:text-[#9E9B93]">
-          <p className="font-mono text-[11px] tabular-nums">
-            Last wire snapshot:{' '}
-            {generatedAt ? formatDispatchDate(generatedAt) : 'Synced automatically'} ·
-            Read-only edition
-          </p>
+          <p className="text-xs">CapStack Atlas</p>
           <button
             type="button"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}

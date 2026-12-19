@@ -334,7 +334,6 @@ export default function App() {
         year={year}
         articles={articles}
         sourceCount={sources.length}
-        generatedAt={feedGeneratedAt}
         onSelectLayer={handleInspectLayerInStack}
         onSelectSection={setActiveSection}
         onJumpToWire={handleJumpToWire}

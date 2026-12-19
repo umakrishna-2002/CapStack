@@ -33,6 +33,7 @@ import {
   getArticlesForEntity,
   getArticlesForInvestor,
 } from '../lib/capstack';
+import { ENTITY_SEARCH_ALIASES, matchesSearchQuery } from '../lib/search';
 
 export type InspectorTarget =
   | { kind: 'layer'; id: LayerId }
@@ -133,20 +134,47 @@ export function StackExplorer({
       : copy.sort((a, b) => a.order - b.order);
   }, [stackOrder]);
 
+  const backerNameById = useMemo(
+    () => new Map(INVESTORS.map((inv) => [inv.id, inv.name])),
+    []
+  );
+
+  const isSearching = searchQuery.trim().length > 0;
+
   const filteredEntities = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
     return entities.filter((e) => {
       if (entityFilter === 'multi' && e.layers.length < 2) return false;
       if (entityFilter === 'fullstack' && e.layers.length < 3) return false;
-      if (q) {
-        const hay = `${e.name} ${e.category} ${e.flagshipProducts.join(' ')} ${Object.values(
-          e.layerRoles
-        ).join(' ')}`.toLowerCase();
-        if (!hay.includes(q)) return false;
+      if (isSearching) {
+        const layerText = e.layers
+          .map((lid) => `${LAYER_MAP[lid].name} ${LAYER_MAP[lid].shortName}`)
+          .join(' ');
+        const backerText = e.backers
+          .map((bid) => backerNameById.get(bid) ?? '')
+          .join(' ');
+        const hay = [
+          e.name,
+          e.category,
+          e.hqOrAffiliation,
+          e.summary,
+          e.flagshipProducts.join(' '),
+          Object.values(e.layerRoles).join(' '),
+          layerText,
+          backerText,
+          ENTITY_SEARCH_ALIASES[e.id] ?? '',
+        ].join(' ');
+        if (!matchesSearchQuery(hay, searchQuery)) return false;
       }
       return true;
     });
-  }, [entities, entityFilter, searchQuery]);
+  }, [entities, entityFilter, isSearching, searchQuery, backerNameById]);
+
+  const visibleLayers = useMemo(() => {
+    if (!isSearching) return orderedLayers;
+    return orderedLayers.filter((layer) =>
+      filteredEntities.some((e) => e.layers.includes(layer.id))
+    );
+  }, [orderedLayers, filteredEntities, isSearching]);
 
   const tracedEntityId =
     hoveredEntityId ?? (inspector.kind === 'entity' ? inspector.id : null);
@@ -366,10 +394,28 @@ export function StackExplorer({
               Clear highlight
             </button>
           </div>
+        ) : isSearching ? (
+          <div className="flex flex-wrap items-center gap-2">
+            <span>
+              Found{' '}
+              <strong className="font-semibold text-[#141413] dark:text-[#F4F3EF]">
+                {filteredEntities.length}
+              </strong>{' '}
+              {filteredEntities.length === 1 ? 'company' : 'companies'} matching
+              “{searchQuery.trim()}”
+            </span>
+            <button
+              type="button"
+              onClick={() => setSearchQuery('')}
+              className="text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
+            >
+              Clear search
+            </button>
+          </div>
         ) : (
           <span>
             Hover or click any company to trace its presence across all 4
-            layers. Click a layer header to view spend, backers &amp; live CapStack wire.
+            layers. Click a layer header to view spend, backers &amp; recent news.
           </span>
         )}
         <span className="font-mono text-[#787670] dark:text-[#9E9B93] tabular-nums">
@@ -430,7 +476,38 @@ export function StackExplorer({
             </svg>
           )}
 
-          {orderedLayers.map((layer) => {
+          {isSearching && visibleLayers.length === 0 ? (
+            <div className="bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2A2925] rounded-xl p-10 text-center space-y-2">
+              <p className="text-sm font-medium text-[#141413] dark:text-[#F4F3EF]">
+                No companies match “{searchQuery.trim()}”
+                {entityFilter !== 'all' ? ' under the current filter' : ''}.
+              </p>
+              <p className="text-xs text-[#66645E] dark:text-[#9E9B93]">
+                Try searching by company name, ticker (e.g. NVDA, MSFT, TSM),
+                product (ChatGPT, Claude, HBM), or layer (chips, power, cloud).
+              </p>
+              <div className="pt-2 flex items-center justify-center gap-4">
+                <button
+                  type="button"
+                  onClick={() => setSearchQuery('')}
+                  className="text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
+                >
+                  Clear search
+                </button>
+                {entityFilter !== 'all' && (
+                  <button
+                    type="button"
+                    onClick={() => setEntityFilter('all')}
+                    className="text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA] hover:underline cursor-pointer"
+                  >
+                    Show all companies
+                  </button>
+                )}
+              </div>
+            </div>
+          ) : null}
+
+          {visibleLayers.map((layer) => {
             const layerEntities = filteredEntities.filter((e) =>
               e.layers.includes(layer.id)
             );

@@ -14,6 +14,8 @@ import {
   parseTimestamp,
   safeExternalUrl,
 } from '../lib/capstack';
+import { AiRevenueTracker } from './AiRevenueTracker';
+import { DatacenterCapexTracker } from './DatacenterCapexTracker';
 
 export interface XbrlCapexIssuer {
   ticker: string;
@@ -33,7 +35,15 @@ export interface XbrlCapexIssuer {
   annualizedMethod: 'ttm' | 'fy' | 'annualized';
   yoyGrowthPct: number | null;
   latestFyRevenueB: number | null;
+  capexByYear?: Record<string, number>;
   secUrl: string;
+}
+
+export interface XbrlAnnualTotals {
+  hyperscalerB: number;
+  datacenterPowerB: number;
+  infraTotalB: number;
+  totalTrackedB: number;
 }
 
 export interface XbrlCapexPayload {
@@ -41,6 +51,8 @@ export interface XbrlCapexPayload {
   source: string;
   hyperscalerAnnualizedCapexB: number;
   byLayerAnnualizedCapexB: Record<LayerId, number>;
+  historicalYears?: string[];
+  annualTotalsByYear?: Record<string, XbrlAnnualTotals>;
   issuers: XbrlCapexIssuer[];
 }
 
@@ -206,9 +218,22 @@ export function SignalsAndProjects({
   return (
     <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
       {/* =====================================================================
-          PART 1: LIVE ATTENTION VS. SPEND + SEC EDGAR XBRL CAPEX LEDGER
+          PART 1: AI COMPANIES REVENUE OVER THE YEARS (2022–2026)
          ===================================================================== */}
-      <div className="space-y-6">
+      <AiRevenueTracker onInspectEntityInStack={onInspectEntityInStack} />
+
+      {/* =====================================================================
+          PART 2: DATACENTER & HYPERSCALER INVESTMENT TRACKER (2020–2026 SEC XBRL)
+         ===================================================================== */}
+      <DatacenterCapexTracker
+        capexData={capexData}
+        onInspectEntityInStack={onInspectEntityInStack}
+      />
+
+      {/* =====================================================================
+          PART 3: LIVE ATTENTION VS. SPEND + SEC EDGAR XBRL CAPEX LEDGER
+         ===================================================================== */}
+      <div className="space-y-6 pt-4 border-t border-[#E4E2DC] dark:border-[#262522]">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-6 border-b border-[#E4E2DC] dark:border-[#262522]">
           <div className="max-w-3xl">
             <p className="text-xs font-medium tracking-wider text-[#66645E] dark:text-[#9E9B93]">

@@ -431,6 +431,7 @@ describe("Megaproject trade RSS & SEC EDGAR XBRL CapEx", () => {
           PaymentsToAcquirePropertyPlantAndEquipment: {
             units: {
               USD: [
+                { form: "10-K", start: "2024-01-01", end: "2024-12-31", val: 52.5e9, filed: "2025-02-01" },
                 { form: "10-Q", start: "2025-01-01", end: "2025-09-30", val: 50e9, filed: "2025-10-30" },
                 { form: "10-K", start: "2025-01-01", end: "2025-12-31", val: 80e9, filed: "2026-02-01" },
                 { form: "10-Q", start: "2026-01-01", end: "2026-09-30", val: 100e9, filed: "2026-10-30" },
@@ -454,5 +455,8 @@ describe("Megaproject trade RSS & SEC EDGAR XBRL CapEx", () => {
     assert.equal(out.annualizedMethod, "ttm");
     assert.equal(out.yoyGrowthPct, 100);
     assert.equal(out.latestFyRevenueB, 350);
+    assert.equal(out.capexByYear["2024"], 52.5);
+    assert.equal(out.capexByYear["2025"], 80);
+    assert.equal(out.capexByYear["2026"], 130);
   });
 });

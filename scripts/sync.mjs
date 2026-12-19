@@ -2314,6 +2314,83 @@ function formatXbrlPeriodLabel(row) {
   return `${months}M ended ${endStr} (${row.form})`;
 }
 
+function extractAnnualCapexByYear(gaap, primaryRows, annualizedCapexB, periodEnd) {
+  const MIN_YEAR = 2020;
+  const byYear = {};
+
+  const recordFullYears = (rows, prefer10KOnly) => {
+    const fullYears = rows.filter((r) => {
+      if (r.durationDays < 340 || r.durationDays > 385) return false;
+      if (prefer10KOnly && r.form !== "10-K") return false;
+      return true;
+    });
+    for (const r of fullYears) {
+      const yr = r.end.slice(0, 4);
+      const yrNum = Number.parseInt(yr, 10);
+      if (!Number.isFinite(yrNum) || yrNum < MIN_YEAR) continue;
+      if (byYear[yr] === undefined) {
+        byYear[yr] = {
+          valB: Number((r.val / 1e9).toFixed(2)),
+          end: r.end,
+          form: r.form,
+        };
+      } else if (r.end > byYear[yr].end || (r.end === byYear[yr].end && r.form === "10-K")) {
+        byYear[yr] = {
+          valB: Number((r.val / 1e9).toFixed(2)),
+          end: r.end,
+          form: r.form,
+        };
+      }
+    }
+  };
+
+  // Pass 1: 10-K full fiscal years from primary tag
+  recordFullYears(primaryRows, true);
+
+  // Pass 2: Backfill earlier missing years from secondary XBRL CapEx tags (10-K only)
+  for (const tag of XBRL_CAPEX_TAGS) {
+    const raw = gaap?.[tag]?.units?.USD;
+    if (!Array.isArray(raw) || raw.length === 0) continue;
+    const altRows = dedupeXbrlFacts(raw);
+    const full10K = altRows.filter(
+      (r) => r.form === "10-K" && r.durationDays >= 340 && r.durationDays <= 385
+    );
+    for (const r of full10K) {
+      const yr = r.end.slice(0, 4);
+      const yrNum = Number.parseInt(yr, 10);
+      if (!Number.isFinite(yrNum) || yrNum < MIN_YEAR) continue;
+      if (byYear[yr] === undefined) {
+        byYear[yr] = {
+          valB: Number((r.val / 1e9).toFixed(2)),
+          end: r.end,
+          form: r.form,
+        };
+      }
+    }
+  }
+
+  // Pass 3: Include latest TTM / annualized figure for the newest calendar year if no newer 10-K exists
+  if (typeof annualizedCapexB === "number" && periodEnd) {
+    const latestYr = periodEnd.slice(0, 4);
+    const latestYrNum = Number.parseInt(latestYr, 10);
+    if (Number.isFinite(latestYrNum) && latestYrNum >= MIN_YEAR) {
+      if (!byYear[latestYr] || periodEnd > byYear[latestYr].end) {
+        byYear[latestYr] = {
+          valB: annualizedCapexB,
+          end: periodEnd,
+          form: byYear[latestYr]?.form === "10-K" && periodEnd <= byYear[latestYr].end ? "10-K" : "TTM",
+        };
+      }
+    }
+  }
+
+  const out = {};
+  for (const yr of Object.keys(byYear).sort()) {
+    out[yr] = byYear[yr].valB;
+  }
+  return out;
+}
+
 function extractXbrlCapexMetrics(companyFacts, issuer) {
   const gaap = companyFacts?.facts?.["us-gaap"] || {};
   const capexSeries = pickBestXbrlSeries(gaap, XBRL_CAPEX_TAGS);
@@ -2389,6 +2466,13 @@ function extractXbrlCapexMetrics(companyFacts, issuer) {
     }
   }
 
+  const capexByYear = extractAnnualCapexByYear(
+    gaap,
+    rows,
+    annualizedCapexB,
+    latestPeriod.end
+  );
+
   const cikNum = Number.parseInt(issuer.cik, 10);
   return {
     ticker: issuer.ticker,
@@ -2408,6 +2492,7 @@ function extractXbrlCapexMetrics(companyFacts, issuer) {
     annualizedMethod: method,
     yoyGrowthPct,
     latestFyRevenueB,
+    capexByYear,
     secUrl: `https://www.sec.gov/edgar/browse/?CIK=${String(cikNum).padStart(10, "0")}`,
   };
 }
@@ -2458,6 +2543,8 @@ async function syncXbrlCapexMetrics() {
 
   const byLayerB = { chip: 0, infrastructure: 0, software: 0, application: 0 };
   let hyperscalerCapexB = 0;
+  const yearSet = new Set();
+
   for (const row of issuers) {
     if (typeof row.annualizedCapexB === "number") {
       byLayerB[row.layer] = Number(((byLayerB[row.layer] || 0) + row.annualizedCapexB).toFixed(2));
@@ -2465,6 +2552,32 @@ async function syncXbrlCapexMetrics() {
         hyperscalerCapexB = Number((hyperscalerCapexB + row.annualizedCapexB).toFixed(2));
       }
     }
+    if (row.capexByYear && typeof row.capexByYear === "object") {
+      for (const yr of Object.keys(row.capexByYear)) {
+        yearSet.add(yr);
+      }
+    }
+  }
+
+  const historicalYears = [...yearSet].sort();
+  const annualTotalsByYear = {};
+  for (const yr of historicalYears) {
+    let hyperscalerB = 0;
+    let datacenterPowerB = 0;
+    let totalTrackedB = 0;
+    for (const row of issuers) {
+      const val = row.capexByYear?.[yr];
+      if (typeof val !== "number") continue;
+      totalTrackedB += val;
+      if (row.group === "hyperscaler") hyperscalerB += val;
+      if (row.group === "datacenter" || row.group === "power") datacenterPowerB += val;
+    }
+    annualTotalsByYear[yr] = {
+      hyperscalerB: Number(hyperscalerB.toFixed(2)),
+      datacenterPowerB: Number(datacenterPowerB.toFixed(2)),
+      infraTotalB: Number((hyperscalerB + datacenterPowerB).toFixed(2)),
+      totalTrackedB: Number(totalTrackedB.toFixed(2)),
+    };
   }
 
   const payload = {
@@ -2472,6 +2585,8 @@ async function syncXbrlCapexMetrics() {
     source: "SEC EDGAR XBRL Company Facts API (10-K / 10-Q)",
     hyperscalerAnnualizedCapexB: hyperscalerCapexB,
     byLayerAnnualizedCapexB: byLayerB,
+    historicalYears,
+    annualTotalsByYear,
     issuers,
   };
 

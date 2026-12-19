@@ -23,7 +23,7 @@ export function TopBar({
   const navItems: { id: ActiveSection; label: string }[] = [
     { id: 'stack', label: 'Four-Layer Stack' },
     { id: 'wire', label: 'Live Wire & 8-K' },
-    { id: 'signals', label: 'Signals & Projects' },
+    { id: 'signals', label: 'Revenue & Signals' },
     { id: 'capital', label: 'Capital & Backers' },
     { id: 'operations', label: 'Day-to-Day AI' },
   ];

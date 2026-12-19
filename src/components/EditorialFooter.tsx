@@ -222,7 +222,7 @@ export function EditorialFooter({
                 }}
                 className="hover:text-[#141413] dark:hover:text-[#F4F3EF] hover:underline cursor-pointer"
               >
-                Attention vs. Spend &amp; Megaprojects
+                AI Revenue, CapEx &amp; Megaprojects
               </button>
             </li>
             <li>

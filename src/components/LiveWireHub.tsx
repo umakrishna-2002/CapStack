@@ -2,7 +2,6 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Bookmark,
   ChevronDown,
-  Database,
   ExternalLink,
   Layers,
   Search,
@@ -11,7 +10,6 @@ import {
 import {
   CAPSTACK_LAYER_META,
   CapStackArticle,
-  CapStackSourceStatus,
   CapStackTab,
   FORMAT_LABELS,
   findAtlasTargetForFirm,
@@ -23,7 +21,6 @@ import { LayerId } from '../data/aiEconomyData';
 
 interface LiveWireHubProps {
   articles: CapStackArticle[];
-  sources: CapStackSourceStatus[];
   generatedAt: string | null;
   loading: boolean;
   error: string | null;
@@ -49,7 +46,6 @@ const FORMAT_OPTIONS = [
 
 export function LiveWireHub({
   articles,
-  sources,
   generatedAt,
   loading,
   error,
@@ -71,7 +67,6 @@ export function LiveWireHub({
   // CapStack multi-select popover states
   const [openPopover, setOpenPopover] = useState<'firm' | 'format' | null>(null);
   const [firmSearch, setFirmSearch] = useState('');
-  const [showSourcesPanel, setShowSourcesPanel] = useState(false);
   const popoverContainerRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
@@ -107,11 +102,6 @@ export function LiveWireHub({
   const filingCount = useMemo(
     () => articles.filter((a) => a.contentType === 'filing').length,
     [articles]
-  );
-
-  const okSourceCount = useMemo(
-    () => sources.filter((s) => s.status === 'ok').length,
-    [sources]
   );
 
   const toggleFirm = (firm: string) => {
@@ -292,101 +282,8 @@ export function LiveWireHub({
               ? 'Loading feed...'
               : 'No items loaded'}
           </span>
-
-          <button
-            type="button"
-            onClick={() => setShowSourcesPanel((v) => !v)}
-            className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-md border transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
-              showSourcesPanel
-                ? 'bg-[#141413] dark:bg-[#F4F3EF] text-[#F8F7F4] dark:text-[#141413] border-[#141413] dark:border-[#F4F3EF]'
-                : 'bg-[#FFFFFF] dark:bg-[#171715] text-[#141413] dark:text-[#F4F3EF] border-[#E4E2DC] dark:border-[#2E2D29] hover:border-[#141413] dark:hover:border-[#9E9B93]'
-            }`}
-          >
-            <Database className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>
-              Sources ({okSourceCount}/{sources.length || 48})
-            </span>
-          </button>
         </div>
       </div>
-
-      {/* Built-in Ingestion Pipeline Sources Panel */}
-      {showSourcesPanel && (
-        <div className="bg-[#FFFFFF] dark:bg-[#171715] border border-[#E4E2DC] dark:border-[#2A2925] rounded-xl p-5">
-          <div className="flex flex-wrap items-baseline justify-between gap-2 pb-3 border-b border-[#ECEAE4] dark:border-[#262522]">
-            <div>
-              <h3 className="text-sm font-semibold text-[#141413] dark:text-[#F4F3EF]">
-                CapStack Sync Engine Registry
-              </h3>
-              <p className="text-xs text-[#66645E] dark:text-[#9E9B93] mt-0.5">
-                Official RSS feeds, Cheerio HTML institutional scrapers, and SEC
-                EDGAR Form 8-K endpoints synced automatically twice daily.
-              </p>
-            </div>
-            <span className="font-mono text-xs text-[#52524E] dark:text-[#B5B2A8] tabular-nums">
-              {okSourceCount} ok · {sources.length} configured
-            </span>
-          </div>
-
-          <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2.5 max-h-72 overflow-y-auto pr-1">
-            {sources.map((src) => {
-              const kindLabel =
-                src.kind === 'sec_edgar'
-                  ? 'SEC EDGAR'
-                  : src.kind === 'html'
-                  ? 'HTML'
-                  : 'RSS';
-              const totalTracked =
-                src.itemCount + (src.retainedCount ? src.retainedCount : 0);
-              const safeHref = src.officialPageUrl
-                ? safeExternalUrl(src.officialPageUrl)
-                : '#';
-              return (
-                <div
-                  key={src.sourceId}
-                  className="flex items-baseline justify-between gap-2 py-1.5 border-b border-[#F4F2ED] dark:border-[#22211E] text-xs"
-                >
-                  <div className="min-w-0">
-                    {safeHref !== '#' ? (
-                      <a
-                        href={safeHref}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-medium text-[#141413] dark:text-[#F4F3EF] hover:text-[#1D4ED8] dark:hover:text-[#60A5FA] hover:underline"
-                      >
-                        {src.firm}
-                      </a>
-                    ) : (
-                      <span className="font-medium text-[#141413] dark:text-[#F4F3EF]">
-                        {src.firm}
-                      </span>
-                    )}{' '}
-                    <span className="font-mono text-[10px] text-[#787670] dark:text-[#8F8C84]">
-                      · {kindLabel}
-                    </span>
-                    <div className="text-[11px] text-[#66645E] dark:text-[#9E9B93] truncate">
-                      {src.series}
-                    </div>
-                  </div>
-                  <span
-                    className={`font-mono text-[11px] tabular-nums shrink-0 ${
-                      src.status === 'ok'
-                        ? 'text-[#166534] dark:text-[#4ADE80]'
-                        : 'text-[#9F1239] dark:text-[#FDA4AF]'
-                    }`}
-                  >
-                    {src.status === 'ok'
-                      ? `${totalTracked} items`
-                      : src.retainedCount
-                      ? `${src.retainedCount} kept`
-                      : 'error'}
-                  </span>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      )}
 
       {/* CapStack Layer Navigation Strip */}
       <div className="flex flex-wrap items-center gap-1 p-1 bg-[#ECEAE4] dark:bg-[#1D1C1A] rounded-lg">

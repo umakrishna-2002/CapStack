@@ -282,7 +282,6 @@ export default function App() {
           <LiveWireHub
             key={wireInitialTab}
             articles={articles}
-            sources={sources}
             generatedAt={feedGeneratedAt}
             loading={feedLoading}
             error={feedError}

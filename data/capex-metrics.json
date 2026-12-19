@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:06:24.602Z",
+  "generatedAt": "2026-12-18T14:50:36.857Z",
   "source": "SEC EDGAR XBRL Company Facts API (10-K / 10-Q)",
   "hyperscalerAnnualizedCapexB": 709.8,
   "byLayerAnnualizedCapexB": {
@@ -7,6 +7,59 @@
     "infrastructure": 722.3,
     "software": 0,
     "application": 0.67
+  },
+  "historicalYears": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "annualTotalsByYear": {
+    "2020": {
+      "hyperscalerB": 94.58,
+      "datacenterPowerB": 6.13,
+      "infraTotalB": 100.71,
+      "totalTrackedB": 124.59
+    },
+    "2021": {
+      "hyperscalerB": 127.13,
+      "datacenterPowerB": 6.67,
+      "infraTotalB": 133.8,
+      "totalTrackedB": 164.02
+    },
+    "2022": {
+      "hyperscalerB": 154.72,
+      "datacenterPowerB": 6.71,
+      "infraTotalB": 161.43,
+      "totalTrackedB": 200.95
+    },
+    "2023": {
+      "hyperscalerB": 148.84,
+      "datacenterPowerB": 8.86,
+      "infraTotalB": 157.7,
+      "totalTrackedB": 194.78
+    },
+    "2024": {
+      "hyperscalerB": 224.14,
+      "datacenterPowerB": 8.63,
+      "infraTotalB": 232.77,
+      "totalTrackedB": 268.11
+    },
+    "2025": {
+      "hyperscalerB": 378.72,
+      "datacenterPowerB": 10.66,
+      "infraTotalB": 389.38,
+      "totalTrackedB": 425.41
+    },
+    "2026": {
+      "hyperscalerB": 709.8,
+      "datacenterPowerB": 12.5,
+      "infraTotalB": 722.3,
+      "totalTrackedB": 789.37
+    }
   },
   "issuers": [
     {
@@ -27,6 +80,15 @@
       "annualizedMethod": "fy",
       "yoyGrowthPct": 79,
       "latestFyRevenueB": 716.92,
+      "capexByYear": {
+        "2020": 40.14,
+        "2021": 61.05,
+        "2022": 63.65,
+        "2023": 52.73,
+        "2024": 83,
+        "2025": 131.82,
+        "2026": 215.19
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001018724"
     },
     {
@@ -47,6 +109,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 107,
       "latestFyRevenueB": 402.84,
+      "capexByYear": {
+        "2020": 22.28,
+        "2021": 24.64,
+        "2022": 31.48,
+        "2023": 32.25,
+        "2024": 52.53,
+        "2025": 91.45,
+        "2026": 159.8
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001652044"
     },
     {
@@ -67,6 +138,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 103,
       "latestFyRevenueB": 331.84,
+      "capexByYear": {
+        "2020": 15.44,
+        "2021": 20.62,
+        "2022": 23.89,
+        "2023": 28.11,
+        "2024": 44.48,
+        "2025": 64.55,
+        "2026": 135.92
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0000789019"
     },
     {
@@ -87,6 +167,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 72,
       "latestFyRevenueB": 200.97,
+      "capexByYear": {
+        "2020": 15.16,
+        "2021": 18.69,
+        "2022": 31.19,
+        "2023": 27.05,
+        "2024": 37.26,
+        "2025": 69.69,
+        "2026": 104.44
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001326801"
     },
     {
@@ -107,6 +196,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 189,
       "latestFyRevenueB": 67.36,
+      "capexByYear": {
+        "2020": 1.56,
+        "2021": 2.13,
+        "2022": 4.51,
+        "2023": 8.7,
+        "2024": 6.87,
+        "2025": 21.21,
+        "2026": 94.45
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001341439"
     },
     {
@@ -127,6 +225,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 67,
       "latestFyRevenueB": 9.22,
+      "capexByYear": {
+        "2020": 2.28,
+        "2021": 2.75,
+        "2022": 2.28,
+        "2023": 2.78,
+        "2024": 3.07,
+        "2025": 4.31,
+        "2026": 4.82
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001101239"
     },
     {
@@ -147,6 +254,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 11,
       "latestFyRevenueB": 6.11,
+      "capexByYear": {
+        "2020": 2.06,
+        "2021": 2.52,
+        "2022": 2.64,
+        "2023": 3.53,
+        "2024": 2.83,
+        "2025": 3.18,
+        "2026": 3.26
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001297996"
     },
     {
@@ -167,6 +283,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 235,
       "latestFyRevenueB": 10.23,
+      "capexByYear": {
+        "2020": 0.04,
+        "2021": 0.07,
+        "2022": 0.1,
+        "2023": 0.13,
+        "2024": 0.17,
+        "2025": 0.22,
+        "2026": 0.52
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001674101"
     },
     {
@@ -187,6 +312,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 60,
       "latestFyRevenueB": 22.66,
+      "capexByYear": {
+        "2020": 1.75,
+        "2021": 1.33,
+        "2022": 1.69,
+        "2023": 2.42,
+        "2024": 2.56,
+        "2025": 2.95,
+        "2026": 3.9
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001868275"
     },
     {
@@ -207,6 +341,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 145,
       "latestFyRevenueB": 133.19,
+      "capexByYear": {
+        "2020": 8.22,
+        "2021": 10.03,
+        "2022": 12.07,
+        "2023": 7.68,
+        "2024": 8.39,
+        "2025": 15.86,
+        "2026": 38.53
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0000723125"
     },
     {
@@ -227,6 +370,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": -8,
       "latestFyRevenueB": 52.85,
+      "capexByYear": {
+        "2020": 14.26,
+        "2021": 18.73,
+        "2022": 24.84,
+        "2023": 25.75,
+        "2024": 23.94,
+        "2025": 14.65,
+        "2026": 13.7
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0000050863"
     },
     {
@@ -247,6 +399,13 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 86,
       "latestFyRevenueB": 215.94,
+      "capexByYear": {
+        "2022": 0.98,
+        "2023": 1.83,
+        "2024": 1.07,
+        "2025": 3.24,
+        "2026": 10.14
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001045810"
     },
     {
@@ -267,6 +426,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 145,
       "latestFyRevenueB": 34.64,
+      "capexByYear": {
+        "2020": 0.29,
+        "2021": 0.3,
+        "2022": 0.45,
+        "2023": 0.55,
+        "2024": 0.64,
+        "2025": 0.97,
+        "2026": 2.07
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0000002488"
     },
     {
@@ -287,6 +455,15 @@
       "annualizedMethod": "fy",
       "yoyGrowthPct": 214,
       "latestFyRevenueB": 106.53,
+      "capexByYear": {
+        "2020": 0.46,
+        "2021": 0.44,
+        "2022": 0.42,
+        "2023": 0.45,
+        "2024": 0.55,
+        "2025": 0.62,
+        "2026": 1.96
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001730168"
     },
     {
@@ -307,6 +484,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 7,
       "latestFyRevenueB": 41.52,
+      "capexByYear": {
+        "2020": 0.64,
+        "2021": 0.71,
+        "2022": 0.72,
+        "2023": 0.8,
+        "2024": 0.74,
+        "2025": 0.66,
+        "2026": 0.63
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001108524"
     },
     {
@@ -327,6 +513,15 @@
       "annualizedMethod": "ttm",
       "yoyGrowthPct": 45,
       "latestFyRevenueB": 4.48,
+      "capexByYear": {
+        "2020": 0.01,
+        "2021": 0.01,
+        "2022": 0.04,
+        "2023": 0.02,
+        "2024": 0.01,
+        "2025": 0.03,
+        "2026": 0.04
+      },
       "secUrl": "https://www.sec.gov/edgar/browse/?CIK=0001321655"
     }
   ]

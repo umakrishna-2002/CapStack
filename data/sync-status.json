@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T21:26:22.779Z",
+  "generatedAt": "2026-12-20T12:42:29.147Z",
   "summary": {
     "totalItems": 929,
-    "aiRelatedCount": 770,
+    "aiRelatedCount": 771,
     "byFirm": {
-      "Andreessen Horowitz": 18,
-      "Data Center Dynamics": 102,
+      "Data Center Dynamics": 103,
       "Apollo Global": 21,
+      "Andreessen Horowitz": 18,
       "Morgan Stanley": 37,
       "Google Cloud": 83,
       "Meta": 51,
@@ -31,7 +31,7 @@
       "Brookfield": 9,
       "Oracle": 17,
       "Microsoft": 12,
-      "J.P. Morgan": 9,
+      "J.P. Morgan": 8,
       "KKR": 5,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 290,
+      "Datacenters": 291,
       "Chip Development": 203,
       "Compute": 315,
-      "Power": 160
+      "Power": 161
     }
   },
   "sourceStatus": [
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "apollo-sec-edgar",
@@ -463,11 +463,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 2
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 11
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -502,10 +502,10 @@
       "type": "html",
       "url": "https://in.micron.com/about/blog",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "empty",
+      "status": "error",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "error": "HTTP 403 Forbidden",
       "retainedCount": 0
     },
     {
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 82
+      "retainedCount": 83
     },
     {
       "id": "utility-dive-rss",

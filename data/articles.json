@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T21:26:22.779Z",
+  "generatedAt": "2026-12-20T12:42:29.147Z",
   "summary": {
     "totalItems": 929,
-    "aiRelatedCount": 770,
+    "aiRelatedCount": 771,
     "byFirm": {
-      "Andreessen Horowitz": 18,
-      "Data Center Dynamics": 102,
+      "Data Center Dynamics": 103,
       "Apollo Global": 21,
+      "Andreessen Horowitz": 18,
       "Morgan Stanley": 37,
       "Google Cloud": 83,
       "Meta": 51,
@@ -31,7 +31,7 @@
       "Brookfield": 9,
       "Oracle": 17,
       "Microsoft": 12,
-      "J.P. Morgan": 9,
+      "J.P. Morgan": 8,
       "KKR": 5,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 290,
+      "Datacenters": 291,
       "Chip Development": 203,
       "Compute": 315,
-      "Power": 160
+      "Power": 161
     }
   },
   "sourceStatus": [
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "apollo-sec-edgar",
@@ -463,11 +463,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 2
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 11
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -502,10 +502,10 @@
       "type": "html",
       "url": "https://in.micron.com/about/blog",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "empty",
+      "status": "error",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "error": "HTTP 403 Forbidden",
       "retainedCount": 0
     },
     {
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 82
+      "retainedCount": 83
     },
     {
       "id": "utility-dive-rss",
@@ -875,6 +875,45 @@
   ],
   "items": [
     {
+      "id": "data-center-dynamics-9ce3b88811e9",
+      "contentHash": "3c810921dd53d988b1c39b96b09cdafa4718a08f938131f7e5c417bf76fc0555",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Back to the future: Are we designing data centers for tomorrow or yesterday?",
+      "url": "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/",
+      "publishedAt": "2026-12-20T12:00:49.000Z",
+      "summary": "A constant surprise",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-20T12:42:29.134Z"
+    },
+    {
+      "id": "apollo-global-7928c9cebdcc",
+      "contentHash": "6fff375871859caad5583bc3a23b283771296be51a70379d54d3147d6e959d29",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "Japan: Households Return to JGBs as Interest Rates Rise",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/japan-households-return-to-jgbs-as-interest-rates-rise",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "summary": "With interest rates rising in Japan, households have doubled their holdings of JGBs, see chart below.",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-20T12:42:29.134Z"
+    },
+    {
       "id": "andreessen-horowitz-43b874f92823",
       "contentHash": "a7ce6503b7d4c680cbefa1ddb73771a1a9eff04bfc361aede526bdd75fa00415",
       "firm": "Andreessen Horowitz",
@@ -956,7 +995,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "aee11252887f952491adcfae67ab1782dd2d995cb95ff4dc001462c5d3907df6",
+      "contentHash": "d0a28fad1a1f3e0343c11d6f9537759ed43bee9dc452e65b7c5a8f92dfe1a485",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1196,6 +1235,29 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
+      "id": "google-cloud-ed59c6981b2d",
+      "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
       "id": "google-cloud-a3af6bbb8928",
       "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
       "firm": "Google Cloud",
@@ -1218,27 +1280,26 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
-      "id": "google-cloud-ed59c6981b2d",
-      "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
+      "id": "google-cloud-513eb914b1c5",
+      "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "title": "The year in Google Cloud - 2026",
+      "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
       "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
+      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by pr…",
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Chip Development",
-        "Compute",
-        "Power"
+        "Compute"
       ],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
       "id": "google-cloud-b653190b94ab",
@@ -1276,28 +1337,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
-    },
-    {
-      "id": "google-cloud-513eb914b1c5",
-      "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "The year in Google Cloud - 2026",
-      "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by pr…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
@@ -8824,24 +8863,6 @@
       "firstSeenAt": "2026-12-10T07:44:37.010Z"
     },
     {
-      "id": "apollo-global-d3d13cd5fefe",
-      "contentHash": "338159af0213707d9b32ccbee24ea0bfba6a799452de1c42601c5cf4a3d501db",
-      "firm": "Apollo Global",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "The Daily Spark",
-      "sourceId": "apollo-daily-spark-html",
-      "contentType": "briefing",
-      "title": "Is the Fed Hiking on a Measurement Quirk?",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/is-the-fed-hiking-on-a-measurement-quirk",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "Core PCE, the Fed's preferred inflation gauge, is running about 50 bps hotter than core CPI, and it's a key reason the Fed is hiking rates.",
-      "summarySource": "html",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
       "id": "sequoia-capital-26d38bff7a3c",
       "contentHash": "fe02422d95f41dc6bd912093106e570baae0512f5a694963886f012f3d225b83",
       "firm": "Sequoia Capital",
@@ -8939,6 +8960,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "apollo-global-d3d13cd5fefe",
+      "contentHash": "338159af0213707d9b32ccbee24ea0bfba6a799452de1c42601c5cf4a3d501db",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "Is the Fed Hiking on a Measurement Quirk?",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/is-the-fed-hiking-on-a-measurement-quirk",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "summary": "Core PCE, the Fed's preferred inflation gauge, is running about 50 bps hotter than core CPI, and it's a key reason the Fed is hiking rates.",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
       "id": "hugging-face-afda08de6538",
@@ -18687,42 +18726,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "j-p-morgan-f20e0b9851af",
-      "contentHash": "1e75f2c82aa47bad6acc57d3534f588944017e6b22d360f0a76e2e4742c47373",
-      "firm": "J.P. Morgan",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "Notes on the Week Ahead",
-      "sourceId": "jpm-notes-rss",
-      "contentType": "podcast",
-      "title": "The PCE-CPI Gap and the Outlook for Further Fed Tightening",
-      "url": "https://notesontheweekahead.podbean.com/e/the-pce-cpi-gap-and-the-outlook-for-further-fed-tightening/",
-      "publishedAt": "2026-09-21T12:23:06.000Z",
-      "summary": "On balance, I don’t believe that the Federal Reserve should have raised interest rates last week. However, I must confess that there was one reference in Chairman Warsh’s press conference that left me distinctly uneasy. He noted that year-over-year inflation rates, as measured by the core personal consumption expenditure (PCE) deflator and the core consumer…",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "apollo-global-35d7d1e64eec",
-      "contentHash": "c4b73f7efffa1cdac6a18f17ebbaee68caa9b71022fa7dd89c845b3c6649a830",
-      "firm": "Apollo Global",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "SEC Filings (APO 8-K)",
-      "sourceId": "apollo-sec-edgar",
-      "contentType": "filing",
-      "title": "Apollo Global Management, Inc. (APO) Form 8-K — 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000051/apo-20260921.htm",
-      "publishedAt": "2026-09-21T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Apollo Global Management, Inc. on 2026-09-21. Accession: 0001858681-26-000051.",
-      "summarySource": "sec_json",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
       "id": "google-4b6bbb411fb4",
       "contentHash": "a1b81649278ac83e1f6b1b293b9d880354d3155ed2520dd35f32711a603c5047",
       "firm": "Google",
@@ -18777,26 +18780,6 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
-      "id": "google-cloud-1de2ffb09a80",
-      "contentHash": "e75c2b2234885cf61c99b32676957b0ba7f73371b187d3c3d2fc0a07baae4fc5",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
-      "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
-      "publishedAt": null,
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
-    },
-    {
       "id": "google-cloud-091e91baa821",
       "contentHash": "8efcabb467db0a23258043111d1b0c863e7f0be55cc5ba8892ce3da0093de984",
       "firm": "Google Cloud",
@@ -18807,6 +18790,26 @@
       "contentType": "article",
       "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
       "url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "publishedAt": null,
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
+      "id": "google-cloud-1de2ffb09a80",
+      "contentHash": "e75c2b2234885cf61c99b32676957b0ba7f73371b187d3c3d2fc0a07baae4fc5",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
       "publishedAt": null,
       "summary": "",
       "summarySource": "rss",

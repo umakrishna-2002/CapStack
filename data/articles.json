@@ -1,23 +1,24 @@
 {
-  "generatedAt": "2026-12-20T21:42:41.060Z",
+  "generatedAt": "2026-12-21T15:52:45.366Z",
   "summary": {
-    "totalItems": 930,
-    "aiRelatedCount": 772,
+    "totalItems": 947,
+    "aiRelatedCount": 789,
     "byFirm": {
-      "Andreessen Horowitz": 19,
-      "Data Center Dynamics": 103,
-      "Apollo Global": 21,
+      "Data Center Dynamics": 116,
+      "J.P. Morgan": 9,
+      "OpenAI": 52,
+      "Andreessen Horowitz": 20,
+      "Apollo Global": 22,
+      "Salesforce": 28,
       "Morgan Stanley": 37,
       "Google Cloud": 83,
       "Meta": 51,
       "AWS": 67,
-      "Salesforce": 27,
       "Microsoft Azure": 16,
       "NVIDIA": 50,
       "Utility Dive": 22,
       "GitHub": 20,
       "Databricks": 53,
-      "OpenAI": 49,
       "Arm": 3,
       "Hugging Face": 41,
       "BlackRock": 13,
@@ -31,7 +32,6 @@
       "Brookfield": 9,
       "Oracle": 17,
       "Microsoft": 12,
-      "J.P. Morgan": 8,
       "KKR": 5,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -39,17 +39,17 @@
       "Palantir": 4,
       "Vertiv": 6,
       "Intel": 2,
-      "Oaktree Capital": 2,
-      "Blackstone": 11,
+      "Oaktree Capital": 1,
+      "Blackstone": 9,
       "Blue Owl Capital": 3,
       "Google": 20,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 291,
+      "Datacenters": 304,
       "Chip Development": 203,
-      "Compute": 315,
-      "Power": 161
+      "Compute": 320,
+      "Power": 174
     }
   },
   "sourceStatus": [
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "nvidia-blog-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 83
+      "retainedCount": 96
     },
     {
       "id": "utility-dive-rss",
@@ -779,7 +779,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 37
+      "retainedCount": 40
     },
     {
       "id": "deepmind-blog-rss",
@@ -844,7 +844,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 18
     },
     {
       "id": "palantir-blog-rss",
@@ -874,6 +874,396 @@
     }
   ],
   "items": [
+    {
+      "id": "data-center-dynamics-9e7c9f54a196",
+      "contentHash": "8a043aae4e82b02659da39e304dc81dda35b4878cf0b43748eb36446061d14e3",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Power Upp acquires site in Andrews County, Texas, for 200MW off-grid data center campus",
+      "url": "https://www.datacenterdynamics.com/en/news/power-upp-acquires-site-in-andrews-county-texas-for-200mw-off-grid-data-center-campus/",
+      "publishedAt": "2026-12-21T15:43:09.000Z",
+      "summary": "Acquired in an all-cash transaction",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-f094c0b2ab12",
+      "contentHash": "39a18700f99b4f856a03203e17fe007462133315b1c10a4215ae530a6728cfe8",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Getting started with InfluxDB 3 and Telegraf for data center monitoring",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/getting-started-with-influxdb-3-and-telegraf-for-data-center-monitoring/",
+      "publishedAt": "2026-12-21T15:41:38.000Z",
+      "summary": "Turn fragmented facility telemetry into a single source of truth",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-2830b2df658a",
+      "contentHash": "eca6ae6f6ca33c246dc7cc68df16654f802540cc6b1a6e56b30cc493c2dcf36e",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
+      "url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+      "publishedAt": "2026-12-21T15:16:35.000Z",
+      "summary": "Still faces several regulatory hurdles",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-36f5059d2234",
+      "contentHash": "1bb9d4ecd706d891ed29775a7785a5a472be01fa41edeca44f6d7867007aa323",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "US military, not SpaceX, calls shots on Starshield, senators told",
+      "url": "https://www.datacenterdynamics.com/en/news/us-military-not-spacex-calls-shots-on-starshield-senators-told/",
+      "publishedAt": "2026-12-21T15:12:15.000Z",
+      "summary": "Global target tracking surveillance network for Golden Dome to be ready mid-2027",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "j-p-morgan-53488ae7fb18",
+      "contentHash": "2da659aab3b41215bcd4b461a83328af080cc36b555cd140491ce25994bdebf5",
+      "firm": "J.P. Morgan",
+      "firmType": "Asset Manager",
+      "category": "financial",
+      "series": "Notes on the Week Ahead",
+      "sourceId": "jpm-notes-rss",
+      "contentType": "podcast",
+      "title": "Four Banks and the Outlook for 2027",
+      "url": "https://notesontheweekahead.podbean.com/e/four-banks-and-the-outlook-for-2027/",
+      "publishedAt": "2026-12-21T14:46:58.000Z",
+      "summary": "My father’s father, Joseph Kelly, was a lovely man, but a little on the old-fashioned and serious side. A gifted sketch artist, he would sharpen his pencils by whittling away at them with his penknife rather than using a pencil sharpener.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-4c8424755ed3",
+      "contentHash": "47d28ad018c1b77d4aead833e6c2f2e2e80cb7d360ddf1e4de64745ad1bcbf9f",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "DCD Magazine #63: The Virginia demand dilemma",
+      "url": "https://www.datacenterdynamics.com/en/magazines/dcd-magazine-63-the-virginia-demand-dilemma/",
+      "publishedAt": "2026-12-21T14:01:00.000Z",
+      "summary": "What next for the world's busiest data center market?",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "openai-6ceae81533fa",
+      "contentHash": "b8e14aa075a63843d7b10e35bc26a7c6224dc543fd94d3b5cef8207b855b1866",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-7f6724523baa",
+      "contentHash": "1fce7774b3291738606af32b8140eb60465bb77c1c51885686b6b0f76a39fc2d",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Telecom Italia secures €500m financing from EIB to boost 5G, cloud, and data center infrastructure in Italy",
+      "url": "https://www.datacenterdynamics.com/en/news/telecom-italia-secures-500m-financing-from-eib-to-boost-5g-cloud-and-data-center-infrastructure-in-italy/",
+      "publishedAt": "2026-12-21T13:11:25.000Z",
+      "summary": "TIM will use the financing to reach its 95 percent 5G population coverage target",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-f6212ff40208",
+      "contentHash": "6297535c548c5434417a733de2f9bb3edbc9aa7c99c891a2aeb685973e10bb25",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Aggreko launches UPS rental fleet for North American data center customers",
+      "url": "https://www.datacenterdynamics.com/en/news/aggreko-launches-ups-rental-fleet-for-north-american-data-center-customers/",
+      "publishedAt": "2026-12-21T12:35:27.000Z",
+      "summary": "Offering units in six different capacities",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-d17966e10c8b",
+      "contentHash": "59363b6a0c1532d271a23cc6c67236e4b8130c82bdf6cd16640414df77f974dc",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Nscale's paused Monarch Compute Campus suffered partial structural collapse",
+      "url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/",
+      "publishedAt": "2026-12-21T11:38:00.000Z",
+      "summary": "Neocloud is investigating incident, caused by high winds",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "andreessen-horowitz-47c52038b299",
+      "contentHash": "5abacf717ab96586f62d53cf17d84f59ea08a4cc7eed012f1e67d80cda88e031",
+      "firm": "Andreessen Horowitz",
+      "firmType": "Venture Capital",
+      "category": "financial",
+      "series": "The a16z Show",
+      "sourceId": "a16z-show-rss",
+      "contentType": "podcast",
+      "title": "From Xbox to Roblox: The New Rules of Consumer AI",
+      "url": "https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "summary": "a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era. Drawing on his experience across Xbox, Zynga, YouTube, Google Assistant, and Roblox, Manuel explains what happens when creation becomes dramatically cheaper, why games and commu…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-d7bbadf43d30",
+      "contentHash": "66f86183d4994fa6e5fdac6a9e1e28e5673a97a2e3f2cbb9a2832965b240400b",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity",
+      "url": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/",
+      "publishedAt": "2026-12-21T10:46:29.000Z",
+      "summary": "Will run training, inference, and storage workloads on Crusoe Cloud",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-a7663e3b54bc",
+      "contentHash": "6948c03f026919069e884af3acaf05c6c412bea14afe233c232b058f975cf156",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "summary": "Signs 1.872GW PPA with Vistra for entire capacity of existing Beaver Valley nuclear plant",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-e14a35e64214",
+      "contentHash": "0edcaf3c0ca20550c0087eff00c0472de55dac791f94ee4db6488450f4de6c23",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Granite deploys containerized data center in Copenhagen, Denmark",
+      "url": "https://www.datacenterdynamics.com/en/news/granite-deploys-containerized-data-center-in-copenhagen-denmark/",
+      "publishedAt": "2026-12-21T09:37:25.000Z",
+      "summary": "Company's first container deployment",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-f110eedbb246",
+      "contentHash": "63893fb919087417581b7b5f7b2fd13f71ea54546311ae576313500cf940ab03",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Lithuania to build €130 million AI supercomputer",
+      "url": "https://www.datacenterdynamics.com/en/news/lithuania-to-build-130-million-ai-supercomputer/",
+      "publishedAt": "2026-12-21T09:36:21.000Z",
+      "summary": "Telecentras to host new AI cluster",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "data-center-dynamics-d4884a5ba1e0",
+      "contentHash": "ab0ed3b59d109483eb31a0253b01a315292afe8c8639c4305ab722d854202127",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Sponsored: Operational excellence starts with the right people",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/operational-excellence-starts-with-the-right-people/",
+      "publishedAt": "2026-12-21T09:00:00.000Z",
+      "summary": "Change starts at home: Why developing the data center workforce is critical to delivering innovation",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "openai-21da46b603a4",
+      "contentHash": "eb17a96f0ad4f99cd3882d247f6dc08021de5fe271988d8b7016b8eb64c24f3b",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "openai-7b9871af3fc2",
+      "contentHash": "d2523600496312b5ba350bbb1fd6e30843cc79f03afad46fb386ea74ec392740",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "apollo-global-7e5e15cc9f31",
+      "contentHash": "b1d83d4902be325ab69d4af412dadbe2cc651670c193b87a02adcbc845fdb5ea",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "2026 Was the Hottest Year on Record. 2027 May Top It.",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/2026-was-the-hottest-year-on-record-2027-may-top-it",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Global surface temperatures hit a record high in 2026, and forecasts from the UK's Met Office (the national meteorological service) suggest 2027 could push even higher, a trajectory with significant implications for infrastructure, insurance and climate-exposed assets. Thanks to my colleague Amanda Gray from our Apollo Sustainability Group for flagging.",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
     {
       "id": "andreessen-horowitz-dc1a927361d4",
       "contentHash": "92a5e0c9ff513c55554b174f805e037bb01c11655c2f550b7f212034c5201432",
@@ -971,6 +1361,24 @@
       "firstSeenAt": "2026-12-19T12:36:37.905Z"
     },
     {
+      "id": "salesforce-198c0cdfed86",
+      "contentHash": "a4a6a5b22719eecf72c906083bdec16829a83cd3a9f2406b0c4f3736e563289b",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "The Three Shifts That Will Define Enterprise AI Next Year",
+      "url": "https://www.salesforce.com/news/linked-content/the-three-shifts-that-will-define-enterprise-ai-next-year/",
+      "publishedAt": "2026-12-19T00:00:12.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
       "id": "apollo-global-f45f7d5358b4",
       "contentHash": "8a1b5aa2f584a8fba55cb67c80b77484b5689318e256efc3b35c5bbd11f11bd7",
       "firm": "Apollo Global",
@@ -1013,7 +1421,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "0254e3bd02f67f1592dc90af1a60071dde359953ed5ef0d5cc6f44486b2ad7b2",
+      "contentHash": "aafeb066cbef9eeff4d4332f41783b9e60691e7f6426ab5d8ec4ce02b73500f2",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1572,6 +1980,24 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
+      "id": "github-65637d544a6a",
+      "contentHash": "9716e66763e012b005ea03236603a8eb62cc93672f846a2c3249bfe8cfd9dd41",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
       "id": "data-center-dynamics-da0192e17808",
       "contentHash": "5230a3a54bf3522cc48795212645bef6df9e25b66dd01cc4f46c4c911af367bc",
       "firm": "Data Center Dynamics",
@@ -1590,24 +2016,6 @@
         "Power"
       ],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
-    },
-    {
-      "id": "github-65637d544a6a",
-      "contentHash": "9716e66763e012b005ea03236603a8eb62cc93672f846a2c3249bfe8cfd9dd41",
-      "firm": "GitHub",
-      "firmType": "Applications",
-      "category": "applications",
-      "series": "The GitHub Blog",
-      "sourceId": "github-blog-rss",
-      "contentType": "article",
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": false,
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
@@ -2394,6 +2802,26 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
+      "id": "openai-07697016a854",
+      "contentHash": "fb708d42979a6c7b9d7c65880479ab40bf2f53111fbd6f5d93e0fbd378068954",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
       "id": "openai-2599a9ab0a9c",
       "contentHash": "e81c1a9ddb1293082f3768071a7415a66519619186e582cbe2b06f3f303615fb",
       "firm": "OpenAI",
@@ -2432,26 +2860,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-19T12:36:37.905Z"
-    },
-    {
-      "id": "openai-07697016a854",
-      "contentHash": "fb708d42979a6c7b9d7c65880479ab40bf2f53111fbd6f5d93e0fbd378068954",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
       "id": "openai-d7fded26de8a",
@@ -5315,6 +5723,26 @@
       "firstSeenAt": "2026-12-16T22:04:56.447Z"
     },
     {
+      "id": "hugging-face-b2453b7bfce2",
+      "contentHash": "4fc0467afee2c6bcdbf3da7fc9616801f309a36da7ee2ed1345cfb6ecda91f7c",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T22:04:56.447Z"
+    },
+    {
       "id": "openai-888f2f0fb599",
       "contentHash": "f7197bd551df53da2f2677753b579be9c9cc5860fc9ad162d863a64e5346f528",
       "firm": "OpenAI",
@@ -5347,26 +5775,6 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T22:04:56.447Z"
-    },
-    {
-      "id": "hugging-face-b2453b7bfce2",
-      "contentHash": "4fc0467afee2c6bcdbf3da7fc9616801f309a36da7ee2ed1345cfb6ecda91f7c",
-      "firm": "Hugging Face",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Hugging Face Blog",
-      "sourceId": "huggingface-blog-rss",
-      "contentType": "article",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -18688,62 +19096,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "oaktree-capital-0509edd65702",
-      "contentHash": "49d65e2dd63a3fcf7dc3d211239ab695dd2efee85a81b09abcc3a821838844f7",
-      "firm": "Oaktree Capital",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "The Memo by Howard Marks",
-      "sourceId": "oaktree-marks-rss",
-      "contentType": "article",
-      "title": "Shall We Repeal the Laws of Economics – Part III",
-      "url": "https://rss.art19.com/episodes/6207bd86-8515-4505-b25c-2bebe6b717a0.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-      "publishedAt": "2026-09-22T10:30:00.000Z",
-      "summary": "In his latest memo, Howard Marks discusses recent attempts to rein in long-dated government bond yields. He affirms that the only sustainable solution is responding to the underlying factors pushing interest rates up, even if politically uncomfortable. Any other method simply represents an attempt to override the laws of economics – and that never works.",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
-      "id": "blackstone-b8f953c58fdf",
-      "contentHash": "8b047775d11d86cdfac6b6bffa689ecb156b7c01a30cc93925844613d447c879",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "Goldman Sachs President & COO John Waldron: Rooting for the English Majors",
-      "url": "https://insideblackstone.podbean.com/e/johnwaldron/",
-      "publishedAt": "2026-09-22T06:00:00.000Z",
-      "summary": "On Inside Blackstone, host Christine Anderson sits down with Goldman Sachs President and COO John Waldron on the year AI productivity shows up in the numbers, financing the compute build-out, and what an apprenticeship culture looks like when machines handle the “toil.” From Blackstone, the world’s largest alternative asset manager. More from Inside Blackst…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "blackstone-6004c57b7ff7",
-      "contentHash": "05f0eaa68f3e665de108b23eb5e4d1df3fd1029e74755afe93a14625f871e88a",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "SEC Filings (BX 8-K)",
-      "sourceId": "blackstone-sec-edgar",
-      "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526398100/d92415d8k.htm",
-      "publishedAt": "2026-09-22T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-09-22. Accession: 0001193125-26-398100.",
-      "summarySource": "sec_json",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "google-4b6bbb411fb4",
       "contentHash": "a1b81649278ac83e1f6b1b293b9d880354d3155ed2520dd35f32711a603c5047",
       "firm": "Google",
@@ -19185,7 +19537,7 @@
     },
     {
       "id": "j-p-morgan-f5a4fdcb9f1e",
-      "contentHash": "ec9bff961767fe7cff72e4e8e8ff8def25e16b708bbd34161bbb6b57d9cba2f4",
+      "contentHash": "bcacb34ed60315a0fc411ade672f7de9d25ee32652607e452e93786e04fc6cb1",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "category": "financial",
@@ -19195,7 +19547,7 @@
       "title": "J.P. Morgan Insights - Weekly Market Recap",
       "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
       "publishedAt": null,
-      "summary": "This week's chart highlights productivity surging 4.9% as unit labor costs fell 2%, easing inflation concerns and supporting future growth. The J.P. Morgan Guide to the Markets illustrates a comprehensive array of market and economic histories, trends and statistics through clear charts and graphs.",
+      "summary": "This week's chart highlights the Christmas basket rising 1.7% in 2026 as goods inflation cooled, while labor costs kept services prices elevated. The J.P. Morgan Guide to the Markets illustrates a comprehensive array of market and economic histories, trends and statistics through clear charts and graphs.",
       "summarySource": "html",
       "aiLayers": [],
       "isAiRelated": false,

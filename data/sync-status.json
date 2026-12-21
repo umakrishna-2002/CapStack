@@ -1,23 +1,24 @@
 {
-  "generatedAt": "2026-12-20T21:42:41.060Z",
+  "generatedAt": "2026-12-21T15:52:45.366Z",
   "summary": {
-    "totalItems": 930,
-    "aiRelatedCount": 772,
+    "totalItems": 947,
+    "aiRelatedCount": 789,
     "byFirm": {
-      "Andreessen Horowitz": 19,
-      "Data Center Dynamics": 103,
-      "Apollo Global": 21,
+      "Data Center Dynamics": 116,
+      "J.P. Morgan": 9,
+      "OpenAI": 52,
+      "Andreessen Horowitz": 20,
+      "Apollo Global": 22,
+      "Salesforce": 28,
       "Morgan Stanley": 37,
       "Google Cloud": 83,
       "Meta": 51,
       "AWS": 67,
-      "Salesforce": 27,
       "Microsoft Azure": 16,
       "NVIDIA": 50,
       "Utility Dive": 22,
       "GitHub": 20,
       "Databricks": 53,
-      "OpenAI": 49,
       "Arm": 3,
       "Hugging Face": 41,
       "BlackRock": 13,
@@ -31,7 +32,6 @@
       "Brookfield": 9,
       "Oracle": 17,
       "Microsoft": 12,
-      "J.P. Morgan": 8,
       "KKR": 5,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -39,17 +39,17 @@
       "Palantir": 4,
       "Vertiv": 6,
       "Intel": 2,
-      "Oaktree Capital": 2,
-      "Blackstone": 11,
+      "Oaktree Capital": 1,
+      "Blackstone": 9,
       "Blue Owl Capital": 3,
       "Google": 20,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 291,
+      "Datacenters": 304,
       "Chip Development": 203,
-      "Compute": 315,
-      "Power": 161
+      "Compute": 320,
+      "Power": 174
     }
   },
   "sourceStatus": [
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "nvidia-blog-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 83
+      "retainedCount": 96
     },
     {
       "id": "utility-dive-rss",
@@ -779,7 +779,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 37
+      "retainedCount": 40
     },
     {
       "id": "deepmind-blog-rss",
@@ -844,7 +844,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 18
     },
     {
       "id": "palantir-blog-rss",

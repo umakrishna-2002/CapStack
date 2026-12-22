@@ -1,22 +1,25 @@
 {
-  "generatedAt": "2026-12-22T00:44:08.732Z",
+  "generatedAt": "2026-12-22T14:26:11.739Z",
   "summary": {
-    "totalItems": 977,
-    "aiRelatedCount": 814,
+    "totalItems": 992,
+    "aiRelatedCount": 828,
     "byFirm": {
+      "Google DeepMind": 23,
+      "Equinix": 16,
+      "Data Center Dynamics": 131,
+      "Andreessen Horowitz": 21,
+      "Goldman Sachs": 19,
+      "Apollo Global": 23,
       "Morgan Stanley": 38,
       "AWS": 74,
       "Meta": 53,
       "Databricks": 57,
       "Hugging Face": 43,
       "GitHub": 22,
-      "Data Center Dynamics": 122,
       "Utility Dive": 24,
       "Google Cloud": 85,
       "J.P. Morgan": 9,
-      "OpenAI": 53,
-      "Andreessen Horowitz": 20,
-      "Apollo Global": 22,
+      "OpenAI": 54,
       "AMD": 41,
       "Salesforce": 28,
       "Microsoft Azure": 16,
@@ -24,10 +27,7 @@
       "Arm": 3,
       "BlackRock": 13,
       "Micron Technology": 10,
-      "Goldman Sachs": 18,
-      "Google DeepMind": 22,
       "Broadcom": 11,
-      "Equinix": 15,
       "Sequoia Capital": 21,
       "Brookfield": 9,
       "Oracle": 17,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 312,
-      "Chip Development": 207,
-      "Compute": 331,
-      "Power": 183
+      "Datacenters": 323,
+      "Chip Development": 209,
+      "Compute": 333,
+      "Power": 192
     }
   },
   "sourceStatus": [
@@ -259,7 +259,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "goldman-sec-edgar",
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "nvidia-blog-rss",
@@ -529,10 +529,10 @@
       "url": "https://investor.marvell.com/news-events/press-releases/rss",
       "officialPageUrl": "https://investor.marvell.com/news-events/press-releases",
       "status": "ok",
-      "itemCount": 4,
-      "filteredOut": 6,
+      "itemCount": 3,
+      "filteredOut": 7,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "intel-ir-rss",
@@ -701,7 +701,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 102
+      "retainedCount": 111
     },
     {
       "id": "utility-dive-rss",
@@ -779,7 +779,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 41
+      "retainedCount": 42
     },
     {
       "id": "deepmind-blog-rss",
@@ -792,7 +792,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 10
+      "retainedCount": 11
     },
     {
       "id": "huggingface-blog-rss",

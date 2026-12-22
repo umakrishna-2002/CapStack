@@ -1,22 +1,25 @@
 {
-  "generatedAt": "2026-12-22T00:44:08.732Z",
+  "generatedAt": "2026-12-22T14:26:11.739Z",
   "summary": {
-    "totalItems": 977,
-    "aiRelatedCount": 814,
+    "totalItems": 992,
+    "aiRelatedCount": 828,
     "byFirm": {
+      "Google DeepMind": 23,
+      "Equinix": 16,
+      "Data Center Dynamics": 131,
+      "Andreessen Horowitz": 21,
+      "Goldman Sachs": 19,
+      "Apollo Global": 23,
       "Morgan Stanley": 38,
       "AWS": 74,
       "Meta": 53,
       "Databricks": 57,
       "Hugging Face": 43,
       "GitHub": 22,
-      "Data Center Dynamics": 122,
       "Utility Dive": 24,
       "Google Cloud": 85,
       "J.P. Morgan": 9,
-      "OpenAI": 53,
-      "Andreessen Horowitz": 20,
-      "Apollo Global": 22,
+      "OpenAI": 54,
       "AMD": 41,
       "Salesforce": 28,
       "Microsoft Azure": 16,
@@ -24,10 +27,7 @@
       "Arm": 3,
       "BlackRock": 13,
       "Micron Technology": 10,
-      "Goldman Sachs": 18,
-      "Google DeepMind": 22,
       "Broadcom": 11,
-      "Equinix": 15,
       "Sequoia Capital": 21,
       "Brookfield": 9,
       "Oracle": 17,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 312,
-      "Chip Development": 207,
-      "Compute": 331,
-      "Power": 183
+      "Datacenters": 323,
+      "Chip Development": 209,
+      "Compute": 333,
+      "Power": 192
     }
   },
   "sourceStatus": [
@@ -259,7 +259,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "goldman-sec-edgar",
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "nvidia-blog-rss",
@@ -529,10 +529,10 @@
       "url": "https://investor.marvell.com/news-events/press-releases/rss",
       "officialPageUrl": "https://investor.marvell.com/news-events/press-releases",
       "status": "ok",
-      "itemCount": 4,
-      "filteredOut": 6,
+      "itemCount": 3,
+      "filteredOut": 7,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "intel-ir-rss",
@@ -701,7 +701,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 102
+      "retainedCount": 111
     },
     {
       "id": "utility-dive-rss",
@@ -779,7 +779,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 41
+      "retainedCount": 42
     },
     {
       "id": "deepmind-blog-rss",
@@ -792,7 +792,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 10
+      "retainedCount": 11
     },
     {
       "id": "huggingface-blog-rss",
@@ -874,6 +874,272 @@
     }
   ],
   "items": [
+    {
+      "id": "google-deepmind-5572482476f0",
+      "contentHash": "58f0e66b54b42f04a6c80c301239a01584f516ebca70e181b84ed70da6654f2b",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "equinix-c10c90395df2",
+      "contentHash": "edf3714a9ec353339b9e988f7e6f100a027f97465e63044121426aab76af619a",
+      "firm": "Equinix",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Equinix InterConnections",
+      "sourceId": "equinix-blog-rss",
+      "contentType": "article",
+      "title": "10 Blog Posts That Tell the Story of Digital Infrastructure in 2026",
+      "url": "https://blog.equinix.com/blog/2026/12/22/10-blog-posts-that-tell-the-story-of-digital-infrastructure-in-2026/",
+      "publishedAt": "2026-12-22T12:55:49.000Z",
+      "summary": "The end of the year is almost upon us. It’s the perfect time to pause and look back at everything that happened during the…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "data-center-dynamics-eb4b69c525b2",
+      "contentHash": "195709dd24fc847daf39a1a27ca0dbf094aa1176db8e8f2226a3380dc4e54eeb",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Astrolight tests 2,000km satellite link at sea, suggests small optical terminals are the future",
+      "url": "https://www.datacenterdynamics.com/en/news/astrolight-tests-2000km-satellite-link-at-sea-suggests-small-optical-terminals-are-the-future/",
+      "publishedAt": "2026-12-22T12:39:52.000Z",
+      "summary": "With doubts about RF percolating, defense buyers are looking more confidently at laser terminals",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "data-center-dynamics-b013b5915049",
+      "contentHash": "74277a37e85d9ec0c35ded658f179838907a9b1f683dc6c86bba9ea5e82d644f",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
+      "url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+      "publishedAt": "2026-12-22T12:21:00.000Z",
+      "summary": "Cooling business that started in founder's garage is now worth billions",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "data-center-dynamics-39234aebd603",
+      "contentHash": "013684097601b29443cd03fe2863881f9e4385db1f9304fd9bdac246ad37f556",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Rocket firm Blue Origin closes $10bn+ funding round",
+      "url": "https://www.datacenterdynamics.com/en/news/rocket-firm-blue-origin-closes-10bn-funding-round/",
+      "publishedAt": "2026-12-22T11:06:39.000Z",
+      "summary": "Nvidia and OpenAI among backers of Bezos's SpaceX competitor",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "data-center-dynamics-afbcb909554d",
+      "contentHash": "d4dcb9446b04927a9004da4a1bd5b65469950745bde1dc0408d950563ebc32fb",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Sparkle inks contract for new subsea cable linking Italy and Israel",
+      "url": "https://www.datacenterdynamics.com/en/news/sparkle-inks-contract-for-new-subsea-cable-linking-italy-and-israel/",
+      "publishedAt": "2026-12-22T11:04:18.000Z",
+      "summary": "TIM’s subsea cable unit and Bezeq also exploring additional route",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "data-center-dynamics-2d759ac5d4f8",
+      "contentHash": "5a5c30d86900f47e6bd5f308dc51cd7d7d8bc8a824000a78e15eaed0780a2568",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "AT&T, Verizon, and T-Mobile US tap AST SpaceMobile as first satellite JV partner",
+      "url": "https://www.datacenterdynamics.com/en/news/att-verizon-and-t-mobile-us-tap-ast-spacemobile-as-first-satellite-jv-partner/",
+      "publishedAt": "2026-12-22T11:01:23.000Z",
+      "summary": "The deal continues fostering of nascent satellite communication ambitions",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "andreessen-horowitz-4021fe70eca1",
+      "contentHash": "ad109092fc9b7bb9b48046077961e8ec9fb8f9a83b49f2e1240a1e5b40e02024",
+      "firm": "Andreessen Horowitz",
+      "firmType": "Venture Capital",
+      "category": "financial",
+      "series": "The a16z Show",
+      "sourceId": "a16z-show-rss",
+      "contentType": "podcast",
+      "title": "Gemini Is at the Frontier. Now Comes the Product Race.",
+      "url": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "summary": "Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster model iteration, the gap between model and product velocity, and what makes AI agents trustworthy enough to act on our behalf. They also cover general versus specialized agents, agent swarms, Google’s full-stack advantage, and why the best AI…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "data-center-dynamics-3d4019d776b3",
+      "contentHash": "93ac39adadc259e0326ce235c7417106c9fc2fe19131553e5b587de54d1d8e23",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Energy storage strategies for the data center power chain",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/energy-storage-strategies-for-the-data-center-power-chain/",
+      "publishedAt": "2026-12-22T09:30:00.000Z",
+      "summary": "Tailoring for scale, speed and flexibility",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "data-center-dynamics-b6258db5f248",
+      "contentHash": "21671f8f72e78d7286547b81caf42e251ed6877f1c1406b707cefcc986cec08a",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "The End-of-Year Review Supplement",
+      "url": "https://www.datacenterdynamics.com/en/magazines/the-end-of-year-review-supplement-2026/",
+      "publishedAt": "2026-12-22T09:01:00.000Z",
+      "summary": "Building through the backlash",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "data-center-dynamics-06254ec33599",
+      "contentHash": "577417083e7f216be390901d83afb29b6d479a7f2208c394c7fe366241f9639c",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Sponsored: Getting 800VDC-ready",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/getting-800vdc-ready/",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "summary": "Five steps to success when higher power equals higher stakes",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "goldman-sachs-8d0402c43d0b",
+      "contentHash": "e8cda472dd4913dd7b1b89f4689caf1e0652f39673736c2ccf3a12d980f51419",
+      "firm": "Goldman Sachs",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Exchanges at Goldman Sachs",
+      "sourceId": "goldman-exchanges-rss",
+      "contentType": "podcast",
+      "title": "What Rising Rates and AI Mean for US Banks and Asset Managers in 2027",
+      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD9097459451.mp3",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Higher rates can help bank margins, but too many hikes may weigh on consumer and corporate borrowing. Goldman Sachs Research's Richard Ramsden and Alex Blostein discuss how rising rates and AI are shaping the outlook for banks and asset managers on the Exchanges podcast. Key takeaways: Banks can benefit from a gradual rise in rates: But investors are focuse…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "apollo-global-895ada01c923",
+      "contentHash": "4c2cb6edd1cae1eeaba53df6e17fcc51c0f57dae5c3dacb7cfb14f0cc4bbecb7",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "The Dollar Share in FX Reserves Is Rising",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/the-dollar-share-in-fx-reserves-is-rising",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "It is often suggested that the dollar is becoming less important in the global economy. However, a new paper from Thomas Harr tells a different story. The first chart below shows that, among a consistent sample of 61 countries, the average dollar share of FX reserves increased from 58% in 2009 to 65% in 2025. Moreover, among 80 countries reporting in both y…",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
     {
       "id": "morgan-stanley-8016aff53c04",
       "contentHash": "1303cc21bab95bc2c5a730648d8f3e51fcd52f1f9e6203dec1b5198b8f5053ce",
@@ -1263,7 +1529,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "003bb83031e0c100856cfdbe819838cb5dbb7663b34cbee2552c8b9ac0e16219",
+      "contentHash": "f3d91c5ab6cda53328e15f5db68fcff10a91b970eb3c068c24aed2fa2dbdbda6",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1282,6 +1548,27 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T00:44:08.717Z"
+    },
+    {
+      "id": "data-center-dynamics-6e213385ce83",
+      "contentHash": "74d75f0b57925289fe0a6f3d043ecee6937abc1bbdf37cb8af91913fb7b5563c",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "AI’s next hardware race is in the mechanical room",
+      "url": "https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "Cooling equipment could be the next big bottleneck facing the data center sector",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
     },
     {
       "id": "databricks-34f111304080",
@@ -1816,6 +2103,26 @@
       "firstSeenAt": "2026-12-22T00:44:08.717Z"
     },
     {
+      "id": "openai-edca9596d239",
+      "contentHash": "c8bb23618a5f5e9df65419e3c83d6fc27f4f9d858ae66c5a30c733bcb782b271",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
       "id": "openai-ff286419ab47",
       "contentHash": "71ce11c5a250b3be53cfdcb3224d56a60f6d3ef354c278da666cb3d4260ff3dc",
       "firm": "OpenAI",
@@ -2013,7 +2320,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "24cb4a1802e50d85cb2a676a46f5fec2530fdf64aece985ffaad387f330e1334",
+      "contentHash": "94d8d4fbd0b03c3ad7c66a702f2608509a346194e5579a46c5de2a47964091b2",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2276,28 +2583,6 @@
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
-      "id": "google-cloud-a3af6bbb8928",
-      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
-    },
-    {
       "id": "google-cloud-513eb914b1c5",
       "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
       "firm": "Google Cloud",
@@ -2355,6 +2640,28 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
@@ -3394,24 +3701,25 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
-      "id": "openai-07697016a854",
-      "contentHash": "fb708d42979a6c7b9d7c65880479ab40bf2f53111fbd6f5d93e0fbd378068954",
+      "id": "openai-d7fded26de8a",
+      "contentHash": "e36d6a57d2fdfe380bc2d6670d3f04fcc1491f496edce525657b4f735744f8b6",
       "firm": "OpenAI",
       "firmType": "Cloud & AI Labs",
       "category": "cloud_labs",
       "series": "OpenAI News",
       "sourceId": "openai-news-rss",
       "contentType": "article",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "summarySource": "rss",
       "aiLayers": [
-        "Compute"
+        "Compute",
+        "Chip Development"
       ],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
+      "firstSeenAt": "2026-12-19T12:36:37.905Z"
     },
     {
       "id": "openai-408859b3f040",
@@ -3429,27 +3737,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-19T12:36:37.905Z"
-    },
-    {
-      "id": "openai-d7fded26de8a",
-      "contentHash": "e36d6a57d2fdfe380bc2d6670d3f04fcc1491f496edce525657b4f735744f8b6",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute",
-        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-19T12:36:37.905Z"
@@ -3473,6 +3760,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-19T12:36:37.905Z"
+    },
+    {
+      "id": "openai-07697016a854",
+      "contentHash": "fb708d42979a6c7b9d7c65880479ab40bf2f53111fbd6f5d93e0fbd378068954",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
       "id": "hugging-face-b955a27d7764",

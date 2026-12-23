@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-23T14:07:08.314Z",
+  "generatedAt": "2026-12-23T23:06:29.596Z",
   "summary": {
-    "totalItems": 1033,
-    "aiRelatedCount": 862,
+    "totalItems": 1049,
+    "aiRelatedCount": 876,
     "byFirm": {
-      "Data Center Dynamics": 146,
+      "AWS": 83,
+      "Morgan Stanley": 40,
+      "Data Center Dynamics": 153,
+      "Utility Dive": 33,
+      "Databricks": 58,
       "Equinix": 17,
       "Andreessen Horowitz": 22,
       "Apollo Global": 24,
-      "AWS": 81,
-      "Morgan Stanley": 39,
-      "OpenAI": 57,
-      "Utility Dive": 30,
+      "OpenAI": 58,
       "GitHub": 23,
       "Google DeepMind": 23,
       "Goldman Sachs": 19,
@@ -20,7 +21,6 @@
       "AMD": 42,
       "Constellation Energy": 4,
       "Meta": 53,
-      "Databricks": 57,
       "Hugging Face": 43,
       "Google Cloud": 85,
       "J.P. Morgan": 9,
@@ -42,14 +42,14 @@
       "Intel": 2,
       "Oaktree Capital": 1,
       "Blue Owl Capital": 3,
-      "Google": 21,
+      "Google": 22,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 342,
+      "Datacenters": 350,
       "Chip Development": 214,
-      "Compute": 338,
-      "Power": 213
+      "Compute": 340,
+      "Power": 223
     }
   },
   "sourceStatus": [
@@ -90,7 +90,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "ms-ideas-html",
@@ -99,11 +99,11 @@
       "type": "html",
       "url": "https://www.morganstanley.com/ideas",
       "officialPageUrl": "https://www.morganstanley.com/ideas",
-      "status": "ok",
-      "itemCount": 1,
+      "status": "empty",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 0
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 1
     },
     {
       "id": "blackrock-weekly-html",
@@ -571,7 +571,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "aws-ml-rss",
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 66
+      "retainedCount": 68
     },
     {
       "id": "meta-engineering-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 126
+      "retainedCount": 133
     },
     {
       "id": "utility-dive-rss",
@@ -766,7 +766,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 20
+      "retainedCount": 23
     },
     {
       "id": "openai-news-rss",
@@ -779,7 +779,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 45
+      "retainedCount": 46
     },
     {
       "id": "deepmind-blog-rss",
@@ -818,7 +818,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 47
+      "retainedCount": 48
     },
     {
       "id": "github-blog-rss",
@@ -875,6 +875,268 @@
   ],
   "items": [
     {
+      "id": "aws-8c7c364c3a59",
+      "contentHash": "d91a424a10eebef3d8d9da9507c3efda03ec9b2764c78deb1b079b06cdb2ca5a",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "publishedAt": "2026-12-23T21:52:19.000Z",
+      "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "morgan-stanley-1ab22e6c5c73",
+      "contentHash": "b9e560d8ca1832c6a0dc80da8c42468efdee0b24110f64fcfd468f73274276b1",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "No Holiday Miracle for the U.S. Housing Market",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/02cf76c5-e849-430e-b28c-abff56951b38.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-23T21:00:00.000Z",
+      "summary": "Our Co-Heads of Securitized Products Research, Jay Bacow and Jim Egan, explain why mortgage rates are likely to stay high in 2027, why home prices should hold up and how new bank capital rules could help homebuyers.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "data-center-dynamics-65e3b1fd6f95",
+      "contentHash": "714a6c6838659b3b6ce3b379af9e0a513f47a2b8005274eb3fc696e61c5c8be6",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "The 100-hour threshold",
+      "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+      "publishedAt": "2026-12-23T16:42:25.000Z",
+      "summary": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "aws-a6cf1a8be3ac",
+      "contentHash": "bd816c6cc2fbcfd14a00c591c9868191379b4d6b131c63ec5e771fe88114ae2c",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "publishedAt": "2026-12-23T16:21:50.000Z",
+      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "utility-dive-edb841e433b6",
+      "contentHash": "c3c8bec911386cd923db2c3be7fcb3a7dd27b22b600495fc3221ae70b307e63d",
+      "firm": "Utility Dive",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Utility Dive Grid & Power",
+      "sourceId": "utility-dive-rss",
+      "contentType": "article",
+      "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
+      "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+      "publishedAt": "2026-12-23T16:01:45.000Z",
+      "summary": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Power",
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "data-center-dynamics-5929a6b93565",
+      "contentHash": "b81ccb918a2d31bc7ab2fab62f08b00c60b2d31578d06c96fb2575a6c84aeb2a",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-investors-are-rethinking-data-center-deals-and-what-they-want-to-see-in-2027/",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "summary": "As we move into 2027, the industry needs to broaden its definition of what makes digital infrastructure a financeable asset",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "databricks-b7198386e919",
+      "contentHash": "c9a0d50636e0efcf4e4563b8fadb0ecdc3a3e2226a4d3da45d1e9d1421585d69",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Mind the gap between rocket ships and reality",
+      "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "summary": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "utility-dive-7e2e7d42b33f",
+      "contentHash": "bbb39cf56c5516d0aaff7b6f9c74ade098d2b9a2c81cd7936285a4da6f74a962",
+      "firm": "Utility Dive",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Utility Dive Grid & Power",
+      "sourceId": "utility-dive-rss",
+      "contentType": "article",
+      "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+      "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+      "publishedAt": "2026-12-23T15:34:13.000Z",
+      "summary": "The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "data-center-dynamics-08f3866153a8",
+      "contentHash": "7eacf5b77fe5b48b5e54756950b7830619233e35a12c82cfa329d42f4a2ef50d",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Data center contractors aren’t short on work, they’re short on visibility",
+      "url": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/",
+      "publishedAt": "2026-12-23T15:30:47.000Z",
+      "summary": "Remote sites, compressed schedules, and ever-larger prefab assemblies are testing how contractors plan, coordinate, and track the work",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "data-center-dynamics-33b39244c5f8",
+      "contentHash": "2fe915fa45fb368037f7bbbde97574bd7a3683f95955b92b604d22873715bc8c",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "New sovereign cloud launched by Thales in Germany",
+      "url": "https://www.datacenterdynamics.com/en/news/new-sovereign-cloud-launched-by-thales-in-germany/",
+      "publishedAt": "2026-12-23T15:16:40.000Z",
+      "summary": "Platform built using technology provided by Google Cloud",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "data-center-dynamics-cf247353ffe6",
+      "contentHash": "df98c2f556c533f5a1187d83c2ec51244464037aabd97a9e86eb0c97412ad13a",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Humain signs deals for AI data center power infrastructure",
+      "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+      "publishedAt": "2026-12-23T15:06:54.000Z",
+      "summary": "CEO says AI complex as big as a third of Manhattan may open in Q1 2027",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "data-center-dynamics-474d15ee32d8",
+      "contentHash": "e2665aea759e2e5a69d4a8e8f6ef7163f1603295a2fca32578ff707f213dbd4d",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "FCC needs more time to review Verizon's copper retirement plans",
+      "url": "https://www.datacenterdynamics.com/en/news/fcc-needs-more-time-to-review-verizons-copper-retirement-plans/",
+      "publishedAt": "2026-12-23T14:53:51.000Z",
+      "summary": "Verizon will be kept waiting for plans to retire copper in nine US states",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "data-center-dynamics-8e86c94b15ed",
+      "contentHash": "5c5f7b2047c2c8ba826e571a782b0f8728afb541d84735f2481c472215864ccd",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Vodafone leverages physical AI for 4G and 5G antenna trials in Athens, Greece",
+      "url": "https://www.datacenterdynamics.com/en/news/vodafone-leverages-physical-ai-for-4g-and-5g-antenna-trials-in-athens-greece/",
+      "publishedAt": "2026-12-23T14:49:44.000Z",
+      "summary": "Network seeks to automate its antennas",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
       "id": "data-center-dynamics-c5a1109ef1cf",
       "contentHash": "2715dcf3a1a1db05362c194bd4d855b1d76cc7909dfd1ead6874555baf15b87b",
       "firm": "Data Center Dynamics",
@@ -914,6 +1176,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
+    {
+      "id": "utility-dive-bf85df51f6e1",
+      "contentHash": "4a478eedb0667b5cf06dfca67f499cce01f45c399bca80311a84a592d212ca14",
+      "firm": "Utility Dive",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Utility Dive Grid & Power",
+      "sourceId": "utility-dive-rss",
+      "contentType": "article",
+      "title": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
+      "url": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+      "publishedAt": "2026-12-23T12:50:43.000Z",
+      "summary": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
     },
     {
       "id": "data-center-dynamics-a7eed002a1ad",
@@ -1081,6 +1363,26 @@
       "firstSeenAt": "2026-12-23T14:07:08.296Z"
     },
     {
+      "id": "openai-d9be977c358b",
+      "contentHash": "d04193332738b4c7f4cf6d02877d36968fd6c9043a5669490d3ec772ed849bf2",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
       "id": "aws-f17e382ff588",
       "contentHash": "9c11f0291e9638a38eb5a1d6577cfb17f82e59421b4d29f12d75852b04dc9a1c",
       "firm": "AWS",
@@ -1231,24 +1533,24 @@
       "firstSeenAt": "2026-12-22T23:14:15.867Z"
     },
     {
-      "id": "utility-dive-9016a6e1f91a",
-      "contentHash": "243e83123f7434525f39448a1bed52719f222f5e656bff92cfac6fcbb090a0aa",
+      "id": "utility-dive-83c7d08d971a",
+      "contentHash": "89f4e34e2d0111d4f6b6247cd93613459d2409d8428705460dc32198d91a5896",
       "firm": "Utility Dive",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
       "series": "Utility Dive Grid & Power",
       "sourceId": "utility-dive-rss",
       "contentType": "article",
-      "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
+      "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
       "url": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
       "publishedAt": "2026-12-22T17:51:27.000Z",
-      "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, the report said.",
+      "summary": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, according to researchers at the Lawrence Berkeley National Laboratory.",
       "summarySource": "rss",
       "aiLayers": [
         "Power"
       ],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T23:14:15.867Z"
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
     },
     {
       "id": "data-center-dynamics-17a067f0a68d",
@@ -1316,7 +1618,7 @@
     },
     {
       "id": "utility-dive-ef054e5057df",
-      "contentHash": "be92493ccfbe27b97ea90c2f634eddd201e9b9dcc93a11f2faec7705f2360576",
+      "contentHash": "5b00425ec13aa41f7c74138b6ad70567f5da1ce71b52101fd9d6f1293c50a299",
       "firm": "Utility Dive",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1326,7 +1628,7 @@
       "title": "US could face shortfall of grid equipment by 2030: Johns Hopkins report",
       "url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
       "publishedAt": "2026-12-22T17:21:21.000Z",
-      "summary": "The study focused on the critical mineral supply chain and found that the U.S. will run short of copper in 2027. Steel and nickel emerge as the next-tightest constraints, it said.",
+      "summary": "Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
       "summarySource": "rss",
       "aiLayers": [
         "Power"
@@ -2308,7 +2610,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "5206b0447fba7488fa8ecdf698109189a60e41b5f4ad0702cf05c4cd6af8e583",
+      "contentHash": "1aec3806c51398ac61a43c18aeb4acbfe83f591f09bb846b2272ff3df24b90e0",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2923,26 +3225,6 @@
       "firstSeenAt": "2026-12-22T00:44:08.717Z"
     },
     {
-      "id": "openai-edca9596d239",
-      "contentHash": "c8bb23618a5f5e9df65419e3c83d6fc27f4f9d858ae66c5a30c733bcb782b271",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T14:26:11.725Z"
-    },
-    {
       "id": "openai-ff286419ab47",
       "contentHash": "71ce11c5a250b3be53cfdcb3224d56a60f6d3ef354c278da666cb3d4260ff3dc",
       "firm": "OpenAI",
@@ -2961,6 +3243,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T00:44:08.717Z"
+    },
+    {
+      "id": "openai-edca9596d239",
+      "contentHash": "c8bb23618a5f5e9df65419e3c83d6fc27f4f9d858ae66c5a30c733bcb782b271",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:26:11.725Z"
     },
     {
       "id": "andreessen-horowitz-dc1a927361d4",
@@ -3140,7 +3442,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "5509bdb4da71158ae5f4806fae1e2b09d00b4b0c839bc895bdd6fddc8b629737",
+      "contentHash": "bc1df93fcfe32d65c7f30c9397ee43b918e5123f30b49fc74bfadecaffff6562",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3927,7 +4229,7 @@
     },
     {
       "id": "databricks-e02ed3d0768b",
-      "contentHash": "e58618e3c4da44f34dc4dfb28ceff07b957accff4239349c4ab7ddaf78ab2e71",
+      "contentHash": "c7ce314fa9f2966420f4667b4e33f85bc3edb0c4d04a91cf821d1308310e5c9f",
       "firm": "Databricks",
       "firmType": "Cloud & AI Labs",
       "category": "cloud_labs",
@@ -3937,7 +4239,7 @@
       "title": "Using Lakebase to make Lakebase more reliable",
       "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
       "publishedAt": "2026-12-18T14:21:30.000Z",
-      "summary": "Increasingly, code is written by factories of agents that run autonomously. When...",
+      "summary": "Increasingly, code is written by factories of autonomous agents. When shipping speeds...",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -4481,6 +4783,26 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
+      "id": "hugging-face-b955a27d7764",
+      "contentHash": "043dd12197d3ad3a347d15a783ef0319402e44638db7ec2520266244d74bae3c",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
       "id": "openai-d7fded26de8a",
       "contentHash": "e36d6a57d2fdfe380bc2d6670d3f04fcc1491f496edce525657b4f735744f8b6",
       "firm": "OpenAI",
@@ -4500,26 +4822,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-19T12:36:37.905Z"
-    },
-    {
-      "id": "hugging-face-b955a27d7764",
-      "contentHash": "043dd12197d3ad3a347d15a783ef0319402e44638db7ec2520266244d74bae3c",
-      "firm": "Hugging Face",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Hugging Face Blog",
-      "sourceId": "huggingface-blog-rss",
-      "contentType": "article",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
       "id": "amd-429a7b7bab07",
@@ -20792,6 +21094,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T13:48:45.680Z"
+    },
+    {
+      "id": "google-79708618d872",
+      "contentHash": "f9cb6295cd7ce9d70500452abf46df753d5164eba06f43845502718c4b7544e4",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "publishedAt": null,
+      "summary": "December 23, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-23T23:06:29.583Z"
     },
     {
       "id": "google-649ed6d0718f",

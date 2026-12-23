@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-23T14:07:08.314Z",
+  "generatedAt": "2026-12-23T23:06:29.596Z",
   "summary": {
-    "totalItems": 1033,
-    "aiRelatedCount": 862,
+    "totalItems": 1049,
+    "aiRelatedCount": 876,
     "byFirm": {
-      "Data Center Dynamics": 146,
+      "AWS": 83,
+      "Morgan Stanley": 40,
+      "Data Center Dynamics": 153,
+      "Utility Dive": 33,
+      "Databricks": 58,
       "Equinix": 17,
       "Andreessen Horowitz": 22,
       "Apollo Global": 24,
-      "AWS": 81,
-      "Morgan Stanley": 39,
-      "OpenAI": 57,
-      "Utility Dive": 30,
+      "OpenAI": 58,
       "GitHub": 23,
       "Google DeepMind": 23,
       "Goldman Sachs": 19,
@@ -20,7 +21,6 @@
       "AMD": 42,
       "Constellation Energy": 4,
       "Meta": 53,
-      "Databricks": 57,
       "Hugging Face": 43,
       "Google Cloud": 85,
       "J.P. Morgan": 9,
@@ -42,14 +42,14 @@
       "Intel": 2,
       "Oaktree Capital": 1,
       "Blue Owl Capital": 3,
-      "Google": 21,
+      "Google": 22,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 342,
+      "Datacenters": 350,
       "Chip Development": 214,
-      "Compute": 338,
-      "Power": 213
+      "Compute": 340,
+      "Power": 223
     }
   },
   "sourceStatus": [
@@ -90,7 +90,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "ms-ideas-html",
@@ -99,11 +99,11 @@
       "type": "html",
       "url": "https://www.morganstanley.com/ideas",
       "officialPageUrl": "https://www.morganstanley.com/ideas",
-      "status": "ok",
-      "itemCount": 1,
+      "status": "empty",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 0
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 1
     },
     {
       "id": "blackrock-weekly-html",
@@ -571,7 +571,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "aws-ml-rss",
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 66
+      "retainedCount": 68
     },
     {
       "id": "meta-engineering-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 126
+      "retainedCount": 133
     },
     {
       "id": "utility-dive-rss",
@@ -766,7 +766,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 20
+      "retainedCount": 23
     },
     {
       "id": "openai-news-rss",
@@ -779,7 +779,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 45
+      "retainedCount": 46
     },
     {
       "id": "deepmind-blog-rss",
@@ -818,7 +818,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 47
+      "retainedCount": 48
     },
     {
       "id": "github-blog-rss",

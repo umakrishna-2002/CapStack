@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-22T23:14:15.881Z",
+  "generatedAt": "2026-12-23T14:07:08.314Z",
   "summary": {
-    "totalItems": 1022,
-    "aiRelatedCount": 851,
+    "totalItems": 1033,
+    "aiRelatedCount": 862,
     "byFirm": {
-      "AWS": 80,
+      "Data Center Dynamics": 146,
+      "Equinix": 17,
+      "Andreessen Horowitz": 22,
+      "Apollo Global": 24,
+      "AWS": 81,
       "Morgan Stanley": 39,
       "OpenAI": 57,
       "Utility Dive": 30,
-      "Data Center Dynamics": 139,
       "GitHub": 23,
       "Google DeepMind": 23,
-      "Equinix": 16,
-      "Andreessen Horowitz": 21,
       "Goldman Sachs": 19,
       "Blackstone": 10,
-      "Apollo Global": 23,
       "Brookfield": 10,
       "AMD": 42,
       "Constellation Energy": 4,
@@ -24,8 +24,8 @@
       "Hugging Face": 43,
       "Google Cloud": 85,
       "J.P. Morgan": 9,
+      "Microsoft Azure": 17,
       "Salesforce": 28,
-      "Microsoft Azure": 16,
       "NVIDIA": 50,
       "Arm": 3,
       "BlackRock": 13,
@@ -38,7 +38,7 @@
       "Digital Realty": 8,
       "Marvell Technology": 6,
       "Palantir": 4,
-      "Vertiv": 6,
+      "Vertiv": 5,
       "Intel": 2,
       "Oaktree Capital": 1,
       "Blue Owl Capital": 3,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 333,
-      "Chip Development": 212,
+      "Datacenters": 342,
+      "Chip Development": 214,
       "Compute": 338,
-      "Power": 207
+      "Power": 213
     }
   },
   "sourceStatus": [
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "nvidia-blog-rss",
@@ -451,10 +451,10 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 10,
+      "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 22
+      "retainedCount": 23
     },
     {
       "id": "broadcom-ir-rss",
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 65
+      "retainedCount": 66
     },
     {
       "id": "meta-engineering-rss",
@@ -649,7 +649,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "google-cloud-rss",
@@ -701,7 +701,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 119
+      "retainedCount": 126
     },
     {
       "id": "utility-dive-rss",
@@ -874,6 +874,230 @@
     }
   ],
   "items": [
+    {
+      "id": "data-center-dynamics-c5a1109ef1cf",
+      "contentHash": "2715dcf3a1a1db05362c194bd4d855b1d76cc7909dfd1ead6874555baf15b87b",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
+      "publishedAt": "2026-12-23T13:14:29.000Z",
+      "summary": "Will spend up to $6.1bn on the project",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
+    {
+      "id": "equinix-de5df2fcea42",
+      "contentHash": "36eb9bcdc523061d57f90f50fbfbbc8c45b3ec01eedf66aeead6069fc6fa329c",
+      "firm": "Equinix",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Equinix InterConnections",
+      "sourceId": "equinix-blog-rss",
+      "contentType": "article",
+      "title": "What’s Next for Digital Infrastructure in 2027?",
+      "url": "https://blog.equinix.com/blog/2026/12/23/whats-next-for-digital-infrastructure-in-2027/",
+      "publishedAt": "2026-12-23T12:55:24.000Z",
+      "summary": "2026 has been a year of change, challenges and growth for the digital infrastructure industry. For me, it was the first full year as Chief…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
+    {
+      "id": "data-center-dynamics-a7eed002a1ad",
+      "contentHash": "494b2908158eabe59644d67e21a0968332cb10b88a1d52f94328c734f8a49341",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+      "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
+      "publishedAt": "2026-12-23T12:22:49.000Z",
+      "summary": "First phase of the project will have a capacity of 135MW",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
+    {
+      "id": "data-center-dynamics-3fff61c45712",
+      "contentHash": "cda9a74940cc74a844841cf5d5152f7490fbbf6aa2c87954b5455b2308a6655d",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "eBay plans 24.9MW data center in Carson City, Nevada",
+      "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
+      "publishedAt": "2026-12-23T12:17:29.000Z",
+      "summary": "First data center outside of Utah",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
+    {
+      "id": "data-center-dynamics-33dad4b4b0df",
+      "contentHash": "6093e74a2ab24f589ed18e6cddd31a2142a53c7f3d31c1ecc975c6d0083cc828",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+      "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
+      "publishedAt": "2026-12-23T12:14:55.000Z",
+      "summary": "Unveils new strategy to meet surging demand",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
+    {
+      "id": "data-center-dynamics-f779cc645d24",
+      "contentHash": "da3f2fcca41b9070b6988fd883141fced8a21c9cf8215a31bc3e8f801455659e",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
+      "publishedAt": "2026-12-23T12:07:43.000Z",
+      "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
+    {
+      "id": "andreessen-horowitz-484ec81d6122",
+      "contentHash": "e2b2680306e6fbbea072a9ac0936e7740dbe3f1dc30572573623a32cd7df141d",
+      "firm": "Andreessen Horowitz",
+      "firmType": "Venture Capital",
+      "category": "financial",
+      "series": "The a16z Show",
+      "sourceId": "a16z-show-rss",
+      "contentType": "podcast",
+      "title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
+      "url": "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "summary": "For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse” in Snow Crash three decades earlier and was then building Lamina1, a blockchain project designed around creators. Neal discusses what a metaverse actually requires, the roles of gaming and AR/VR, interoperability, incentives, AI, and digital…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
+    {
+      "id": "data-center-dynamics-189018c15117",
+      "contentHash": "d7ed45809ab9abec2b3ec2883bb25d9107a141b118d8c1b8d3e8483ce55927dd",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Designing an in-house data destruction space",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/designing-an-in-house-data-destruction-space/",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "summary": "A blueprint for compliant, high-efficiency facility planning",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
+    {
+      "id": "data-center-dynamics-6d2afabccab4",
+      "contentHash": "073ed39fd773b2051c70c24a3345eec41d9d8f29cdc0a6a56129d7c664d7f539",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Sponsored: Building at speed, performing at scale",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/building-at-speed-performing-at-scale/",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "summary": "Rethinking delivery models for lasting reliability",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
+    {
+      "id": "apollo-global-1618ab5db966",
+      "contentHash": "13362fbdf277cea241e67ab44a4862e74a0c2bc0eec2d31afa27f36c1a60345c",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "Long-Duration Assets, Long-Duration Liabilities: A Natural Match",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/long-duration-assets-long-duration-liabilities-a-natural-match",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "The ongoing manufacturing boom is not in T-shirts or socks. Instead, the US is undergoing an industrial renaissance, with the construction of long-duration assets in AI, digital infrastructure, energy and defense that fit well with the long-duration balance sheets of pension and insurance companies, see chart below.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
+    {
+      "id": "aws-f17e382ff588",
+      "contentHash": "9c11f0291e9638a38eb5a1d6577cfb17f82e59421b4d29f12d75852b04dc9a1c",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "publishedAt": "2026-12-22T23:26:22.000Z",
+      "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
+    },
     {
       "id": "aws-7a2da89301f8",
       "contentHash": "3d5e5961b33051f1eb7d64c36b1dab41ea891c3b4cc3b1c82fbb56a05bbee634",
@@ -2084,7 +2308,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "6b147dd0726e2745de77682fd240b858f147e20d99106906607daa2d5303f31d",
+      "contentHash": "5206b0447fba7488fa8ecdf698109189a60e41b5f4ad0702cf05c4cd6af8e583",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2389,6 +2613,27 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-21T15:52:45.353Z"
+    },
+    {
+      "id": "microsoft-azure-c59ab827e83d",
+      "contentHash": "9beaf9c7c6bdeef56500f4e5b4a1a12adb0b308860c665186add0c428356fe83",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T14:07:08.296Z"
     },
     {
       "id": "openai-6ceae81533fa",
@@ -2895,7 +3140,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "dfe25e0c7ad253c578340aa762bbe46ee33315fc80383ffec67b155e43b07c26",
+      "contentHash": "5509bdb4da71158ae5f4806fae1e2b09d00b4b0c839bc895bdd6fddc8b629737",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3158,6 +3403,28 @@
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
       "id": "google-cloud-513eb914b1c5",
       "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
       "firm": "Google Cloud",
@@ -3215,28 +3482,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
-    },
-    {
-      "id": "google-cloud-a3af6bbb8928",
-      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
@@ -4236,26 +4481,6 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
-      "id": "amd-429a7b7bab07",
-      "contentHash": "614056d3b0a72735de9482abcd62f05794ae94f630884d7ba19abc84c2ad9bff",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "NexTron on AMD Instinct GPU",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/nextron-on-amd-instinct-gpu.html",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "NexTron brings up to 7.08x faster training on AMD Instinct™ GPUs versus Megatron, demonstrating how software can transform AI training performance.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
-    },
-    {
       "id": "openai-d7fded26de8a",
       "contentHash": "e36d6a57d2fdfe380bc2d6670d3f04fcc1491f496edce525657b4f735744f8b6",
       "firm": "OpenAI",
@@ -4292,6 +4517,26 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
+      "id": "amd-429a7b7bab07",
+      "contentHash": "614056d3b0a72735de9482abcd62f05794ae94f630884d7ba19abc84c2ad9bff",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "NexTron on AMD Instinct GPU",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/nextron-on-amd-instinct-gpu.html",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "NexTron brings up to 7.08x faster training on AMD Instinct™ GPUs versus Megatron, demonstrating how software can transform AI training performance.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
@@ -20547,27 +20792,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
-      "id": "vertiv-2082f7e1865a",
-      "contentHash": "30d27d2f776c595b6cc30abe82b34b768aa9ebc3afba57776b228ad2712ce233",
-      "firm": "Vertiv",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "SEC Filings (VRT 8-K)",
-      "sourceId": "vertiv-sec-edgar",
-      "contentType": "filing",
-      "title": "Vertiv Holdings Co (VRT) Form 8-K — 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026063311/vrt-20260924.htm",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Vertiv Holdings Co on 2026-09-24. Accession: 0001628280-26-063311.",
-      "summarySource": "sec_json",
-      "aiLayers": [
-        "Datacenters",
-        "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-649ed6d0718f",

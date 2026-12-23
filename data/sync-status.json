@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-22T23:14:15.881Z",
+  "generatedAt": "2026-12-23T14:07:08.314Z",
   "summary": {
-    "totalItems": 1022,
-    "aiRelatedCount": 851,
+    "totalItems": 1033,
+    "aiRelatedCount": 862,
     "byFirm": {
-      "AWS": 80,
+      "Data Center Dynamics": 146,
+      "Equinix": 17,
+      "Andreessen Horowitz": 22,
+      "Apollo Global": 24,
+      "AWS": 81,
       "Morgan Stanley": 39,
       "OpenAI": 57,
       "Utility Dive": 30,
-      "Data Center Dynamics": 139,
       "GitHub": 23,
       "Google DeepMind": 23,
-      "Equinix": 16,
-      "Andreessen Horowitz": 21,
       "Goldman Sachs": 19,
       "Blackstone": 10,
-      "Apollo Global": 23,
       "Brookfield": 10,
       "AMD": 42,
       "Constellation Energy": 4,
@@ -24,8 +24,8 @@
       "Hugging Face": 43,
       "Google Cloud": 85,
       "J.P. Morgan": 9,
+      "Microsoft Azure": 17,
       "Salesforce": 28,
-      "Microsoft Azure": 16,
       "NVIDIA": 50,
       "Arm": 3,
       "BlackRock": 13,
@@ -38,7 +38,7 @@
       "Digital Realty": 8,
       "Marvell Technology": 6,
       "Palantir": 4,
-      "Vertiv": 6,
+      "Vertiv": 5,
       "Intel": 2,
       "Oaktree Capital": 1,
       "Blue Owl Capital": 3,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 333,
-      "Chip Development": 212,
+      "Datacenters": 342,
+      "Chip Development": 214,
       "Compute": 338,
-      "Power": 207
+      "Power": 213
     }
   },
   "sourceStatus": [
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "nvidia-blog-rss",
@@ -451,10 +451,10 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 10,
+      "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 22
+      "retainedCount": 23
     },
     {
       "id": "broadcom-ir-rss",
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 65
+      "retainedCount": 66
     },
     {
       "id": "meta-engineering-rss",
@@ -649,7 +649,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "google-cloud-rss",
@@ -701,7 +701,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 119
+      "retainedCount": 126
     },
     {
       "id": "utility-dive-rss",

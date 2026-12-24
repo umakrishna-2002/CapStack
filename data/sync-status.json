@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-23T23:06:29.596Z",
+  "generatedAt": "2026-12-24T14:10:33.376Z",
   "summary": {
-    "totalItems": 1049,
-    "aiRelatedCount": 876,
+    "totalItems": 1060,
+    "aiRelatedCount": 886,
     "byFirm": {
-      "AWS": 83,
-      "Morgan Stanley": 40,
-      "Data Center Dynamics": 153,
+      "Morgan Stanley": 41,
+      "Andreessen Horowitz": 23,
+      "Data Center Dynamics": 159,
+      "AWS": 85,
+      "Apollo Global": 25,
       "Utility Dive": 33,
       "Databricks": 58,
       "Equinix": 17,
-      "Andreessen Horowitz": 22,
-      "Apollo Global": 24,
-      "OpenAI": 58,
+      "OpenAI": 59,
       "GitHub": 23,
       "Google DeepMind": 23,
       "Goldman Sachs": 19,
@@ -28,7 +28,7 @@
       "Salesforce": 28,
       "NVIDIA": 50,
       "Arm": 3,
-      "BlackRock": 13,
+      "BlackRock": 12,
       "Micron Technology": 10,
       "Broadcom": 11,
       "Sequoia Capital": 21,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 350,
-      "Chip Development": 214,
-      "Compute": 340,
-      "Power": 223
+      "Datacenters": 356,
+      "Chip Development": 215,
+      "Compute": 343,
+      "Power": 230
     }
   },
   "sourceStatus": [
@@ -90,7 +90,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 15
     },
     {
       "id": "ms-ideas-html",
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "nvidia-blog-rss",
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 68
+      "retainedCount": 70
     },
     {
       "id": "meta-engineering-rss",
@@ -606,11 +606,11 @@
       "type": "rss",
       "url": "https://about.fb.com/news/feed/",
       "officialPageUrl": "https://about.fb.com/news/",
-      "status": "ok",
-      "itemCount": 10,
+      "status": "error",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 19
+      "error": "fetch failed",
+      "retainedCount": 29
     },
     {
       "id": "meta-sec-edgar",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 133
+      "retainedCount": 139
     },
     {
       "id": "utility-dive-rss",
@@ -779,7 +779,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 46
+      "retainedCount": 47
     },
     {
       "id": "deepmind-blog-rss",

@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-23T23:06:29.596Z",
+  "generatedAt": "2026-12-24T14:10:33.376Z",
   "summary": {
-    "totalItems": 1049,
-    "aiRelatedCount": 876,
+    "totalItems": 1060,
+    "aiRelatedCount": 886,
     "byFirm": {
-      "AWS": 83,
-      "Morgan Stanley": 40,
-      "Data Center Dynamics": 153,
+      "Morgan Stanley": 41,
+      "Andreessen Horowitz": 23,
+      "Data Center Dynamics": 159,
+      "AWS": 85,
+      "Apollo Global": 25,
       "Utility Dive": 33,
       "Databricks": 58,
       "Equinix": 17,
-      "Andreessen Horowitz": 22,
-      "Apollo Global": 24,
-      "OpenAI": 58,
+      "OpenAI": 59,
       "GitHub": 23,
       "Google DeepMind": 23,
       "Goldman Sachs": 19,
@@ -28,7 +28,7 @@
       "Salesforce": 28,
       "NVIDIA": 50,
       "Arm": 3,
-      "BlackRock": 13,
+      "BlackRock": 12,
       "Micron Technology": 10,
       "Broadcom": 11,
       "Sequoia Capital": 21,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 350,
-      "Chip Development": 214,
-      "Compute": 340,
-      "Power": 223
+      "Datacenters": 356,
+      "Chip Development": 215,
+      "Compute": 343,
+      "Power": 230
     }
   },
   "sourceStatus": [
@@ -90,7 +90,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 15
     },
     {
       "id": "ms-ideas-html",
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "nvidia-blog-rss",
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 68
+      "retainedCount": 70
     },
     {
       "id": "meta-engineering-rss",
@@ -606,11 +606,11 @@
       "type": "rss",
       "url": "https://about.fb.com/news/feed/",
       "officialPageUrl": "https://about.fb.com/news/",
-      "status": "ok",
-      "itemCount": 10,
+      "status": "error",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 19
+      "error": "fetch failed",
+      "retainedCount": 29
     },
     {
       "id": "meta-sec-edgar",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 133
+      "retainedCount": 139
     },
     {
       "id": "utility-dive-rss",
@@ -779,7 +779,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 46
+      "retainedCount": 47
     },
     {
       "id": "deepmind-blog-rss",
@@ -875,6 +875,232 @@
   ],
   "items": [
     {
+      "id": "morgan-stanley-5f24fec3428e",
+      "contentHash": "ddc87f593dfb1f0de11d04bbe73962edcf080954e6467f2a65b069709364adf3",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Special Encore: 2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/d23020ee-2771-4ee7-b7b3-7bf95948c62c.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-24T14:00:00.000Z",
+      "summary": "Original Release Date: November 17, 2026 In Part Two of their Outlook conversation, Global Chief Economist Seth Carpenter and Global Cross-Asset Strategist Serena Tang discuss the 2027 investment outlook, including where the call could be wrong and how the U.S. midterm elections factor in.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
+    },
+    {
+      "id": "andreessen-horowitz-164be0de9608",
+      "contentHash": "afedf4625cc334c98b6fa4918912203059f2667438ca5b017c1df008c42bb4bc",
+      "firm": "Andreessen Horowitz",
+      "firmType": "Venture Capital",
+      "category": "financial",
+      "series": "The a16z Show",
+      "sourceId": "a16z-show-rss",
+      "contentType": "podcast",
+      "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+      "url": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "summary": "What did it take to turn a university browser project into the basis for a startup? Marc Andreessen joins investor Mike Maples Jr. on Starting Greatness to tell the story in his own words, from working on Mosaic at the University of Illinois to co-founding Netscape. Marc takes Mike through the early days of the web browser, what it was like to build for a m…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
+    },
+    {
+      "id": "data-center-dynamics-8c9a15b6ff71",
+      "contentHash": "162d520a576753c01a1af744c53d4b56269d1bb0cc4aa64755e5e53d09e400a4",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+      "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
+      "publishedAt": "2026-12-24T10:57:00.000Z",
+      "summary": "Company continues string of compute deals since Latitude acquisition",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
+    },
+    {
+      "id": "data-center-dynamics-090d8be49f70",
+      "contentHash": "531199fb063d1897af4c10c1d68b6b29e93cd0bdcf970bdd3b2d30fb08b81876",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Megaspeed to face criminal charges in Singapore - report",
+      "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
+      "publishedAt": "2026-12-24T10:51:00.000Z",
+      "summary": "Firm has been linked to illegal supply of Nvidia GPUs to China",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
+    },
+    {
+      "id": "data-center-dynamics-d6d82b9c3582",
+      "contentHash": "95eabf675e1486aafc5895d4443d68792a29a9d8ca2bd1973f89f2a3f3cc0066",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+      "url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
+      "publishedAt": "2026-12-24T10:47:00.000Z",
+      "summary": "Japanese memory chip firm sets out to protect satellites from irradiation, a barely-understood problem no one wants to talk about",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
+    },
+    {
+      "id": "data-center-dynamics-176c0cde77c1",
+      "contentHash": "eaf501056772997d4f63a650afb0ed83171008c0587cd4faf7e9587be6fc7972",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Out now: The End of Year Supplement 2026",
+      "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/",
+      "publishedAt": "2026-12-24T10:41:00.000Z",
+      "summary": "Reflecting on a tumultuous 12 months for the data center sector",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
+    },
+    {
+      "id": "data-center-dynamics-c109c2c91d43",
+      "contentHash": "ef8c8ee21e9c92c6deab51e07651579556aa8e699d6c5c04f7106b402a3a23f6",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+      "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+      "publishedAt": "2026-12-24T09:23:00.000Z",
+      "summary": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
+    },
+    {
+      "id": "data-center-dynamics-44f618227317",
+      "contentHash": "1b3692d25f670c2daf25bee3b980540f623112a0a91ce147af94d2d03d6869dd",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Sponsored: Data center safety: AI infrastructure risks",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/data-center-safety-ai-infrastructure-risks/",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "summary": "Explore how interconnected electrical, cooling, fire and cybersecurity risks are reshaping AI data center safety",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
+    },
+    {
+      "id": "aws-0b21680a63e6",
+      "contentHash": "316f98817ad3a3ade73bb45d7efe70343ba5d3701e82361f0d601ef46cb715a0",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-24T01:38:04.000Z",
+      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
+    },
+    {
+      "id": "apollo-global-d1c4ff4f9695",
+      "contentHash": "5b158df8465a67c19ef811f2a4942e95b11769db20f6ba8b6ce21b58ddff1e6e",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "European Power Demand: Strongest Underlying Growth in Over 15 Years",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/european-power-demand-strongest-underlying-growth-in-over-15-years",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "Between 2010 and 2025, EU power demand fell by around 6% as a result of de-industrialization, efficiency gains and the energy crisis after the invasion of Ukraine.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
+    },
+    {
+      "id": "aws-4e6da742de65",
+      "contentHash": "22f5ff42efefd8c4238ab2c27f59e0990af685d8ef1f2bd0209687a0962b868c",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "publishedAt": "2026-12-23T23:54:25.000Z",
+      "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
+    },
+    {
       "id": "aws-8c7c364c3a59",
       "contentHash": "d91a424a10eebef3d8d9da9507c3efda03ec9b2764c78deb1b079b06cdb2ca5a",
       "firm": "AWS",
@@ -921,7 +1147,7 @@
       "contentType": "article",
       "title": "The 100-hour threshold",
       "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
-      "publishedAt": "2026-12-23T16:42:25.000Z",
+      "publishedAt": "2026-12-23T16:42:00.000Z",
       "summary": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
       "summarySource": "rss",
       "aiLayers": [
@@ -1381,6 +1607,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-23T23:06:29.583Z"
+    },
+    {
+      "id": "openai-212bb1a5f5ef",
+      "contentHash": "09437f83f29b75fa7eab2fd004283d4e16d7d0f0497d060345aca52fed176764",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:10:33.362Z"
     },
     {
       "id": "aws-f17e382ff588",
@@ -2610,7 +2856,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "1aec3806c51398ac61a43c18aeb4acbfe83f591f09bb846b2272ff3df24b90e0",
+      "contentHash": "8ca5c941338685fbc804b34232458b1e5feef4f109ea724fe1ff6cea0d1b8a98",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3225,26 +3471,6 @@
       "firstSeenAt": "2026-12-22T00:44:08.717Z"
     },
     {
-      "id": "openai-ff286419ab47",
-      "contentHash": "71ce11c5a250b3be53cfdcb3224d56a60f6d3ef354c278da666cb3d4260ff3dc",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T00:44:08.717Z"
-    },
-    {
       "id": "openai-edca9596d239",
       "contentHash": "c8bb23618a5f5e9df65419e3c83d6fc27f4f9d858ae66c5a30c733bcb782b271",
       "firm": "OpenAI",
@@ -3263,6 +3489,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T14:26:11.725Z"
+    },
+    {
+      "id": "openai-ff286419ab47",
+      "contentHash": "71ce11c5a250b3be53cfdcb3224d56a60f6d3ef354c278da666cb3d4260ff3dc",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:44:08.717Z"
     },
     {
       "id": "andreessen-horowitz-dc1a927361d4",
@@ -3442,7 +3688,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "bc1df93fcfe32d65c7f30c9397ee43b918e5123f30b49fc74bfadecaffff6562",
+      "contentHash": "b5ada61089ca642498acccf3e2617c1b183eb548e17f25822e741c8821e4876e",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3705,28 +3951,6 @@
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
-      "id": "google-cloud-a3af6bbb8928",
-      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
-    },
-    {
       "id": "google-cloud-513eb914b1c5",
       "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
       "firm": "Google Cloud",
@@ -3784,6 +4008,28 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
@@ -9800,26 +10046,6 @@
       "firstSeenAt": "2026-12-15T02:12:26.877Z"
     },
     {
-      "id": "apollo-global-a4bde6c19cb2",
-      "contentHash": "558587a1832187d2c08e47b8dc3011e25c075d666d371f84a0268e7c834a6924",
-      "firm": "Apollo Global",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "The Daily Spark",
-      "sourceId": "apollo-daily-spark-html",
-      "contentType": "briefing",
-      "title": "Europe’s Growing Exposure to US AI Returns",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/europes-growing-exposure-to-us-ai-returns",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "European investors are now funding the US AI buildout through both credit and equities. Net inflows from Europe into US corporate bonds have climbed to about $240 billion over the past year, overtaking Treasuries, while European inflows into US equities ($300 billion) remain among the highest since 1991.The link to AI is visible in issuance: US hyperscalers…",
-      "summarySource": "html",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
       "id": "amd-f6993bcdf2bb",
       "contentHash": "718c73a750d583ce89ad8902b037fb020a0b4a86290b9b6ba8fd841ea601e5ec",
       "firm": "AMD",
@@ -9859,6 +10085,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "apollo-global-a4bde6c19cb2",
+      "contentHash": "558587a1832187d2c08e47b8dc3011e25c075d666d371f84a0268e7c834a6924",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "Europe’s Growing Exposure to US AI Returns",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/europes-growing-exposure-to-us-ai-returns",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "European investors are now funding the US AI buildout through both credit and equities. Net inflows from Europe into US corporate bonds have climbed to about $240 billion over the past year, overtaking Treasuries, while European inflows into US equities ($300 billion) remain among the highest since 1991.The link to AI is visible in issuance: US hyperscalers…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
       "id": "openai-95b956cb41be",
@@ -21070,29 +21316,6 @@
       "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
-      "id": "blackrock-4a6b0f5bf66d",
-      "contentHash": "bcf44829bd4ab5b6d97f9aa25c2bd5be6dc776700bc547c7c2e41ad04b636622",
-      "firm": "BlackRock",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "The Bid (Podcast)",
-      "sourceId": "blackrock-the-bid-rss",
-      "contentType": "podcast",
-      "title": "272: Space, The Final Investing Frontier - How AI and Technology Are Expanding the Economy",
-      "url": "https://rss.art19.com/episodes/e5d5e77e-ca3c-4f28-a65f-44c79fe8dabc.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-      "publishedAt": "2026-09-25T04:00:00.000Z",
-      "summary": "The space economy is becoming more connected to everyday economic activity, from satellite communications and navigation to weather forecasting, defense and data. Falling launch costs, advances in satellite technology and rising demand for AI infrastructure are broadening the conversation around what space could enable. In this episode of The Bid, host Osca…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute",
-        "Power"
-      ],
-      "isAiRelated": true,
       "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T14:10:33.376Z",
+  "generatedAt": "2026-12-24T23:00:42.395Z",
   "summary": {
-    "totalItems": 1060,
-    "aiRelatedCount": 886,
+    "totalItems": 1062,
+    "aiRelatedCount": 888,
     "byFirm": {
+      "Data Center Dynamics": 160,
+      "Utility Dive": 34,
       "Morgan Stanley": 41,
       "Andreessen Horowitz": 23,
-      "Data Center Dynamics": 159,
       "AWS": 85,
       "Apollo Global": 25,
-      "Utility Dive": 33,
       "Databricks": 58,
       "Equinix": 17,
       "OpenAI": 59,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 356,
+      "Datacenters": 357,
       "Chip Development": 215,
       "Compute": 343,
-      "Power": 230
+      "Power": 232
     }
   },
   "sourceStatus": [
@@ -606,11 +606,11 @@
       "type": "rss",
       "url": "https://about.fb.com/news/feed/",
       "officialPageUrl": "https://about.fb.com/news/",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 29
+      "error": null,
+      "retainedCount": 19
     },
     {
       "id": "meta-sec-edgar",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 139
+      "retainedCount": 140
     },
     {
       "id": "utility-dive-rss",
@@ -766,7 +766,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 23
+      "retainedCount": 24
     },
     {
       "id": "openai-news-rss",

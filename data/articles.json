@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T14:10:33.376Z",
+  "generatedAt": "2026-12-24T23:00:42.395Z",
   "summary": {
-    "totalItems": 1060,
-    "aiRelatedCount": 886,
+    "totalItems": 1062,
+    "aiRelatedCount": 888,
     "byFirm": {
+      "Data Center Dynamics": 160,
+      "Utility Dive": 34,
       "Morgan Stanley": 41,
       "Andreessen Horowitz": 23,
-      "Data Center Dynamics": 159,
       "AWS": 85,
       "Apollo Global": 25,
-      "Utility Dive": 33,
       "Databricks": 58,
       "Equinix": 17,
       "OpenAI": 59,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 356,
+      "Datacenters": 357,
       "Chip Development": 215,
       "Compute": 343,
-      "Power": 230
+      "Power": 232
     }
   },
   "sourceStatus": [
@@ -606,11 +606,11 @@
       "type": "rss",
       "url": "https://about.fb.com/news/feed/",
       "officialPageUrl": "https://about.fb.com/news/",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 29
+      "error": null,
+      "retainedCount": 19
     },
     {
       "id": "meta-sec-edgar",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 139
+      "retainedCount": 140
     },
     {
       "id": "utility-dive-rss",
@@ -766,7 +766,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 23
+      "retainedCount": 24
     },
     {
       "id": "openai-news-rss",
@@ -874,6 +874,47 @@
     }
   ],
   "items": [
+    {
+      "id": "data-center-dynamics-f725fb32bd5f",
+      "contentHash": "4b42535b7f5cf36ebdd8e8f834799a4ac8c058371ffbe6cf928b0518d5b3be4d",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Maroc Telecom to merge Moov Africa and Celtiis in Benin",
+      "url": "https://www.datacenterdynamics.com/en/news/maroc-telecom-to-merge-moov-africa-and-celtiis-in-benin/",
+      "publishedAt": "2026-12-24T15:17:12.000Z",
+      "summary": "As part of an agreement with Beninese government",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T23:00:42.383Z"
+    },
+    {
+      "id": "utility-dive-9cc9e1638011",
+      "contentHash": "3ff6f74fa73d5f173e8045b98521511332331e66450ba2e4b1394e7eea73b822",
+      "firm": "Utility Dive",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Utility Dive Grid & Power",
+      "sourceId": "utility-dive-rss",
+      "contentType": "article",
+      "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+      "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+      "publishedAt": "2026-12-24T14:52:44.000Z",
+      "summary": "One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T23:00:42.383Z"
+    },
     {
       "id": "morgan-stanley-5f24fec3428e",
       "contentHash": "ddc87f593dfb1f0de11d04bbe73962edcf080954e6467f2a65b069709364adf3",
@@ -2856,7 +2897,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "8ca5c941338685fbc804b34232458b1e5feef4f109ea724fe1ff6cea0d1b8a98",
+      "contentHash": "58e990bcc73fd2264474ffe27c3b5aff1d5ddf7635da53ee21356884a2952cfa",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3688,7 +3729,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "b5ada61089ca642498acccf3e2617c1b183eb548e17f25822e741c8821e4876e",
+      "contentHash": "b230341b5da0db0a605f45e12e78dc5fe2da562fd0f57e71383251996bdb3a74",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",

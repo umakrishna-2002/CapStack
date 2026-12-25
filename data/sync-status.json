@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T23:00:42.395Z",
+  "generatedAt": "2026-12-25T14:07:46.890Z",
   "summary": {
-    "totalItems": 1062,
+    "totalItems": 1063,
     "aiRelatedCount": 888,
     "byFirm": {
+      "Andreessen Horowitz": 24,
       "Data Center Dynamics": 160,
       "Utility Dive": 34,
       "Morgan Stanley": 41,
-      "Andreessen Horowitz": 23,
       "AWS": 85,
       "Apollo Global": 25,
       "Databricks": 58,
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "nvidia-blog-rss",

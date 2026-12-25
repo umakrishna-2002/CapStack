@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T23:00:42.395Z",
+  "generatedAt": "2026-12-25T14:07:46.890Z",
   "summary": {
-    "totalItems": 1062,
+    "totalItems": 1063,
     "aiRelatedCount": 888,
     "byFirm": {
+      "Andreessen Horowitz": 24,
       "Data Center Dynamics": 160,
       "Utility Dive": 34,
       "Morgan Stanley": 41,
-      "Andreessen Horowitz": 23,
       "AWS": 85,
       "Apollo Global": 25,
       "Databricks": 58,
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "nvidia-blog-rss",
@@ -874,6 +874,24 @@
     }
   ],
   "items": [
+    {
+      "id": "andreessen-horowitz-7d0e51115750",
+      "contentHash": "fc6fbb929e090cfedf8f204e1ddbbd9604df13fc9333a701888daffbc99d170d",
+      "firm": "Andreessen Horowitz",
+      "firmType": "Venture Capital",
+      "category": "financial",
+      "series": "The a16z Show",
+      "sourceId": "a16z-show-rss",
+      "contentType": "podcast",
+      "title": "REPLAY: Inside Apple Software Design [2019]",
+      "url": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "summary": "How do you make typing on glass feel natural? Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple developed software under Steve Jobs. Ken takes us from the early days of building Safari to the first iPhone, describing how teams were organized, what it was like to demo fo…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-25T14:07:46.870Z"
+    },
     {
       "id": "data-center-dynamics-f725fb32bd5f",
       "contentHash": "4b42535b7f5cf36ebdd8e8f834799a4ac8c058371ffbe6cf928b0518d5b3be4d",
@@ -2897,7 +2915,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "58e990bcc73fd2264474ffe27c3b5aff1d5ddf7635da53ee21356884a2952cfa",
+      "contentHash": "2dc5e606e22d362ff957cd296f605846bb0bb9a77144e0d9b922d38c0cda574f",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3729,7 +3747,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "b230341b5da0db0a605f45e12e78dc5fe2da562fd0f57e71383251996bdb3a74",
+      "contentHash": "ba684e4f640e503d4b1f4da4d855f20f49b9b63798665d65cf2f0c875ee962c3",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",

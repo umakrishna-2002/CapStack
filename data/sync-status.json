@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:30:27.504Z",
+  "generatedAt": "2026-12-26T21:57:26.350Z",
   "summary": {
     "totalItems": 1064,
     "aiRelatedCount": 888,
@@ -866,11 +866,11 @@
       "type": "sec_json",
       "url": "https://data.sec.gov/submissions/CIK0001321655.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001321655",
-      "status": "ok",
-      "itemCount": 10,
+      "status": "error",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 0
+      "error": "fetch failed",
+      "retainedCount": 2
     }
   ]
 }

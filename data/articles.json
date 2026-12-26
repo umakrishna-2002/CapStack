@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-25T23:00:49.621Z",
+  "generatedAt": "2026-12-26T13:30:27.504Z",
   "summary": {
-    "totalItems": 1063,
+    "totalItems": 1064,
     "aiRelatedCount": 888,
     "byFirm": {
+      "Apollo Global": 26,
       "Andreessen Horowitz": 24,
       "Data Center Dynamics": 160,
       "Utility Dive": 34,
       "Morgan Stanley": 41,
       "AWS": 85,
-      "Apollo Global": 25,
       "Databricks": 58,
       "Equinix": 17,
       "OpenAI": 59,
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "apollo-sec-edgar",
@@ -424,11 +424,11 @@
       "type": "rss",
       "url": "https://ir.amd.com/news-events/press-releases/rss",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 10
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 1
     },
     {
       "id": "amd-tech-articles-html",
@@ -463,11 +463,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 11
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 2
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -528,11 +528,11 @@
       "type": "rss",
       "url": "https://investor.marvell.com/news-events/press-releases/rss",
       "officialPageUrl": "https://investor.marvell.com/news-events/press-releases",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 6
+      "status": "ok",
+      "itemCount": 3,
+      "filteredOut": 7,
+      "error": null,
+      "retainedCount": 3
     },
     {
       "id": "intel-ir-rss",
@@ -541,11 +541,11 @@
       "type": "rss",
       "url": "https://www.intc.com/news-events/press-releases/rss",
       "officialPageUrl": "https://www.intc.com/news-events/press-releases",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 2
+      "status": "ok",
+      "itemCount": 3,
+      "filteredOut": 9,
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "microsoft-research-rss",
@@ -874,6 +874,24 @@
     }
   ],
   "items": [
+    {
+      "id": "apollo-global-bff34648467d",
+      "contentHash": "409d977c59602af161e9bda7b2ac9a0063718d9eb7224647f917c4c32d6898c4",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "Consumers Expect Stagflation",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/consumers-expect-stagflation",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "summary": "The New York Fed’s latest survey shows consumers expect both higher unemployment and higher inflation, a stagflation signal that points to upward pressure on rates and downward pressure on the S&P 500, see charts below.",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-26T13:30:27.489Z"
+    },
     {
       "id": "andreessen-horowitz-7d0e51115750",
       "contentHash": "fc6fbb929e090cfedf8f204e1ddbbd9604df13fc9333a701888daffbc99d170d",
@@ -2915,7 +2933,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "75d80a33e6996a13f4526b0c71c6de2a12fdfa02b5a3798fa7aa0001b9b1408e",
+      "contentHash": "b5a392049e89bc067d1c6e5540472ec014c83d4d30c695c127bc7f0cd8c74197",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3747,7 +3765,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "64856a08e9de56ff1db36effddba07940e85377514baf642367844f44922eec9",
+      "contentHash": "c04e674a3aebc1d9854e8ff666553f9121cdf9c2cfbb51ea2bb556614621863f",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -9340,24 +9358,6 @@
       "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
-      "id": "apollo-global-343632080fbd",
-      "contentHash": "1dcb50f8e77f07d9f0a4b771448535ed9896ac480bd95c6745ae6bf1a31701c5",
-      "firm": "Apollo Global",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "The Daily Spark",
-      "sourceId": "apollo-daily-spark-html",
-      "contentType": "briefing",
-      "title": "Key Topics for Investors in 2027",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/key-topics-for-investors-in-2027",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "The two stories most likely to shape markets in 2027 are whether AI investment translates into real productivity gains, and whether the Fed will hold rates higher as that plays out. We cover both, including the upside and downside risks, in our 2027 Outlook. Prefer to watch? Here's the video where we walk through our slide deck and discuss the risks for inv…",
-      "summarySource": "html",
-      "aiLayers": [],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
       "id": "brookfield-d4b1ada987c8",
       "contentHash": "c5a39ba7d6a91ed7cd528d0e0da743dd2a879caa310039f85608e1c95c825cb2",
       "firm": "Brookfield",
@@ -9414,6 +9414,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-15T17:56:22.279Z"
+    },
+    {
+      "id": "apollo-global-343632080fbd",
+      "contentHash": "1dcb50f8e77f07d9f0a4b771448535ed9896ac480bd95c6745ae6bf1a31701c5",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "Key Topics for Investors in 2027",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/key-topics-for-investors-in-2027",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "The two stories most likely to shape markets in 2027 are whether AI investment translates into real productivity gains, and whether the Fed will hold rates higher as that plays out. We cover both, including the upside and downside risks, in our 2027 Outlook. Prefer to watch? Here's the video where we walk through our slide deck and discuss the risks for inv…",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
       "id": "hugging-face-b62fe994aec9",

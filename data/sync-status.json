@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T21:57:26.350Z",
+  "generatedAt": "2026-12-27T13:44:01.028Z",
   "summary": {
     "totalItems": 1064,
-    "aiRelatedCount": 888,
+    "aiRelatedCount": 889,
     "byFirm": {
-      "Apollo Global": 26,
+      "Apollo Global": 27,
       "Andreessen Horowitz": 24,
       "Data Center Dynamics": 160,
       "Utility Dive": 34,
@@ -17,7 +17,7 @@
       "Google DeepMind": 23,
       "Goldman Sachs": 19,
       "Blackstone": 10,
-      "Brookfield": 10,
+      "Brookfield": 9,
       "AMD": 42,
       "Constellation Energy": 4,
       "Meta": 53,
@@ -46,9 +46,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 357,
+      "Datacenters": 358,
       "Chip Development": 215,
-      "Compute": 343,
+      "Compute": 344,
       "Power": 232
     }
   },
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "apollo-sec-edgar",
@@ -866,11 +866,11 @@
       "type": "sec_json",
       "url": "https://data.sec.gov/submissions/CIK0001321655.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001321655",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 2
+      "error": null,
+      "retainedCount": 0
     }
   ]
 }

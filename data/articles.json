@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T21:57:26.350Z",
+  "generatedAt": "2026-12-27T13:44:01.028Z",
   "summary": {
     "totalItems": 1064,
-    "aiRelatedCount": 888,
+    "aiRelatedCount": 889,
     "byFirm": {
-      "Apollo Global": 26,
+      "Apollo Global": 27,
       "Andreessen Horowitz": 24,
       "Data Center Dynamics": 160,
       "Utility Dive": 34,
@@ -17,7 +17,7 @@
       "Google DeepMind": 23,
       "Goldman Sachs": 19,
       "Blackstone": 10,
-      "Brookfield": 10,
+      "Brookfield": 9,
       "AMD": 42,
       "Constellation Energy": 4,
       "Meta": 53,
@@ -46,9 +46,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 357,
+      "Datacenters": 358,
       "Chip Development": 215,
-      "Compute": 343,
+      "Compute": 344,
       "Power": 232
     }
   },
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "apollo-sec-edgar",
@@ -866,14 +866,35 @@
       "type": "sec_json",
       "url": "https://data.sec.gov/submissions/CIK0001321655.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001321655",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 2
+      "error": null,
+      "retainedCount": 0
     }
   ],
   "items": [
+    {
+      "id": "apollo-global-37ea717e4436",
+      "contentHash": "08e6fbc486668f6fcf3bda46f169d39ab97acf884498039d8fba035cf341a0a1",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "summary": "Projections point to a fivefold increase in the cumulative amount of compute delivered, see chart below. Specifically, cumulative compute work delivered by large US AI data centers is projected to rise from 13 million H100e-years in 2026 to 74 million by 2028. Installed capacity is expected to more than triple over the same period, from about 17 million to…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-27T13:44:01.007Z"
+    },
     {
       "id": "apollo-global-bff34648467d",
       "contentHash": "409d977c59602af161e9bda7b2ac9a0063718d9eb7224647f917c4c32d6898c4",
@@ -2909,6 +2930,28 @@
       "firstSeenAt": "2026-12-22T00:44:08.717Z"
     },
     {
+      "id": "google-cloud-68c5b1fe7f9d",
+      "contentHash": "784e2822f5eeb4a394aa6ca3b5628296647dfb4e3a448ff6c1c1d271cacfe4ee",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:44:08.717Z"
+    },
+    {
       "id": "google-cloud-72fe205ea027",
       "contentHash": "fce446f93aeeb00c63336cd4f2875bfb67c674ce709a8457803721576f53ccc9",
       "firm": "Google Cloud",
@@ -2927,28 +2970,6 @@
         "Chip Development",
         "Compute",
         "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T00:44:08.717Z"
-    },
-    {
-      "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "c670607acd115c37e863a5a774a9d225459d1323b1ec5bf9ed1c10be7d1d5028",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T00:44:08.717Z"
@@ -3765,7 +3786,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "004766851da00a8884f0e36783bcaaeb2ab3cfdc039a0ab0a07a932f8c752e35",
+      "contentHash": "e7df3750af1f77eb8b434c3bd1c2d58b610e044625569bf1632638d57affb965",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -8009,26 +8030,6 @@
       "firstSeenAt": "2026-12-16T22:04:56.447Z"
     },
     {
-      "id": "apollo-global-e37cc6d27c49",
-      "contentHash": "fe06b829cb57bdcb84b9ab9e658001015ca5eb921713a6b67e0065a9b64e4333",
-      "firm": "Apollo Global",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "The Daily Spark",
-      "sourceId": "apollo-daily-spark-html",
-      "contentType": "briefing",
-      "title": "2027 Data Center Outlook",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/2027-data-center-outlook",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "With AI currently accounting for more than 1% of GDP growth, the outlook for AI spending has become unusually important for the Fed and markets.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
       "id": "sequoia-capital-162bd6cec723",
       "contentHash": "879f9a2d5de7adf6c4bed95e7bb7293fbf4e7f349db0e898dbf82f36e315925f",
       "firm": "Sequoia Capital",
@@ -8085,6 +8086,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-16T22:04:56.447Z"
+    },
+    {
+      "id": "apollo-global-e37cc6d27c49",
+      "contentHash": "fe06b829cb57bdcb84b9ab9e658001015ca5eb921713a6b67e0065a9b64e4333",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "2027 Data Center Outlook",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/2027-data-center-outlook",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "With AI currently accounting for more than 1% of GDP growth, the outlook for AI spending has become unusually important for the Fed and markets.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
       "id": "openai-888f2f0fb599",
@@ -21376,24 +21397,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "brookfield-1b5791cdd481",
-      "contentHash": "b900d8f8247925d77b13e049ac7a92e33185ed90ec8e7dde81a26eefb2877e76",
-      "firm": "Brookfield",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "SEC Filings (BAM 8-K)",
-      "sourceId": "brookfield-sec-edgar",
-      "contentType": "filing",
-      "title": "Brookfield Asset Management Ltd. (BAM) Form 8-K — FORM 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1937926/000110465926111209/tm2626124d1_8k.htm",
-      "publishedAt": "2026-09-28T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Brookfield Asset Management Ltd. on 2026-09-28. Accession: 0001104659-26-111209.",
-      "summarySource": "sec_json",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
       "id": "google-79708618d872",

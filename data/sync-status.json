@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-27T13:44:01.028Z",
+  "generatedAt": "2026-12-27T22:23:32.055Z",
   "summary": {
     "totalItems": 1064,
     "aiRelatedCount": 889,
     "byFirm": {
+      "Google DeepMind": 24,
       "Apollo Global": 27,
       "Andreessen Horowitz": 24,
       "Data Center Dynamics": 160,
@@ -14,11 +15,10 @@
       "Equinix": 17,
       "OpenAI": 59,
       "GitHub": 23,
-      "Google DeepMind": 23,
       "Goldman Sachs": 19,
       "Blackstone": 10,
       "Brookfield": 9,
-      "AMD": 42,
+      "AMD": 41,
       "Constellation Energy": 4,
       "Meta": 53,
       "Hugging Face": 43,
@@ -47,7 +47,7 @@
     },
     "byAiLayer": {
       "Datacenters": 358,
-      "Chip Development": 215,
+      "Chip Development": 214,
       "Compute": 344,
       "Power": 232
     }
@@ -428,7 +428,7 @@
       "itemCount": 9,
       "filteredOut": 1,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 0
     },
     {
       "id": "amd-tech-articles-html",
@@ -792,7 +792,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 12
     },
     {
       "id": "huggingface-blog-rss",

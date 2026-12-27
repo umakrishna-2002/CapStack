@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-27T13:44:01.028Z",
+  "generatedAt": "2026-12-27T22:23:32.055Z",
   "summary": {
     "totalItems": 1064,
     "aiRelatedCount": 889,
     "byFirm": {
+      "Google DeepMind": 24,
       "Apollo Global": 27,
       "Andreessen Horowitz": 24,
       "Data Center Dynamics": 160,
@@ -14,11 +15,10 @@
       "Equinix": 17,
       "OpenAI": 59,
       "GitHub": 23,
-      "Google DeepMind": 23,
       "Goldman Sachs": 19,
       "Blackstone": 10,
       "Brookfield": 9,
-      "AMD": 42,
+      "AMD": 41,
       "Constellation Energy": 4,
       "Meta": 53,
       "Hugging Face": 43,
@@ -47,7 +47,7 @@
     },
     "byAiLayer": {
       "Datacenters": 358,
-      "Chip Development": 215,
+      "Chip Development": 214,
       "Compute": 344,
       "Power": 232
     }
@@ -428,7 +428,7 @@
       "itemCount": 9,
       "filteredOut": 1,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 0
     },
     {
       "id": "amd-tech-articles-html",
@@ -792,7 +792,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 12
     },
     {
       "id": "huggingface-blog-rss",
@@ -874,6 +874,26 @@
     }
   ],
   "items": [
+    {
+      "id": "google-deepmind-032d6f11ccb5",
+      "contentHash": "e5040aa9fd9db57f4562db62f82626af5eb9a54abba241fe871ff678731c614e",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-27T22:23:32.035Z"
+    },
     {
       "id": "apollo-global-37ea717e4436",
       "contentHash": "08e6fbc486668f6fcf3bda46f169d39ab97acf884498039d8fba035cf341a0a1",
@@ -2930,28 +2950,6 @@
       "firstSeenAt": "2026-12-22T00:44:08.717Z"
     },
     {
-      "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "784e2822f5eeb4a394aa6ca3b5628296647dfb4e3a448ff6c1c1d271cacfe4ee",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T00:44:08.717Z"
-    },
-    {
       "id": "google-cloud-72fe205ea027",
       "contentHash": "fce446f93aeeb00c63336cd4f2875bfb67c674ce709a8457803721576f53ccc9",
       "firm": "Google Cloud",
@@ -2970,6 +2968,28 @@
         "Chip Development",
         "Compute",
         "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:44:08.717Z"
+    },
+    {
+      "id": "google-cloud-68c5b1fe7f9d",
+      "contentHash": "ddff30d51cb034d164e80527dc5c7c86169c62fbba53171ab3e142d5ee612180",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T00:44:08.717Z"
@@ -3786,7 +3806,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "e7df3750af1f77eb8b434c3bd1c2d58b610e044625569bf1632638d57affb965",
+      "contentHash": "b0dbfb0a71dd1776dc8d1ae1cf175e1b2322ff2cab74e46987b1d7f297af5313",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -4026,6 +4046,28 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
       "id": "google-cloud-ed59c6981b2d",
       "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
       "firm": "Google Cloud",
@@ -4047,28 +4089,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
-    },
-    {
-      "id": "google-cloud-a3af6bbb8928",
-      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
       "id": "google-cloud-513eb914b1c5",
@@ -13169,26 +13189,6 @@
       "firstSeenAt": "2026-12-09T03:50:34.591Z"
     },
     {
-      "id": "google-deepmind-9505ae212266",
-      "contentHash": "58adc441b8992b00d72e0aa416f4cfe1de9a12cd9cd88b6736162b38f63935c0",
-      "firm": "Google DeepMind",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Google DeepMind Blog",
-      "sourceId": "deepmind-blog-rss",
-      "contentType": "article",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "publishedAt": "2026-12-08T14:20:38.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-08T18:48:17.667Z"
-    },
-    {
       "id": "google-deepmind-b5d357114136",
       "contentHash": "8ac9d76ee5ed6fa80578dab6405d54e43234ad33308f8e0ebe6869237eb77ec8",
       "firm": "Google DeepMind",
@@ -13207,6 +13207,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
+    },
+    {
+      "id": "google-deepmind-9505ae212266",
+      "contentHash": "58adc441b8992b00d72e0aa416f4cfe1de9a12cd9cd88b6736162b38f63935c0",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
     },
     {
       "id": "marvell-technology-782a49a4da66",
@@ -21373,27 +21393,6 @@
       "aiLayers": [
         "Datacenters",
         "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-fd2958afcc5f",
-      "contentHash": "61eb3b70820b5dbc8c041ce965a88753130b59a26c0d004b78feaac76ae054ef",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Newsroom & Releases",
-      "sourceId": "amd-ir-rss",
-      "contentType": "press",
-      "title": "AMD to Acquire World Labs to Advance the Future of AI Compute",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1299/amd-to-acquire-world-labs-to-advance-the-future-of-ai-compute",
-      "publishedAt": "2026-09-28T20:05:00.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"

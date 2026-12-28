@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-27T22:23:32.055Z",
+  "generatedAt": "2026-12-28T17:00:42.763Z",
   "summary": {
-    "totalItems": 1064,
-    "aiRelatedCount": 889,
+    "totalItems": 1069,
+    "aiRelatedCount": 892,
     "byFirm": {
+      "AWS": 86,
+      "GitHub": 24,
+      "Morgan Stanley": 42,
+      "Data Center Dynamics": 162,
+      "Andreessen Horowitz": 25,
+      "Google Cloud": 86,
+      "Apollo Global": 28,
       "Google DeepMind": 24,
-      "Apollo Global": 27,
-      "Andreessen Horowitz": 24,
-      "Data Center Dynamics": 160,
       "Utility Dive": 34,
-      "Morgan Stanley": 41,
-      "AWS": 85,
       "Databricks": 58,
       "Equinix": 17,
       "OpenAI": 59,
-      "GitHub": 23,
-      "Goldman Sachs": 19,
-      "Blackstone": 10,
+      "Goldman Sachs": 18,
+      "Blackstone": 9,
       "Brookfield": 9,
       "AMD": 41,
       "Constellation Energy": 4,
       "Meta": 53,
       "Hugging Face": 43,
-      "Google Cloud": 85,
       "J.P. Morgan": 9,
       "Microsoft Azure": 17,
       "Salesforce": 28,
@@ -30,7 +30,7 @@
       "Arm": 3,
       "BlackRock": 12,
       "Micron Technology": 10,
-      "Broadcom": 11,
+      "Broadcom": 10,
       "Sequoia Capital": 21,
       "Oracle": 17,
       "Microsoft": 12,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 358,
-      "Chip Development": 214,
+      "Datacenters": 361,
+      "Chip Development": 213,
       "Compute": 344,
-      "Power": 232
+      "Power": 234
     }
   },
   "sourceStatus": [
@@ -90,7 +90,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 15
+      "retainedCount": 16
     },
     {
       "id": "ms-ideas-html",
@@ -259,7 +259,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 0
     },
     {
       "id": "goldman-sec-edgar",
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "nvidia-blog-rss",
@@ -467,7 +467,7 @@
       "itemCount": 9,
       "filteredOut": 1,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 1
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 70
+      "retainedCount": 71
     },
     {
       "id": "meta-engineering-rss",
@@ -662,7 +662,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 73
+      "retainedCount": 74
     },
     {
       "id": "oracle-oci-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 140
+      "retainedCount": 142
     },
     {
       "id": "utility-dive-rss",
@@ -831,7 +831,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "salesforce-news-rss",
@@ -874,6 +874,160 @@
     }
   ],
   "items": [
+    {
+      "id": "aws-948f3ef45844",
+      "contentHash": "b843dfdb697d0be195ea0a07bc3b1cf11cbf308dd9c167b120a777a44d3c1d58",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "publishedAt": "2026-12-28T16:30:45.000Z",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fal…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-28T17:00:42.749Z"
+    },
+    {
+      "id": "github-5cc9483ea98b",
+      "contentHash": "5462460435cfcef8d27588a1b4f7ff3e19161865e61e52669887f0909850c59d",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-28T17:00:42.749Z"
+    },
+    {
+      "id": "morgan-stanley-2934afa46b2b",
+      "contentHash": "7e9bac513079a7581ca6eb0382c8f6b667960ff239de73deff1267cfead50096",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Special Encore: From Market Caution to Conviction",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/1b6c078b-b6f4-4119-848b-74c7687a0fe6.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "Original Release Date: November 30, 2026 After months of uncertainty for investors, our CIO and Chief U.S. Equity Strategist Mike Wilson thinks it's time to shift gears and play offense. Listen to the episode here.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-28T17:00:42.749Z"
+    },
+    {
+      "id": "data-center-dynamics-360847e59b5b",
+      "contentHash": "d788311e1f6a49429de621cf4477773e5e4baadf34f3332241b315669f200820",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+      "publishedAt": "2026-12-28T11:40:31.000Z",
+      "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-28T17:00:42.749Z"
+    },
+    {
+      "id": "andreessen-horowitz-fa680851f23e",
+      "contentHash": "9408c8d543e61b68f15d3ecd74aaa9f7249c86fae651ad29ac37765f95e319b1",
+      "firm": "Andreessen Horowitz",
+      "firmType": "Venture Capital",
+      "category": "financial",
+      "series": "The a16z Show",
+      "sourceId": "a16z-show-rss",
+      "contentType": "podcast",
+      "title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
+      "url": "https://a16z.simplecast.com/episodes/replay-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars-2016-Oyeh0hmU",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "summary": "How did Mellody Hobson find her way into investing? In this conversation from the 2015 a16z Tech Summit, Hobson talks with Ben Horowitz about her path into finance, how she developed as an investor, and how she was reading the markets at the time. The conversation also turns to Star Wars, with Mellody sharing her perspective as George Lucas’s spouse. No spo…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-28T17:00:42.749Z"
+    },
+    {
+      "id": "data-center-dynamics-8effa7f18851",
+      "contentHash": "66fae2ae84aef8a86ed1c6658d69a3bb54c6979653a5f53c4b54ad6ad9015eca",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+      "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+      "publishedAt": "2026-12-28T08:01:07.000Z",
+      "summary": "Yet to be deployed in live grid operations",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-28T17:00:42.749Z"
+    },
+    {
+      "id": "google-cloud-b6bc9855e016",
+      "contentHash": "737648e614f2344b338fa64a22aed077bbfdde05c9250c230554dea7b73086b2",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+      "url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "summary": "Organizations around the world are redefining modern work, security, and productivity with Google Intelligent Endpoints. From safeguarding sensitive data in heavily regulated industries to mobilizing frontline workforces at scale, our enterprise customers and partners are constantly pushing boundaries. Together, we are building solutions and devices that ar…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-28T17:00:42.749Z"
+    },
+    {
+      "id": "apollo-global-f0eff330f808",
+      "contentHash": "07e59b98340e134acc2d69da8321066fc1e43dd46b6aa7f9d63623c5396a45f7",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "Japan's Life Insurers Are Positioning for a Weaker Yen",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/japans-life-insurers-are-positioning-for-a-weaker-yen",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "summary": "Since the Fed started raising interest rates in 2022, hedging dollar exposure back into yen has become significantly more expensive. Japanese life insurers have responded by cutting their FX hedges by a third, covering just 43% of foreign securities today and implicitly positioning for a weaker yen, see chart below.",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-28T17:00:42.749Z"
+    },
     {
       "id": "google-deepmind-032d6f11ccb5",
       "contentHash": "e5040aa9fd9db57f4562db62f82626af5eb9a54abba241fe871ff678731c614e",
@@ -2974,7 +3128,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "ddff30d51cb034d164e80527dc5c7c86169c62fbba53171ab3e142d5ee612180",
+      "contentHash": "a01bb4eaaba869c0704c8d47064f8471c69b04700a8705d00f0a91a3ffe5e024",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3806,7 +3960,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "b0dbfb0a71dd1776dc8d1ae1cf175e1b2322ff2cab74e46987b1d7f297af5313",
+      "contentHash": "14f9054ea4be34b87ec882a50d66e3ea388deea9c0124c4dfbfb5b34934dd37a",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -6716,24 +6870,6 @@
       "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
-      "id": "apollo-global-dc1acb8413e0",
-      "contentHash": "e89c572cf4c0dd573a0c43e2c3b0c4bf9a0880a1e83b605c391d61adf8fcc59a",
-      "firm": "Apollo Global",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "The Daily Spark",
-      "sourceId": "apollo-daily-spark-html",
-      "contentType": "briefing",
-      "title": "Where To Look for Signs of an AI Bubble",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/where-to-look-for-signs-of-an-ai-bubble",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "There are two AI bubble risks playing out in parallel, one in the real economy and one in asset prices.",
-      "summarySource": "html",
-      "aiLayers": [],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
       "id": "hugging-face-6d3f3dd8216a",
       "contentHash": "67ec0fe4cf4e1fe90e6ddeacfbcd03e3c4e162905fb21d9a26b68560add718a6",
       "firm": "Hugging Face",
@@ -6772,6 +6908,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T16:56:05.471Z"
+    },
+    {
+      "id": "apollo-global-dc1acb8413e0",
+      "contentHash": "e89c572cf4c0dd573a0c43e2c3b0c4bf9a0880a1e83b605c391d61adf8fcc59a",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "Where To Look for Signs of an AI Bubble",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/where-to-look-for-signs-of-an-ai-bubble",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "There are two AI bubble risks playing out in parallel, one in the real economy and one in asset prices.",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
       "id": "openai-ebb5bacea9ad",
@@ -21339,65 +21493,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "broadcom-88cc9d164e27",
-      "contentHash": "bd2991e7d958c31742bb2f58eeaa73a1b6eb9f6b894dc6e875bbce4418e9d315",
-      "firm": "Broadcom",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Broadcom AI Infrastructure News",
-      "sourceId": "broadcom-ir-rss",
-      "contentType": "press",
-      "title": "AST Completes Singapore's First High-End FC-BGA Substrate Facility to Meet Growing AI Chip Demand",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/ast-completes-singapores-first-high-end-fc-bga-substrate",
-      "publishedAt": "2026-09-29T13:00:00.000Z",
-      "summary": "First Flip Chip Ball Grid Array (FC-BGA) substrate production facility in Singapore Addresses one of the most critical supply chain capacity constraints of the semiconductor industry Diversifies Singapore’s semiconductor ecosystem beyond current wafer fab, IC design and assembly operations. 29",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "goldman-sachs-dc40d1f35693",
-      "contentHash": "e610de4fd852d6ceb4fe6b69df6ae57b49876be7222f6ed2323a1982510e790a",
-      "firm": "Goldman Sachs",
-      "firmType": "Investment Bank",
-      "category": "financial",
-      "series": "Exchanges at Goldman Sachs",
-      "sourceId": "goldman-exchanges-rss",
-      "contentType": "podcast",
-      "title": "How Family Businesses Should Plan for Generational Success",
-      "url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD6323427850.mp3",
-      "publishedAt": "2026-09-29T12:00:00.000Z",
-      "summary": "Companies with significant family ownership generate roughly 70% of global economic output and 60% of the world’s jobs. However, only three in 10 survive to a second generation. In this episode of Goldman Sachs Exchanges, FX de Mallmann, chairman of Goldman Sachs EMEA and chairman of Investment Banking, and Tucker York, chairman of global Wealth Management,…",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
-      "id": "blackstone-b89a4e002aac",
-      "contentHash": "c317b52d5d5882e1b8eba21dada61d401ed71596f5c271c073d2a2f436102cbd",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "Former Google CEO Eric Schmidt: The Road to Superintelligence",
-      "url": "https://insideblackstone.podbean.com/e/ericschmidt/",
-      "publishedAt": "2026-09-29T06:00:00.000Z",
-      "summary": "On Inside Blackstone, host Christine Anderson sits down with Relativity Space CEO & former Google CEO Eric Schmidt on the AI data center build-out, what he thinks about Silicon Valley’s timeline for superintelligence, what it takes to be an AI-native CEO, and explains why deep reasoning should be the #1 thing that young people study today. From Blackstone,…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "google-79708618d872",
       "contentHash": "f9cb6295cd7ce9d70500452abf46df753d5164eba06f43845502718c4b7544e4",
       "firm": "Google",
@@ -21875,7 +21970,7 @@
     },
     {
       "id": "j-p-morgan-f5a4fdcb9f1e",
-      "contentHash": "bcacb34ed60315a0fc411ade672f7de9d25ee32652607e452e93786e04fc6cb1",
+      "contentHash": "bc49802dc80a88c72cb0b806c217ee6470cb094479c24bc1ec18265985762fb4",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "category": "financial",
@@ -21885,10 +21980,12 @@
       "title": "J.P. Morgan Insights - Weekly Market Recap",
       "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
       "publishedAt": null,
-      "summary": "This week's chart highlights the Christmas basket rising 1.7% in 2026 as goods inflation cooled, while labor costs kept services prices elevated. The J.P. Morgan Guide to the Markets illustrates a comprehensive array of market and economic histories, trends and statistics through clear charts and graphs.",
+      "summary": "This week's chart highlights digital infrastructure’s share of private infrastructure rising from 3.5% in 2016 to 30%, driven by the AI boom. The J.P. Morgan Guide to the Markets illustrates a comprehensive array of market and economic histories, trends and statistics through clear charts and graphs.",
       "summarySource": "html",
-      "aiLayers": [],
-      "isAiRelated": false,
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {

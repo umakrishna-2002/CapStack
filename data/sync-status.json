@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-27T22:23:32.055Z",
+  "generatedAt": "2026-12-28T17:00:42.763Z",
   "summary": {
-    "totalItems": 1064,
-    "aiRelatedCount": 889,
+    "totalItems": 1069,
+    "aiRelatedCount": 892,
     "byFirm": {
+      "AWS": 86,
+      "GitHub": 24,
+      "Morgan Stanley": 42,
+      "Data Center Dynamics": 162,
+      "Andreessen Horowitz": 25,
+      "Google Cloud": 86,
+      "Apollo Global": 28,
       "Google DeepMind": 24,
-      "Apollo Global": 27,
-      "Andreessen Horowitz": 24,
-      "Data Center Dynamics": 160,
       "Utility Dive": 34,
-      "Morgan Stanley": 41,
-      "AWS": 85,
       "Databricks": 58,
       "Equinix": 17,
       "OpenAI": 59,
-      "GitHub": 23,
-      "Goldman Sachs": 19,
-      "Blackstone": 10,
+      "Goldman Sachs": 18,
+      "Blackstone": 9,
       "Brookfield": 9,
       "AMD": 41,
       "Constellation Energy": 4,
       "Meta": 53,
       "Hugging Face": 43,
-      "Google Cloud": 85,
       "J.P. Morgan": 9,
       "Microsoft Azure": 17,
       "Salesforce": 28,
@@ -30,7 +30,7 @@
       "Arm": 3,
       "BlackRock": 12,
       "Micron Technology": 10,
-      "Broadcom": 11,
+      "Broadcom": 10,
       "Sequoia Capital": 21,
       "Oracle": 17,
       "Microsoft": 12,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 358,
-      "Chip Development": 214,
+      "Datacenters": 361,
+      "Chip Development": 213,
       "Compute": 344,
-      "Power": 232
+      "Power": 234
     }
   },
   "sourceStatus": [
@@ -90,7 +90,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 15
+      "retainedCount": 16
     },
     {
       "id": "ms-ideas-html",
@@ -259,7 +259,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 0
     },
     {
       "id": "goldman-sec-edgar",
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "nvidia-blog-rss",
@@ -467,7 +467,7 @@
       "itemCount": 9,
       "filteredOut": 1,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 1
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 70
+      "retainedCount": 71
     },
     {
       "id": "meta-engineering-rss",
@@ -662,7 +662,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 73
+      "retainedCount": 74
     },
     {
       "id": "oracle-oci-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 140
+      "retainedCount": 142
     },
     {
       "id": "utility-dive-rss",
@@ -831,7 +831,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "salesforce-news-rss",

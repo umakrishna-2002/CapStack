@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-28T17:00:42.763Z",
+  "generatedAt": "2026-12-29T01:58:31.709Z",
   "summary": {
-    "totalItems": 1069,
-    "aiRelatedCount": 892,
+    "totalItems": 1072,
+    "aiRelatedCount": 895,
     "byFirm": {
-      "AWS": 86,
+      "AWS": 88,
+      "Meta": 54,
       "GitHub": 24,
       "Morgan Stanley": 42,
       "Data Center Dynamics": 162,
@@ -21,7 +22,6 @@
       "Brookfield": 9,
       "AMD": 41,
       "Constellation Energy": 4,
-      "Meta": 53,
       "Hugging Face": 43,
       "J.P. Morgan": 9,
       "Microsoft Azure": 17,
@@ -48,7 +48,7 @@
     "byAiLayer": {
       "Datacenters": 361,
       "Chip Development": 213,
-      "Compute": 344,
+      "Compute": 345,
       "Power": 234
     }
   },
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 71
+      "retainedCount": 73
     },
     {
       "id": "meta-engineering-rss",
@@ -597,7 +597,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "meta-newsroom-rss",

@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-29T01:58:31.709Z",
+  "generatedAt": "2026-12-29T15:16:22.804Z",
   "summary": {
-    "totalItems": 1072,
-    "aiRelatedCount": 895,
+    "totalItems": 1078,
+    "aiRelatedCount": 900,
     "byFirm": {
+      "Databricks": 60,
+      "Morgan Stanley": 43,
+      "Andreessen Horowitz": 26,
+      "Data Center Dynamics": 163,
+      "Apollo Global": 29,
       "AWS": 88,
       "Meta": 54,
       "GitHub": 24,
-      "Morgan Stanley": 42,
-      "Data Center Dynamics": 162,
-      "Andreessen Horowitz": 25,
       "Google Cloud": 86,
-      "Apollo Global": 28,
       "Google DeepMind": 24,
       "Utility Dive": 34,
-      "Databricks": 58,
       "Equinix": 17,
       "OpenAI": 59,
       "Goldman Sachs": 18,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 361,
+      "Datacenters": 362,
       "Chip Development": 213,
-      "Compute": 345,
-      "Power": 234
+      "Compute": 348,
+      "Power": 235
     }
   },
   "sourceStatus": [
@@ -90,7 +90,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 16
+      "retainedCount": 17
     },
     {
       "id": "ms-ideas-html",
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 10
+      "retainedCount": 11
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 10
+      "retainedCount": 11
     },
     {
       "id": "nvidia-blog-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 142
+      "retainedCount": 143
     },
     {
       "id": "utility-dive-rss",
@@ -818,7 +818,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 48
+      "retainedCount": 50
     },
     {
       "id": "github-blog-rss",

@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-29T15:16:22.804Z",
+  "generatedAt": "2026-12-29T23:44:26.632Z",
   "summary": {
-    "totalItems": 1078,
-    "aiRelatedCount": 900,
+    "totalItems": 1082,
+    "aiRelatedCount": 904,
     "byFirm": {
-      "Databricks": 60,
+      "Databricks": 61,
+      "AWS": 90,
+      "GitHub": 25,
       "Morgan Stanley": 43,
       "Andreessen Horowitz": 26,
       "Data Center Dynamics": 163,
       "Apollo Global": 29,
-      "AWS": 88,
+      "AMD": 42,
       "Meta": 54,
-      "GitHub": 24,
       "Google Cloud": 86,
       "Google DeepMind": 24,
       "Utility Dive": 34,
@@ -20,7 +21,6 @@
       "Goldman Sachs": 18,
       "Blackstone": 9,
       "Brookfield": 9,
-      "AMD": 41,
       "Constellation Energy": 4,
       "Hugging Face": 43,
       "J.P. Morgan": 9,
@@ -29,7 +29,7 @@
       "NVIDIA": 50,
       "Arm": 3,
       "BlackRock": 12,
-      "Micron Technology": 10,
+      "Micron Technology": 9,
       "Broadcom": 10,
       "Sequoia Capital": 21,
       "Oracle": 17,
@@ -48,7 +48,7 @@
     "byAiLayer": {
       "Datacenters": 362,
       "Chip Development": 213,
-      "Compute": 348,
+      "Compute": 350,
       "Power": 235
     }
   },
@@ -454,7 +454,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 23
+      "retainedCount": 24
     },
     {
       "id": "broadcom-ir-rss",
@@ -493,7 +493,7 @@
       "itemCount": 9,
       "filteredOut": 1,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 0
     },
     {
       "id": "micron-blog-html",
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 73
+      "retainedCount": 75
     },
     {
       "id": "meta-engineering-rss",
@@ -818,7 +818,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 50
+      "retainedCount": 51
     },
     {
       "id": "github-blog-rss",
@@ -831,7 +831,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 15
     },
     {
       "id": "salesforce-news-rss",

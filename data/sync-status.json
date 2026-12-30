@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-30T14:35:24.275Z",
+  "generatedAt": "2026-12-30T23:41:56.710Z",
   "summary": {
-    "totalItems": 1085,
-    "aiRelatedCount": 907,
+    "totalItems": 1092,
+    "aiRelatedCount": 911,
     "byFirm": {
+      "AWS": 94,
+      "GitHub": 26,
+      "Data Center Dynamics": 166,
       "Morgan Stanley": 44,
-      "Data Center Dynamics": 165,
       "Andreessen Horowitz": 27,
-      "Apollo Global": 30,
+      "Apollo Global": 31,
       "Databricks": 61,
-      "AWS": 90,
-      "GitHub": 25,
       "AMD": 42,
       "Meta": 54,
       "Google Cloud": 86,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 365,
+      "Datacenters": 366,
       "Chip Development": 213,
-      "Compute": 351,
-      "Power": 238
+      "Compute": 352,
+      "Power": 239
     }
   },
   "sourceStatus": [
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 75
+      "retainedCount": 79
     },
     {
       "id": "meta-engineering-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 145
+      "retainedCount": 146
     },
     {
       "id": "utility-dive-rss",
@@ -831,7 +831,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 15
+      "retainedCount": 16
     },
     {
       "id": "salesforce-news-rss",

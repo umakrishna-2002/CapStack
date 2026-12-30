@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-29T23:44:26.632Z",
+  "generatedAt": "2026-12-30T14:35:24.275Z",
   "summary": {
-    "totalItems": 1082,
-    "aiRelatedCount": 904,
+    "totalItems": 1085,
+    "aiRelatedCount": 907,
     "byFirm": {
+      "Morgan Stanley": 44,
+      "Data Center Dynamics": 165,
+      "Andreessen Horowitz": 27,
+      "Apollo Global": 30,
       "Databricks": 61,
       "AWS": 90,
       "GitHub": 25,
-      "Morgan Stanley": 43,
-      "Andreessen Horowitz": 26,
-      "Data Center Dynamics": 163,
-      "Apollo Global": 29,
       "AMD": 42,
       "Meta": 54,
       "Google Cloud": 86,
@@ -20,7 +20,7 @@
       "OpenAI": 59,
       "Goldman Sachs": 18,
       "Blackstone": 9,
-      "Brookfield": 9,
+      "Brookfield": 7,
       "Constellation Energy": 4,
       "Hugging Face": 43,
       "J.P. Morgan": 9,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 362,
+      "Datacenters": 365,
       "Chip Development": 213,
-      "Compute": 350,
-      "Power": 235
+      "Compute": 351,
+      "Power": 238
     }
   },
   "sourceStatus": [
@@ -90,7 +90,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 18
     },
     {
       "id": "ms-ideas-html",
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 12
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 12
     },
     {
       "id": "nvidia-blog-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 143
+      "retainedCount": 145
     },
     {
       "id": "utility-dive-rss",
@@ -874,6 +874,106 @@
     }
   ],
   "items": [
+    {
+      "id": "morgan-stanley-236e07adaf40",
+      "contentHash": "caa5d368422bcc259ebc4969219e192e654e6ede0a7d3f5b6d6e3316526b4103",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Special Encore: Midterms Could Delay the AI Buildout, Not Derail It",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/002830ac-fd65-4c93-bae9-e3fe136a1bf1.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "summary": "Original Release Date: November 11, 2026 Concerns over electricity bills and water use are turning into political action. Our Head of Public Policy Research Ariana Salvatore breaks down what the midterms mean for the data center pipeline, hyperscaler CapEx and investors.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-30T14:35:24.256Z"
+    },
+    {
+      "id": "data-center-dynamics-e49fd83e22dd",
+      "contentHash": "1a2d407e0a3938c431be24c3c5afc9b0701a65dbb58ef08aa66126b4068bfc2e",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "From coal and Bitcoins to sandwiches and AI",
+      "url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+      "publishedAt": "2026-12-30T12:00:44.000Z",
+      "summary": "DCD visits TeraWulf’s Lake Mariner campus in Buffalo, New York",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-30T14:35:24.256Z"
+    },
+    {
+      "id": "andreessen-horowitz-e6ac53f083e9",
+      "contentHash": "48b81269e1644286b85f2d72e069f1dcf56ac9d2a6c04bee8420b5af02b1f7bb",
+      "firm": "Andreessen Horowitz",
+      "firmType": "Venture Capital",
+      "category": "financial",
+      "series": "The a16z Show",
+      "sourceId": "a16z-show-rss",
+      "contentType": "podcast",
+      "title": "REPLAY: Straight Outta Compton, The Interview [2015]",
+      "url": "https://a16z.simplecast.com/episodes/replay-straight-outta-compton-the-interview-2015-xCz5OZFo",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "summary": "How do you bring the story of N.W.A. to the screen? After an early screening of Straight Outta Compton, Ben Horowitz leads a conversation with N.W.A. founding member and film producer Ice Cube, director F. Gary Gray, and cast members Corey Hawkins, Jason Mitchell, and O’Shea Jackson Jr., who play Dr. Dre, Eazy-E, and Ice Cube, respectively. They discuss the…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-30T14:35:24.256Z"
+    },
+    {
+      "id": "data-center-dynamics-8461bdf12bbc",
+      "contentHash": "039feff1b5144f595342a6c270997ba608674786973888ca2f60d42824e37d12",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+      "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+      "publishedAt": "2026-12-30T08:00:49.000Z",
+      "summary": "Environmental groups voice concern over turbines' portable status",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-30T14:35:24.256Z"
+    },
+    {
+      "id": "apollo-global-ce82a308094b",
+      "contentHash": "1538b7eb76c8b3e7f98609461a9ec686823e674f76eb30c9053caa2463f33f4b",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "Social Security: 86 Cents Back per Dollar for the 1990s Cohort",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/social-security-86-cents-back-per-dollar-for-the-1990s-cohort",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "If Social Security pays only what it can afford after its trust funds run out, people born in the 1990s are projected to get back 86 cents for every dollar they paid in, compared with $1.15 for those born in the 1950s, see chart below.",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-30T14:35:24.256Z"
+    },
     {
       "id": "databricks-9a4cce3a121b",
       "contentHash": "5998d14ca6159b38594672f4c301a5e8d8ed1e7eb35ed5b704cf2859799c5312",
@@ -3397,7 +3497,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "4bdece5ab648c3a965d41f746f4ca9bfbd54b4aa1736eed25dc124451c45db9d",
+      "contentHash": "8e7964254a342a2013970fad2f88021d6e153599da1ed854aa0bf017f8dc0eed",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -4229,7 +4329,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "6e640e671d7b2fb748b49194a4aaab2dcae362ab28d52820717117f3c94e82f5",
+      "contentHash": "2cd98abaa0726548e573f0876abb22508448bfbf3ff3072f308bc4be53376de3",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -21703,42 +21803,6 @@
         "Power"
       ],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
-      "id": "brookfield-1723af26fc16",
-      "contentHash": "cf4848f75ec356666275ff5dc988e51ef23043082fa5f7910463e67354d6e1a4",
-      "firm": "Brookfield",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "SEC Filings (BAM 8-K)",
-      "sourceId": "brookfield-sec-edgar",
-      "contentType": "filing",
-      "title": "Brookfield Asset Management Ltd. (BAM) Form 8-K — FORM 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326006323/f8k_100126.htm",
-      "publishedAt": "2026-10-01T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Brookfield Asset Management Ltd. on 2026-10-01. Accession: 0001171843-26-006323.",
-      "summarySource": "sec_json",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
-      "id": "brookfield-cd87e23a74f8",
-      "contentHash": "f7374b11e84908825e6de10c59ceda0eab386dd9d8977be5ef0a05218f1f1253",
-      "firm": "Brookfield",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "SEC Filings (BAM 8-K)",
-      "sourceId": "brookfield-sec-edgar",
-      "contentType": "filing",
-      "title": "Brookfield Asset Management Ltd. (BAM) Form 8-K — FORM 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326006315/f8k_093026.htm",
-      "publishedAt": "2026-10-01T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Brookfield Asset Management Ltd. on 2026-10-01. Accession: 0001171843-26-006315.",
-      "summarySource": "sec_json",
-      "aiLayers": [],
-      "isAiRelated": false,
       "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {

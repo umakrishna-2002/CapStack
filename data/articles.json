@@ -1,15 +1,16 @@
 {
-  "generatedAt": "2026-12-31T14:46:06.881Z",
+  "generatedAt": "2026-12-31T23:41:36.918Z",
   "summary": {
-    "totalItems": 1095,
-    "aiRelatedCount": 912,
+    "totalItems": 1099,
+    "aiRelatedCount": 915,
     "byFirm": {
+      "Data Center Dynamics": 170,
+      "AWS": 95,
       "Morgan Stanley": 45,
       "Andreessen Horowitz": 28,
-      "Data Center Dynamics": 167,
       "Apollo Global": 32,
-      "AWS": 94,
       "GitHub": 26,
+      "Hugging Face": 44,
       "Databricks": 61,
       "AMD": 42,
       "Meta": 54,
@@ -22,7 +23,6 @@
       "Blackstone": 9,
       "Brookfield": 7,
       "Constellation Energy": 4,
-      "Hugging Face": 43,
       "J.P. Morgan": 9,
       "Microsoft Azure": 17,
       "Salesforce": 28,
@@ -37,7 +37,7 @@
       "KKR": 5,
       "Digital Realty": 8,
       "Marvell Technology": 6,
-      "Palantir": 4,
+      "Palantir": 3,
       "Vertiv": 5,
       "Intel": 2,
       "Oaktree Capital": 1,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 366,
-      "Chip Development": 212,
-      "Compute": 352,
-      "Power": 239
+      "Datacenters": 369,
+      "Chip Development": 211,
+      "Compute": 353,
+      "Power": 242
     }
   },
   "sourceStatus": [
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 79
+      "retainedCount": 80
     },
     {
       "id": "meta-engineering-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 147
+      "retainedCount": 150
     },
     {
       "id": "utility-dive-rss",
@@ -805,7 +805,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 31
+      "retainedCount": 32
     },
     {
       "id": "databricks-blog-rss",
@@ -874,6 +874,87 @@
     }
   ],
   "items": [
+    {
+      "id": "data-center-dynamics-1775e2a6816e",
+      "contentHash": "0b3e1d3dd5b10c779204e2d2d7cf5f8058c3ddc3b573fa3e8106717831c8f424",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "US to set 15% tariff on refined copper imports",
+      "url": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+      "publishedAt": "2026-12-31T22:30:31.000Z",
+      "summary": "New year, new costs",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-31T23:41:36.898Z"
+    },
+    {
+      "id": "aws-a46ed3d212ee",
+      "contentHash": "70d488cacdcd00840033d7b04198df119d15baa8ca76a95c7739a94263e2245b",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "publishedAt": "2026-12-31T17:56:15.000Z",
+      "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-31T23:41:36.898Z"
+    },
+    {
+      "id": "data-center-dynamics-6df626eb2022",
+      "contentHash": "58923bccba41a8f6f0fb8d148b79aff3095dec66de78cd4395100a32af57b237",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+      "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+      "publishedAt": "2026-12-31T17:03:00.000Z",
+      "summary": "Requires $8bn in additional capital spending",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-31T23:41:36.898Z"
+    },
+    {
+      "id": "data-center-dynamics-f62943f0a4df",
+      "contentHash": "46098e8e3ee45d2a479a02d632559a7389a5a55896f6582093af9d60b3614285",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network",
+      "url": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/",
+      "publishedAt": "2026-12-31T16:46:33.000Z",
+      "summary": "Starlink for the Moon",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-31T23:41:36.898Z"
+    },
     {
       "id": "morgan-stanley-d130e5882743",
       "contentHash": "376fcbae8c0eb58992810e5e6ca0bf4a85c9a539dff6536dd720df6463354933",
@@ -1180,6 +1261,26 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-30T23:41:56.690Z"
+    },
+    {
+      "id": "hugging-face-294a15c84f76",
+      "contentHash": "08be3a0a0a83e412c8b4cf93b6ba8799d62721eb9e729ed4407502be27eca972",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-31T23:41:36.898Z"
     },
     {
       "id": "databricks-9a4cce3a121b",
@@ -3680,6 +3781,28 @@
       "firstSeenAt": "2026-12-22T00:44:08.717Z"
     },
     {
+      "id": "google-cloud-68c5b1fe7f9d",
+      "contentHash": "09f1b6b25285ebb3d23cc34bd98cf196c970131b5c4b73c8a19c7f97d014eb76",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:44:08.717Z"
+    },
+    {
       "id": "google-cloud-72fe205ea027",
       "contentHash": "fce446f93aeeb00c63336cd4f2875bfb67c674ce709a8457803721576f53ccc9",
       "firm": "Google Cloud",
@@ -3698,28 +3821,6 @@
         "Chip Development",
         "Compute",
         "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T00:44:08.717Z"
-    },
-    {
-      "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "def13c681d1d1c8ccbbdbc9486bc92da9fb0022f12d316515e7180fa317deb87",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T00:44:08.717Z"
@@ -4536,7 +4637,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "c3655c08c00964e1abf244b771a296a9ee1bd729320ba51c74e6fb9e423ff6e6",
+      "contentHash": "870bad19cfc8f495f45a15df960aa54573f14846d46860db94a0f5b089851496",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -4776,28 +4877,6 @@
       "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
-      "id": "google-cloud-a3af6bbb8928",
-      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:06:20.779Z"
-    },
-    {
       "id": "google-cloud-ed59c6981b2d",
       "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
       "firm": "Google Cloud",
@@ -4819,6 +4898,28 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:06:20.779Z"
     },
     {
       "id": "google-cloud-513eb914b1c5",
@@ -21968,26 +22069,6 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-17T13:48:45.680Z"
-    },
-    {
-      "id": "palantir-70b9c034a53a",
-      "contentHash": "4a03d0e7a1f35bcf335d0363f18a1514fe4689678a7424d11de620fc04912be9",
-      "firm": "Palantir",
-      "firmType": "Applications",
-      "category": "applications",
-      "series": "Palantir Blog",
-      "sourceId": "palantir-blog-rss",
-      "contentType": "article",
-      "title": "Early Talent Hiring at Palantir",
-      "url": "https://blog.palantir.com/early-talent-hiring-at-palantir-c7388f1fdab7?source=rss----3c87dc14372f---4",
-      "publishedAt": "2026-10-02T20:28:41.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-79708618d872",

@@ -1,15 +1,16 @@
 {
-  "generatedAt": "2026-12-31T14:46:06.881Z",
+  "generatedAt": "2026-12-31T23:41:36.918Z",
   "summary": {
-    "totalItems": 1095,
-    "aiRelatedCount": 912,
+    "totalItems": 1099,
+    "aiRelatedCount": 915,
     "byFirm": {
+      "Data Center Dynamics": 170,
+      "AWS": 95,
       "Morgan Stanley": 45,
       "Andreessen Horowitz": 28,
-      "Data Center Dynamics": 167,
       "Apollo Global": 32,
-      "AWS": 94,
       "GitHub": 26,
+      "Hugging Face": 44,
       "Databricks": 61,
       "AMD": 42,
       "Meta": 54,
@@ -22,7 +23,6 @@
       "Blackstone": 9,
       "Brookfield": 7,
       "Constellation Energy": 4,
-      "Hugging Face": 43,
       "J.P. Morgan": 9,
       "Microsoft Azure": 17,
       "Salesforce": 28,
@@ -37,7 +37,7 @@
       "KKR": 5,
       "Digital Realty": 8,
       "Marvell Technology": 6,
-      "Palantir": 4,
+      "Palantir": 3,
       "Vertiv": 5,
       "Intel": 2,
       "Oaktree Capital": 1,
@@ -46,10 +46,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 366,
-      "Chip Development": 212,
-      "Compute": 352,
-      "Power": 239
+      "Datacenters": 369,
+      "Chip Development": 211,
+      "Compute": 353,
+      "Power": 242
     }
   },
   "sourceStatus": [
@@ -584,7 +584,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 79
+      "retainedCount": 80
     },
     {
       "id": "meta-engineering-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 147
+      "retainedCount": 150
     },
     {
       "id": "utility-dive-rss",
@@ -805,7 +805,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 31
+      "retainedCount": 32
     },
     {
       "id": "databricks-blog-rss",

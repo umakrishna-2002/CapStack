@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-30T23:41:56.710Z",
+  "generatedAt": "2026-12-31T14:46:06.881Z",
   "summary": {
-    "totalItems": 1092,
-    "aiRelatedCount": 911,
+    "totalItems": 1095,
+    "aiRelatedCount": 912,
     "byFirm": {
+      "Morgan Stanley": 45,
+      "Andreessen Horowitz": 28,
+      "Data Center Dynamics": 167,
+      "Apollo Global": 32,
       "AWS": 94,
       "GitHub": 26,
-      "Data Center Dynamics": 166,
-      "Morgan Stanley": 44,
-      "Andreessen Horowitz": 27,
-      "Apollo Global": 31,
       "Databricks": 61,
       "AMD": 42,
       "Meta": 54,
@@ -28,7 +28,7 @@
       "Salesforce": 28,
       "NVIDIA": 50,
       "Arm": 3,
-      "BlackRock": 12,
+      "BlackRock": 11,
       "Micron Technology": 9,
       "Broadcom": 10,
       "Sequoia Capital": 21,
@@ -47,7 +47,7 @@
     },
     "byAiLayer": {
       "Datacenters": 366,
-      "Chip Development": 213,
+      "Chip Development": 212,
       "Compute": 352,
       "Power": 239
     }
@@ -90,7 +90,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 18
+      "retainedCount": 19
     },
     {
       "id": "ms-ideas-html",
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 12
+      "retainedCount": 13
     },
     {
       "id": "apollo-sec-edgar",
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 12
+      "retainedCount": 13
     },
     {
       "id": "nvidia-blog-rss",
@@ -753,7 +753,7 @@
       "itemCount": 20,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 146
+      "retainedCount": 147
     },
     {
       "id": "utility-dive-rss",
@@ -874,6 +874,82 @@
     }
   ],
   "items": [
+    {
+      "id": "morgan-stanley-d130e5882743",
+      "contentHash": "376fcbae8c0eb58992810e5e6ca0bf4a85c9a539dff6536dd720df6463354933",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Special Encore: The Fed's Path to More Hikes",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/a4002d8d-a338-4a68-81f2-756c0e924598.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-31T14:00:00.000Z",
+      "summary": "Original Release Date: December 10, 2026 November inflation data came in as expected a day after the Fed raised interest rates and signaled more hikes in 2027. Our Global Head of Macro Strategy Matthew Hornbach and Chief U.S. Economist Michael Gapen discuss what the Fed’s decision and the inflation figures could mean for markets.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-31T14:46:06.861Z"
+    },
+    {
+      "id": "andreessen-horowitz-a1d71cbd9194",
+      "contentHash": "7efbbf9d55a4e7d81a4a326fd1eddc389b6644255ae6b732c0f1cf5c4ccff521",
+      "firm": "Andreessen Horowitz",
+      "firmType": "Venture Capital",
+      "category": "financial",
+      "series": "The a16z Show",
+      "sourceId": "a16z-show-rss",
+      "contentType": "podcast",
+      "title": "REPLAY: Making Culture, Making Influence: Dapper Dan [2019]",
+      "url": "https://a16z.simplecast.com/episodes/replay-making-culture-making-influence-dapper-dan-2019-PdLaX77N",
+      "publishedAt": "2026-12-31T11:00:00.000Z",
+      "summary": "Dapper Dan built a fashion business in Harlem by paying close attention to what his customers wanted to wear. In this conversation with Ben Horowitz about his memoir Made in Harlem, Daniel Day recounts how he turned luxury logos into custom designs for musicians, athletes, and customers in his neighborhood, helping define the look of high-end streetwear. He…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-31T14:46:06.861Z"
+    },
+    {
+      "id": "data-center-dynamics-cc4e1fac55e6",
+      "contentHash": "bec4cb09fe6ce8135ff26afc00c12cfe4cde04000543221416965888e547bd66",
+      "firm": "Data Center Dynamics",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Data Center Dynamics Wire",
+      "sourceId": "dcd-news-rss",
+      "contentType": "article",
+      "title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+      "url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
+      "publishedAt": "2026-12-31T08:00:48.000Z",
+      "summary": "$3.2m pre-seed ODC startup taps flight-proven manufacturer for tricky engineering challenges",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-31T14:46:06.861Z"
+    },
+    {
+      "id": "apollo-global-0ae945fea109",
+      "contentHash": "a6a8da0c6d073b8480d896a4bcb0609095cd2374fd0ce87dc202c4c40dcd7506",
+      "firm": "Apollo Global",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "The Daily Spark",
+      "sourceId": "apollo-daily-spark-html",
+      "contentType": "briefing",
+      "title": "Family Health Coverage Now Costs $28K a Year",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/family-health-coverage-now-costs-28k-a-year",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "summary": "The annual cost of an employer-sponsored family health plan has reached $28,303 in 2026, up from $22,186 in 2021, according to the Kaiser Family Foundation Employer Health Benefits Survey, see chart below.",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-31T14:46:06.861Z"
+    },
     {
       "id": "aws-d232e150b7fb",
       "contentHash": "564d267332f4b744348aa6f52093ecd5fb6b0ce2130ee8377aecf8979b747e40",
@@ -3628,7 +3704,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "6a82a804586c78adc55e0c11123aad89eede2d0ebb4ee140ac1058cd23d1feb5",
+      "contentHash": "def13c681d1d1c8ccbbdbc9486bc92da9fb0022f12d316515e7180fa317deb87",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -4460,7 +4536,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "d198feb77ac6f7911c9490e91fbc7843a25f051f13c7e04b7f9c9babc8c1e21d",
+      "contentHash": "c3655c08c00964e1abf244b771a296a9ee1bd729320ba51c74e6fb9e423ff6e6",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -21912,29 +21988,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "blackrock-1d117611defa",
-      "contentHash": "dcca0bc69192953705c92a2b314cda045ba503dce4c31c092111b57dadfe4174",
-      "firm": "BlackRock",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "The Bid (Podcast)",
-      "sourceId": "blackrock-the-bid-rss",
-      "contentType": "podcast",
-      "title": "273: AI Beyond Tech: How Artificial Intelligence Is Reshaping the Economy",
-      "url": "https://rss.art19.com/episodes/0878da48-2ccc-4e94-a848-d07425d4b92b.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-      "publishedAt": "2026-10-02T04:00:00.000Z",
-      "summary": "The AI economy is entering a broader phase as artificial intelligence moves beyond technology companies and into healthcare, manufacturing, financial services and other parts of the economy. At the same time, growing demand for computing power is highlighting physical constraints around electricity, semiconductors and critical materials. In this episode of…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute",
-        "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T13:48:45.680Z"
     },
     {
       "id": "google-79708618d872",

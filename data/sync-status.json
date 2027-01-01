@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T23:41:36.918Z",
+  "generatedAt": "2027-01-01T15:12:21.630Z",
   "summary": {
-    "totalItems": 1099,
+    "totalItems": 1100,
     "aiRelatedCount": 915,
     "byFirm": {
+      "Apollo Global": 33,
       "Data Center Dynamics": 170,
       "AWS": 95,
       "Morgan Stanley": 45,
       "Andreessen Horowitz": 28,
-      "Apollo Global": 32,
       "GitHub": 26,
       "Hugging Face": 44,
       "Databricks": 61,
@@ -285,7 +285,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "apollo-sec-edgar",

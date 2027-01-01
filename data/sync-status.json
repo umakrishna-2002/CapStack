@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2027-01-01T15:12:21.630Z",
+  "generatedAt": "2027-01-01T23:47:09.954Z",
   "summary": {
-    "totalItems": 1100,
+    "totalItems": 1101,
     "aiRelatedCount": 915,
     "byFirm": {
+      "Andreessen Horowitz": 29,
       "Apollo Global": 33,
       "Data Center Dynamics": 170,
       "AWS": 95,
       "Morgan Stanley": 45,
-      "Andreessen Horowitz": 28,
-      "GitHub": 26,
       "Hugging Face": 44,
+      "GitHub": 26,
       "Databricks": 61,
       "AMD": 42,
       "Meta": 54,
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "nvidia-blog-rss",

@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2027-01-01T15:12:21.630Z",
+  "generatedAt": "2027-01-01T23:47:09.954Z",
   "summary": {
-    "totalItems": 1100,
+    "totalItems": 1101,
     "aiRelatedCount": 915,
     "byFirm": {
+      "Andreessen Horowitz": 29,
       "Apollo Global": 33,
       "Data Center Dynamics": 170,
       "AWS": 95,
       "Morgan Stanley": 45,
-      "Andreessen Horowitz": 28,
-      "GitHub": 26,
       "Hugging Face": 44,
+      "GitHub": 26,
       "Databricks": 61,
       "AMD": 42,
       "Meta": 54,
@@ -389,7 +389,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "nvidia-blog-rss",
@@ -875,6 +875,24 @@
   ],
   "items": [
     {
+      "id": "andreessen-horowitz-b00c93530145",
+      "contentHash": "86ae2501ad72b710c60d11bf459d3736ddd621d78a9bc457a1c2d00c822befc7",
+      "firm": "Andreessen Horowitz",
+      "firmType": "Venture Capital",
+      "category": "financial",
+      "series": "The a16z Show",
+      "sourceId": "a16z-show-rss",
+      "contentType": "podcast",
+      "title": "REPLAY: Why We Should Be Optimistic About the Future [Jan, 2020]",
+      "url": "https://a16z.simplecast.com/episodes/replay-why-we-should-be-optimistic-about-the-future-jan-2020-4z3F8KSt",
+      "publishedAt": "2027-01-01T23:04:09.000Z",
+      "summary": "Many skeptics thought the internet would never reach mass adoption, but today it’s shaping global culture, is integral to our lives -- and it's just the beginning. In this conversation from our 2019 innovation summit, Kevin Kelly (Founding Executive Editor, WIRED magazine) and Marc Andreessen sit down to discuss the evolution of technology, key trends, and…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2027-01-01T23:47:09.923Z"
+    },
+    {
       "id": "apollo-global-507ed50259f6",
       "contentHash": "8c0d7e101c1f0c492cb81e9d0260e1c621c8b276d440c6ecec7c77d258219a36",
       "firm": "Apollo Global",
@@ -1048,6 +1066,26 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-31T14:46:06.861Z"
+    },
+    {
+      "id": "hugging-face-294a15c84f76",
+      "contentHash": "08be3a0a0a83e412c8b4cf93b6ba8799d62721eb9e729ed4407502be27eca972",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-31T23:41:36.898Z"
     },
     {
       "id": "aws-d232e150b7fb",
@@ -1279,26 +1317,6 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-30T23:41:56.690Z"
-    },
-    {
-      "id": "hugging-face-294a15c84f76",
-      "contentHash": "08be3a0a0a83e412c8b4cf93b6ba8799d62721eb9e729ed4407502be27eca972",
-      "firm": "Hugging Face",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Hugging Face Blog",
-      "sourceId": "huggingface-blog-rss",
-      "contentType": "article",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-31T23:41:36.898Z"
     },
     {
       "id": "databricks-9a4cce3a121b",
@@ -3823,7 +3841,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "2005e4ff3e279d2e0ec3ab7d6a3111e9bd75157bf86b03c8b8b7ccc1c3625712",
+      "contentHash": "5d61511592f91a84693e6c6886010062b02c2b5cfeb642c0d7fe944d82e53a14",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -4655,7 +4673,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "104bd6a406988c531c9785a624cc11fbb13f7975352a34a16e40b553782f2b9c",
+      "contentHash": "890dd07b98fbfdcd72fec252c2014d3c9af86e1015db0299ce9ab37f81e58f53",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
